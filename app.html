@@ -2965,7 +2965,7 @@ OPSIS.ui.daily=function(day){return day?dailyId(day):(DJIDS.length?DJIDS[DJIDS.l
 var CDECK={};
 var DCO=null;
 function dcols(){
-  if(DCO)return DCO;var X=epIndex(),out=[{k:'mix',n:'Pour vous',d:'',ids:[]},{k:'longs',n:'Longs récits',d:'',ids:Object.keys(STORIES).filter(function(i){return STORIES[i].life;})}];
+  if(DCO)return DCO;var X=epIndex(),out=[{k:'mix',n:'Pour vous',d:'',ids:[]},{k:'longs',n:'Longs récits',d:'',ids:Object.keys(STORIES).filter(function(i){return STORIES[i].life&&STORIES[i].min>=9;})}];
   THEMES.forEach(function(t,i){out.push({k:'th'+i,n:t.n,d:t.d,ids:X.byT[i],ti:i});});
   return DCO=out;}
 function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
