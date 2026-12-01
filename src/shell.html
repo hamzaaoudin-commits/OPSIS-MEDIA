@@ -2941,7 +2941,7 @@ function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math
 function swkId(){return swkCtx()?'swkCard2':'swkCard';}
 function swkEl(){return document.getElementById(swkId());}
 function swkCtx(){var t=S.stack[S.stack.length-1];return t&&t.type==='swk'?DCUR:null;}
-function colDeck(k,mine){var c=mine?{n:mine.n,ids:mine.ids}:COLLS.filter(function(x){return x.k===k;})[0];if(!c)return null;
+function colDeck(k,mine){var c=mine?{n:mine.n,ids:mine.ids}:k==='hasard'?{n:'Une histoire au hasard',ids:Object.keys(STORIES).filter(function(i){var x=STORIES[i];return x&&x.title&&x.syn&&x.kind&&x.kind.indexOf('Série')!==0&&!x.ep;})}:COLLS.filter(function(x){return x.k===k;})[0];if(!c)return null;
   var ids=c.ids.filter(vis),un=ids.filter(function(i){return !S.read[i];});
   return {c:{k:'cs'+k,n:c.n,col:k,mine:!!mine},q:shuf(un.length?un:ids),i:0,all:!un.length};}
 var DCUR=null;
@@ -2956,7 +2956,7 @@ function deckGet(n){var cx=swkCtx();if(cx)return cx;var E=dcols(),c=E[Math.min(n
 function deckCur(d){while(d.i<d.q.length&&!d.all&&S.read[d.q[d.i]])d.i++;return d.q[d.i];}
 function homeDeck(){
   var d=deckGet(HT),id=deckCur(d),X=epIndex(),inC=COLLS.some(function(x){return x.k===d.c.k;});
-  var all=d.c.k==='longs'?'<button class="swk-all" data-hall="1">Voir toutes les collections</button>':d.c.k==='list'?'<button class="swk-all" data-lib>Ouvrir mon espace</button>':d.c.col?'<button class="swk-all" data-back>Voir la liste des histoires</button>':d.c.k==='mix'?'<button class="swk-all" data-hall="1">Voir toutes les collections</button>':'<button class="swk-all" data-themeopen="'+d.c.ti+'">Voir tout le thème</button>';
+  var all=d.c.k==='longs'?'<button class="swk-all" data-hall="1">Voir toutes les collections</button>':d.c.k==='list'?'<button class="swk-all" data-lib>Ouvrir mon espace</button>':d.c.col==='hasard'?'<button class="swk-all" data-back>Fermer</button>':d.c.col?'<button class="swk-all" data-back>Voir la liste des histoires</button>':d.c.k==='mix'?'<button class="swk-all" data-hall="1">Voir toutes les collections</button>':'<button class="swk-all" data-themeopen="'+d.c.ti+'">Voir tout le thème</button>';
   if(!id&&d.c.k==='list')return '<div class="swk"><div class="swk-end"><b>Votre liste est vide</b><p>Glissez une carte vers le haut dans un thème, ou touchez « Ma liste » sur une histoire, pour la retrouver ici.</p></div>'+all+'</div>';
   if(!id)return '<div class="swk"><div class="swk-end"><b>Vous avez fait le tour</b><p>Plus aucune histoire à proposer'+(d.c.k==='mix'?'':' dans « '+esc(d.c.n)+' »')+' pour l\'instant.</p><button class="btn light" data-deckreset="1" style="margin:0 auto">Recommencer</button></div>'+all+'</div>';
   var st=STORIES[id],nx=d.q[d.i+1],pd=pickData(id),h=hashN(id),cg=coverGrad(pd.p),lt=false;
@@ -3039,16 +3039,7 @@ function colDraw(n,src){
   var all=inC?'<button class="btn glass" data-go="colopen" data-key="'+c.k+'" style="grid-column:1/-1;flex:1 1 100%;width:100%">Voir toute la collection</button>':'<button class="btn glass" data-go="themeopen" data-key="'+X.ki.personnes+'" data-sub="t0"'+' style="grid-column:1/-1;flex:1 1 100%;width:100%">Voir toute la collection</button>';
   if(acts)acts.insertAdjacentHTML('beforeend','<button class="btn glass" data-coldraw="'+n+'" style="grid-column:1/-1;flex:1 1 100%;width:100%">Une autre</button>'+all);
 }
-function randomPick(){
-  var all=Object.keys(STORIES).filter(function(k){var x=STORIES[k];return x&&x.title&&x.syn&&x.kind&&x.kind.indexOf('Série')!==0&&!x.ep;});
-  var fresh=all.filter(function(k){return !S.read[k];});
-  var pool=fresh.length?fresh:all;
-  if(!pool.length)return;
-  var k=pool[Math.floor(Math.random()*pool.length)];
-  pick(k);
-  var acts=fxs.querySelector('.fxs-acts');
-  if(acts)acts.insertAdjacentHTML('beforeend','<button class="btn glass" data-random style="grid-column:1/-1;flex:1 1 100%;width:100%">Une autre</button>');
-}
+function randomPick(){push({type:'swk',k:'hasard'});}
 function pick(key,src){
   var d=pickData(key),h=hashN(key);
   if(SYN2[key]){d.syn=SYN2[key];var sx=SERIES.filter(function(z){return z.go===key;})[0];if(sx){var nn=(d.meta.match(/(\d+) (histoires|portraits)/)||[])[0];d.meta='Série · '+T[sx.t]+(nn?' · '+nn:'');}}
