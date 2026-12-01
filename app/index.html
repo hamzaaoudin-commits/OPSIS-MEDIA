@@ -366,6 +366,8 @@
   .swk-l.no{background:linear-gradient(270deg,rgba(235,70,70,.55),rgba(235,70,70,.08) 90%),rgba(6,6,6,.8);color:#ffd0d0}
   .swk-l.up{background:linear-gradient(180deg,rgba(246,211,101,.5),rgba(246,211,101,.06) 85%),rgba(6,6,6,.8);color:#fdeab0;justify-content:flex-start;padding-top:70px}
   .terr .terr-all{background:none;border:1.5px dashed rgba(255,255,255,.28);color:var(--dim)}
+  #htime{padding-top:10px}#htime button{height:32px;padding:0 14px;font-size:13px;font-weight:500;background:transparent}#htime button[aria-pressed=true]{background:var(--fg,#f1e9dd);color:#0b0b0b;border-color:transparent}
+  .swk-end .btn{padding:0 26px}
   .swkhost{padding-top:14px}
   .fxs.rnd .fxs-acts{display:none}
   #fxsCard.swipe{touch-action:none;user-select:none;-webkit-user-select:none}
@@ -2087,6 +2089,7 @@ function home(){
     homeNew()+
     '<div class="explore" id="explore"><h2 class="exh" style="display:flex;align-items:center;justify-content:space-between"><span>Thèmes</span></h2>'+
       '<div class="terr" id="hterr">'+dcols().map(function(c,i){return '<button data-hth="'+i+'" aria-pressed="'+(HT===i)+'">'+esc(c.n)+'</button>';}).join('')+'</div></div>'+
+    '<div class="terr" id="htime" aria-label="Durée">'+['','s','m','l'].map(function(f){return '<button data-htf="'+f+'" aria-pressed="'+(tfCur()===f)+'">'+(f?TFL[f]:'Toutes durées')+'</button>';}).join('')+'</div>'+
     '<div id="thres">'+homeDeck()+'</div>'+
     '<div class="bottomspace"></div>';
 }
@@ -2990,6 +2993,10 @@ function dcols(){
   THEMES.forEach(function(t,i){out.push({k:'th'+i,n:t.n,d:t.d,ids:X.byT[i],ti:i});});
   return DCO=out;}
 function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
+var TFL={s:'Moins de 5 min',m:'5 à 9 min',l:'10 min et plus'};
+function tfCur(){return (S.x&&S.x.tf)||'';}
+function tfOk(id){var f=tfCur();if(!f)return true;var m=(STORIES[id]&&STORIES[id].min)||0;return f==='s'?m<5:f==='m'?(m>=5&&m<10):m>=10;}
+function visT(id){return vis(id)&&tfOk(id);}
 function swkId(){return swkCtx()?'swkCard2':'swkCard';}
 function swkEl(){return document.getElementById(swkId());}
 function swkCtx(){var t=S.stack[S.stack.length-1];return t&&t.type==='swk'?DCUR:null;}
@@ -2997,18 +3004,19 @@ function colDeck(k,mine){var c=mine?{n:mine.n,ids:mine.ids}:COLLS.filter(functio
   var ids=c.ids.filter(vis),un=ids.filter(function(i){return !S.read[i];});
   return {c:{k:'cs'+k,n:c.n,col:k,mine:!!mine},q:shuf(un.length?un:ids),i:0,all:!un.length};}
 var DCUR=null;
-function deckGet(n){var cx=swkCtx();if(cx)return cx;var E=dcols(),c=E[Math.min(n,E.length-1)];if(c.k==='list'){if(CDECK.list)return CDECK.list;var sv=Object.keys(S.saved).filter(function(k){return S.saved[k]&&vis(k)&&STORIES[k];}).reverse();var ld={c:c,q:sv.filter(function(i){return !S.read[i];}).concat(sv.filter(function(i){return S.read[i];})),i:0,all:true};return CDECK.list=ld;}
+function deckGet(n){var cx=swkCtx();if(cx)return cx;var E=dcols(),c=E[Math.min(n,E.length-1)];if(c.k==='list'){if(CDECK.list)return CDECK.list;var sv=Object.keys(S.saved).filter(function(k){return S.saved[k]&&visT(k)&&STORIES[k];}).reverse();var ld={c:c,q:sv.filter(function(i){return !S.read[i];}).concat(sv.filter(function(i){return S.read[i];})),i:0,all:true};return CDECK.list=ld;}
   if(!CDECK[c.k]){var pool,un=[];
-    if(c.k==='mix'){var lists=shuf(ecols()).map(function(x){var v=x.ids.filter(vis),u=v.filter(function(i){return !S.read[i];});return shuf(u.length?u:v);}),seen={};pool=[];
+    if(c.k==='mix'){var lists=shuf(ecols()).map(function(x){var v=x.ids.filter(visT),u=v.filter(function(i){return !S.read[i];});return shuf(u.length?u:v);}),seen={};pool=[];
       for(var r=0;;r++){var any=false;lists.forEach(function(l){if(r<l.length){any=true;if(!seen[l[r]]){seen[l[r]]=1;pool.push(l[r]);}}});if(!any)break;}
       un=pool.filter(function(i){return !S.read[i];});if(!un.length)un=[];}
-    else{var ids=c.ids.filter(vis);un=ids.filter(function(i){return !S.read[i];});pool=shuf(un.length?un:ids);}
+    else{var ids=c.ids.filter(visT);un=ids.filter(function(i){return !S.read[i];});pool=shuf(un.length?un:ids);}
     CDECK[c.k]={c:c,q:pool,i:0,all:!un.length};}
   return CDECK[c.k];}
 function deckCur(d){while(d.i<d.q.length&&!d.all&&S.read[d.q[d.i]])d.i++;return d.q[d.i];}
 function homeDeck(){
   var d=deckGet(HT),id=deckCur(d),X=epIndex(),inC=COLLS.some(function(x){return x.k===d.c.k;});
   var all=d.c.k==='longs'?'<button class="swk-all" data-hall="1">Voir toutes les collections</button>':d.c.k==='list'?'<button class="swk-all" data-lib>Ouvrir mon espace</button>':d.c.col?'<button class="swk-all" data-back>Voir la liste des histoires</button>':d.c.k==='mix'?'<button class="swk-all" data-hall="1">Voir toutes les collections</button>':'<button class="swk-all" data-themeopen="'+d.c.ti+'">Voir tout le thème</button>';
+  if(!id&&tfCur()&&!swkCtx())return '<div class="swk"><div class="swk-end"><span class="swk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.500 2M9.500 2.500h5"/></svg></span><b>Rien dans cette durée</b><p>Plus d\'histoire de « '+TFL[tfCur()].toLowerCase()+' »'+(d.c.k==='list'?' dans votre liste':d.c.k==='mix'?'':' dans ce thème')+' pour l\'instant.</p><button class="btn light" data-htf="" style="margin:0 auto">Toutes les durées</button></div></div>';
   if(!id&&d.c.k==='list')return '<div class="swk"><div class="swk-end"><span class="swk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/><path d="M12 7.500v4.500M9.750 9.750h4.500"/></svg></span><b>Votre liste est vide</b><p>Glissez une carte vers le haut dans un thème, ou touchez « Ma liste » sur une histoire, pour la retrouver ici.</p></div>'+all+'</div>';
   if(!id)return '<div class="swk"><div class="swk-end"><b>Vous avez fait le tour</b><p>Plus aucune histoire à proposer'+(d.c.k==='mix'?'':' dans « '+esc(d.c.n)+' »')+' pour l\'instant.</p><button class="btn light" data-deckreset="1" style="margin:0 auto">Recommencer</button></div>'+all+'</div>';
   var st=STORIES[id],nx=d.q[d.i+1],pd=pickData(id),h=hashN(id),cg=coverGrad(pd.p),lt=false;
@@ -4624,6 +4632,7 @@ function featClick(b,d){
   if(d.path){push({type:'path',k:d.path});return true;}
   if(d.mycol!==undefined){push({type:'mycol',i:+d.mycol});return true;}
   if(b.hasAttribute('data-quotes')){push({type:'quotes'});return true;}
+  if(d.htf!==undefined){S.x=S.x||{};S.x.tf=d.htf;CDECK={};var ht=document.getElementById('htime');if(ht)ht.querySelectorAll('[data-htf]').forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.htf===d.htf));});deckRender();return true;}
   if(d.hth!==undefined){var n=+d.hth;if(n===HT)return true;HT=n;delete CDECK.list;var hh=document.getElementById('hterr');if(hh)hh.querySelectorAll('[data-hth]').forEach(function(x){x.setAttribute('aria-pressed',String(+x.dataset.hth===HT));});deckRender();return true;}
   if(d.deckpass!==undefined){deckAct(-1);return true;}
   if(d.deckread!==undefined){deckAct(1);return true;}
