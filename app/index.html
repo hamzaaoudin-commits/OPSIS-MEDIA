@@ -174,6 +174,7 @@
   .gnav{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:26px}
   .gb{width:46px;height:46px;border-radius:50%;background:var(--coal);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:inherit;cursor:pointer;transition:opacity .2s}.gb svg{width:18px;height:18px}
   .gdots{display:flex;gap:7px;align-items:center;flex-wrap:wrap;justify-content:center}.gdots .gdt{display:block;padding:0;border:0;width:7px;height:7px;border-radius:7px;background:var(--line);transition:all .3s;cursor:pointer}.gdots .gdt.on{width:22px;background:var(--red-type)}
+  .cgroup h2{margin:0;padding:30px 20px 0;font-family:var(--disp);font-weight:900;font-size:22px;line-height:1.1;letter-spacing:.01em}.cgroup:first-child h2{padding-top:18px}
   .cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:14px 20px 0}
   .cgrid .tile{width:auto;min-width:0}.cgrid .tile .poster{width:100%;height:auto;aspect-ratio:2/3}
   .poster svg{position:absolute;inset:0;width:100%;height:100%;display:block}
@@ -3721,10 +3722,24 @@ function listLayer(title,desc,ids,opt){
   return '<div class="rbar"><button class="circle" data-back aria-label="Retour">'+IC.back+'</button><span class="rt">'+esc(title)+'</span>'+(opt.right||'<span style="width:38px"></span>')+'</div>'+
     '<p class="pkick">'+(opt.kick||'Collection')+'</p><h1 class="ptitle" style="padding-top:6px">'+esc(title)+'</h1>'+(desc?'<p class="hint" style="padding:8px 20px 0;font-size:15px">'+esc(desc)+'</p>':'')+(opt.top||'')+body+'<div class="bottomspace"></div>';
 }
+var CGROUPS=[['Crimes et mensonges',['menteurs','casses','faussaires','identites','argent','tribunaux','disparus','espions','evasions']],
+  ['Histoire',['date','jour','froide','ww2','xix','avant1700','entredeux','seventies','pouvoir']],
+  ['Survie et exploits',['nature','mer','montagne','chanceux','revenus','exploits','raisontot','paris']],
+  ['Culture et sport',['hollywood','droits','musique','artistes','sport','ombres','sporthist']],
+  ['Personnages',['vie','elles','heros','mechants']]];
+/* ce que le lecteur a lu, gardé ou coché dans ses préférences pèse sur le classement */
+function collScore(c){var pref=((S.x&&S.x.prefs)||[]).map(function(i){return THEMES[i]&&THEMES[i].k;}).filter(Boolean),sc=0;
+  (c.ids||[]).forEach(function(id){if(S.read[id])sc+=3;if(S.saved[id])sc+=2;if(pref.indexOf(TH[id])>=0)sc+=1;});return sc;}
 function allColsLayer(){
-  var X=epIndex(),cards=ecols().map(function(c){var inC=COLLS.some(function(x){return x.k===c.k;});
-    return colCard(c,inC?'data-col="'+c.k+'"':'data-themeopen="'+X.ki.personnes+'" data-themesub="t0"');}).join('');
-  return listLayer('Collections','Touchez une collection pour la découvrir.',[],{kick:'Toutes',html:'<div class="cgrid">'+cards+'</div>'});}
+  var X=epIndex(),E=ecols(),by={};E.forEach(function(c,n){c.__o=n;c.__s=collScore(c);by[c.k]=c;});
+  var used={},groups=CGROUPS.map(function(g){var list=g[1].filter(function(k){return by[k];}).map(function(k){used[k]=1;return by[k];});return {n:g[0],list:list};});
+  var rest=E.filter(function(c){return !used[c.k];});if(rest.length)groups.push({n:'Autres',list:rest});
+  groups.forEach(function(g){g.list.sort(function(a,b){return (b.__s-a.__s)||(a.__o-b.__o);});g.top=g.list.length?g.list[0].__s:0;});
+  groups=groups.filter(function(g){return g.list.length;});
+  groups.sort(function(a,b){return (b.top-a.top);});   /* tri stable : sans historique, l'ordre éditorial reste */
+  var html=groups.map(function(g){return '<section class="cgroup"><h2>'+esc(g.n)+'</h2><div class="cgrid">'+g.list.map(function(c){var inC=COLLS.some(function(x){return x.k===c.k;});
+    return colCard(c,inC?'data-col="'+c.k+'"':'data-themeopen="'+X.ki.personnes+'" data-themesub="t0"');}).join('')+'</div></section>';}).join('');
+  return listLayer('Collections','Touchez une collection pour la découvrir.',[],{kick:'Toutes',html:html});}
 function colSaved(k){return myCols().some(function(x){return x.from===k;});}
 var COLLSC={
 jour:['rays','#e8a33d','#150c06','#070403','flag'],date:['night','#8fa8ff','#070a1c','#02030a','flag'],
