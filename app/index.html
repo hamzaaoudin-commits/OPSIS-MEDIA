@@ -2986,7 +2986,7 @@ OPSIS.ui.daily=function(day){return day?dailyId(day):(DJIDS.length?DJIDS[DJIDS.l
 var CDECK={};
 var DCO=null;
 function dcols(){
-  if(DCO)return DCO;var X=epIndex(),out=[{k:'mix',n:'Pour vous',d:'',ids:[]},{k:'list',n:'Ma liste',d:'',ids:[]},{k:'longs',n:'Longs récits',d:'',ids:Object.keys(STORIES).filter(function(i){return STORIES[i].life;})}];
+  if(DCO)return DCO;var X=epIndex(),out=[{k:'mix',n:'Pour vous',d:'',ids:[]},{k:'longs',n:'Longs récits',d:'',ids:Object.keys(STORIES).filter(function(i){return STORIES[i].life;})}];
   THEMES.forEach(function(t,i){out.push({k:'th'+i,n:t.n,d:t.d,ids:X.byT[i],ti:i});});
   return DCO=out;}
 function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
@@ -2997,7 +2997,7 @@ function colDeck(k,mine){var c=mine?{n:mine.n,ids:mine.ids}:COLLS.filter(functio
   var ids=c.ids.filter(vis),un=ids.filter(function(i){return !S.read[i];});
   return {c:{k:'cs'+k,n:c.n,col:k,mine:!!mine},q:shuf(un.length?un:ids),i:0,all:!un.length};}
 var DCUR=null;
-function deckGet(n){var cx=swkCtx();if(cx)return cx;var E=dcols(),c=E[Math.min(n,E.length-1)];if(c.k==='list'){if(CDECK.list)return CDECK.list;var sv=Object.keys(S.saved).filter(function(k){return S.saved[k]&&vis(k)&&STORIES[k];}).reverse();var ld={c:c,q:sv.filter(function(i){return !S.read[i];}).concat(sv.filter(function(i){return S.read[i];})),i:0,all:true};return CDECK.list=ld;}
+function deckGet(n){var cx=swkCtx();if(cx)return cx;var E=dcols(),c=E[Math.min(n,E.length-1)];
   if(!CDECK[c.k]){var pool,un=[];
     if(c.k==='mix'){var lists=shuf(ecols()).map(function(x){var v=x.ids.filter(vis),u=v.filter(function(i){return !S.read[i];});return shuf(u.length?u:v);}),seen={};pool=[];
       for(var r=0;;r++){var any=false;lists.forEach(function(l){if(r<l.length){any=true;if(!seen[l[r]]){seen[l[r]]=1;pool.push(l[r]);}}});if(!any)break;}
@@ -3008,8 +3008,7 @@ function deckGet(n){var cx=swkCtx();if(cx)return cx;var E=dcols(),c=E[Math.min(n
 function deckCur(d){while(d.i<d.q.length&&!d.all&&S.read[d.q[d.i]])d.i++;return d.q[d.i];}
 function homeDeck(){
   var d=deckGet(HT),id=deckCur(d),X=epIndex(),inC=COLLS.some(function(x){return x.k===d.c.k;});
-  var all=d.c.k==='longs'?'<button class="swk-all" data-hall="1">Voir toutes les collections</button>':d.c.k==='list'?'<button class="swk-all" data-lib>Ouvrir mon espace</button>':d.c.col?'<button class="swk-all" data-back>Voir la liste des histoires</button>':d.c.k==='mix'?'<button class="swk-all" data-hall="1">Voir toutes les collections</button>':'<button class="swk-all" data-themeopen="'+d.c.ti+'">Voir tout le thème</button>';
-  if(!id&&d.c.k==='list')return '<div class="swk"><div class="swk-end"><span class="swk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/><path d="M12 7.500v4.500M9.750 9.750h4.500"/></svg></span><b>Votre liste est vide</b><p>Glissez une carte vers le haut dans un thème, ou touchez « Ma liste » sur une histoire, pour la retrouver ici.</p></div>'+all+'</div>';
+  var all=d.c.k==='longs'?'<button class="swk-all" data-hall="1">Voir toutes les collections</button>':d.c.col?'<button class="swk-all" data-back>Voir la liste des histoires</button>':d.c.k==='mix'?'<button class="swk-all" data-hall="1">Voir toutes les collections</button>':'<button class="swk-all" data-themeopen="'+d.c.ti+'">Voir tout le thème</button>';
   if(!id)return '<div class="swk"><div class="swk-end"><b>Vous avez fait le tour</b><p>Plus aucune histoire à proposer'+(d.c.k==='mix'?'':' dans « '+esc(d.c.n)+' »')+' pour l\'instant.</p><button class="btn light" data-deckreset="1" style="margin:0 auto">Recommencer</button></div>'+all+'</div>';
   var st=STORIES[id],nx=d.q[d.i+1],pd=pickData(id),h=hashN(id),cg=coverGrad(pd.p),lt=false;
   var sty='';if(cg){sty=' style="--g0:'+cg[0]+';--g1:'+cg[1]+'"';lt=(lumOf(cg[0])+lumOf(cg[1]))/2>.2;}
@@ -3019,7 +3018,7 @@ function homeDeck(){
     '<div class="swk-card" id="'+swkId()+'" data-id="'+id+'"'+sty+'><div class="fxs-in"><div class="fxs-face fxs-front">'+poster(pd.p)+'<span class="grad"></span><span class="fl">OPSIS</span><span class="fn">'+(st&&st.min?st.min+' MIN':'N° '+pd.no)+'</span><span class="ft">'+esc(nb(pd.front))+'</span></div>'+
     '<div class="fxs-face fxs-back'+(lt?' lt':'')+'"><div class="fxs-bk-top"><span>OPSIS</span><b>N° '+pd.no+'</b></div><h3>'+esc(pd.title)+'</h3><p class="fxs-meta">'+esc(pd.meta)+'</p><p class="fxs-syn">'+esc(pd.syn)+'</p>'+
     '<div class="fxs-bk-bot"><div class="fxs-fm">'+fm+'</div><div class="fxs-bc"><div>'+bars+'</div><em>OPS-'+pd.no+'-'+(h%9000+1000)+'</em></div></div></div></div>'+
-    '<span class="swk-l ok"><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Lire</span><span class="swk-l no"><i><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></i>Passer</span><span class="swk-l up"><i><svg viewBox="0 0 24 24">'+(d.c.k==='list'?'<path d="M5 12h14"/>':'<path d="M7 4h10v16l-5-4-5 4z"/>')+'</svg></i>'+(d.c.k==='list'?'Retirer':'Ma liste')+'</span></div>'+'</div>'+all+'</div>';
+    '<span class="swk-l ok"><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Lire</span><span class="swk-l no"><i><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></i>Passer</span><span class="swk-l up"><i><svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg></i>Ma liste</span></div>'+'</div>'+all+'</div>';
 }
 var SWT=null;
 function swkFit(c){var syn=c&&c.querySelector('.fxs-syn');if(!syn)return;var fs=13.5;syn.style.fontSize=fs+'px';
@@ -3043,7 +3042,6 @@ function deckAct(dir){var c=swkEl();if(!c)return;var id=c.dataset.id,d=deckGet(H
   function done(){
     if(dir>0){push({type:'read',id:id});setTimeout(function(){c.style.transform='';},400);}
     else if(dir<0){d.i++;deckRender();}
-    else if(d.c.k==='list'){S.saved[id]=false;d.q.splice(d.i,1);toast('Retirée de ma liste');deckRender();}
     else{var was=!!S.saved[id];S.saved[id]=true;toast(was?'Déjà dans ma liste':'Ajoutée à ma liste');d.i++;deckRender();}}
   if(red){done();return;}
   c.style.transition='transform .28s cubic-bezier(.3,.7,.3,1),opacity .28s';
@@ -4624,7 +4622,7 @@ function featClick(b,d){
   if(d.path){push({type:'path',k:d.path});return true;}
   if(d.mycol!==undefined){push({type:'mycol',i:+d.mycol});return true;}
   if(b.hasAttribute('data-quotes')){push({type:'quotes'});return true;}
-  if(d.hth!==undefined){var n=+d.hth;if(n===HT)return true;HT=n;delete CDECK.list;var hh=document.getElementById('hterr');if(hh)hh.querySelectorAll('[data-hth]').forEach(function(x){x.setAttribute('aria-pressed',String(+x.dataset.hth===HT));});deckRender();return true;}
+  if(d.hth!==undefined){var n=+d.hth;if(n===HT)return true;HT=n;var hh=document.getElementById('hterr');if(hh)hh.querySelectorAll('[data-hth]').forEach(function(x){x.setAttribute('aria-pressed',String(+x.dataset.hth===HT));});deckRender();return true;}
   if(d.deckpass!==undefined){deckAct(-1);return true;}
   if(d.deckread!==undefined){deckAct(1);return true;}
   if(d.deckreset!==undefined){var dk=deckGet(HT);if(dk.c.col){DCUR=colDeck(dk.c.col,dk.c.mine?myCols()[S.stack[S.stack.length-1].mine]:null);}else delete CDECK[dk.c.k];deckRender();return true;}
