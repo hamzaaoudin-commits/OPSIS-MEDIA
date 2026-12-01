@@ -3661,10 +3661,11 @@ function homeNew(){
   var ids=hr(DJIDS.slice().reverse().concat(SPIDS.concat(PEIDS,SCIDS,LCIDS,MQIDS).reverse()).filter(vis));   /* les histoires du jour publiées arrivent en tête */
   var h=ids.length?'<div class="shelf"><h2><span>Nouveautés <small>Dernières histoires ajoutées</small></span></h2><div class="rail">'+mixRail(ids,colObjs(COLLS.slice(-3).map(function(c){return c.k;}).reverse()))+'</div></div>':'';
   h+=homeSeries();
-  var rc=recoColls(10);
-  if(rc.list.length)h+='<div class="shelf"><h2><span>Collections recommandées pour vous</span></h2><div class="rail">'+rc.list.map(colTile).join('')+'</div></div>';
-  var seen={};rc.list.forEach(function(c){seen[c.k]=1;});
-  var fv=colObjs(FAVC).filter(function(c){return !seen[c.k];}).slice(0,8);
+  /* sélection éditoriale, classée selon les lectures, les enregistrements et les thèmes choisis par le lecteur */
+  var rc=recoColls(999),rk={};rc.list.forEach(function(c,n){rk[c.k]=n;});
+  var fv=colObjs(FAVC).map(function(c,n){return {c:c,n:n};});
+  if(rc.personal)fv.sort(function(a,b){var x=rk[a.c.k]===undefined?999:rk[a.c.k],y=rk[b.c.k]===undefined?999:rk[b.c.k];return (x-y)||(a.n-b.n);});
+  fv=fv.map(function(x){return x.c;}).slice(0,8);
   if(fv.length>=3)h+='<div class="shelf"><h2><span>Nos collections éditoriales</span><span class="rn"><button class="all" data-hall="1" aria-label="Voir toutes les collections">Tout voir</button></span></h2><div class="rail">'+fv.map(colTile).join('')+'</div></div>';
   return h;
 }
