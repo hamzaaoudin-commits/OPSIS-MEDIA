@@ -866,7 +866,7 @@
   .os{display:block;font-size:13px;line-height:1.4;color:var(--faint);margin-top:3px;font-weight:400}
   .pill{flex:none;height:30px;padding:0 12px;border-radius:999px;border:1px solid var(--line);font-size:12.5px;font-weight:700;color:var(--dim);display:inline-flex;align-items:center}
   .pill.on{background:rgba(210,35,44,.16);border-color:transparent;color:var(--red-type)}
-  .mani{padding:18px 24px 0}.mani p{margin:0 0 22px;font-family:var(--serif);font-size:18px;line-height:1.6;color:var(--fg,inherit)}.mani .mk{font-family:var(--disp);font-weight:900;letter-spacing:.32em;font-size:13px;color:#e0434b;margin-bottom:14px}.mani .ml{font-family:var(--disp);font-weight:900;font-size:27px;line-height:1.18;margin-bottom:28px}.mani .mz{font-style:italic;font-size:20px}
+  .mani{padding:18px 24px 0}.mani p{margin:0 0 22px;font-family:var(--serif);font-size:18px;line-height:1.6;color:var(--fg,inherit)}.mani .mk{font-family:var(--disp);font-weight:900;letter-spacing:.32em;font-size:13px;color:#e0434b;margin-bottom:14px}.mani .ml{font-family:var(--disp);font-weight:900;font-size:27px;line-height:1.18;margin-bottom:28px}.mani h3{margin:34px 0 10px;font-family:var(--disp);font-weight:900;font-size:21px;line-height:1.15;letter-spacing:.01em}.mani .mq{margin-top:38px;padding-top:28px;border-top:1px solid var(--line)}.mani .mz{font-style:italic;font-size:20px}
   .plan{margin:18px 20px 0;padding:20px;border-radius:14px;background:linear-gradient(135deg,rgba(210,35,44,.22),rgba(210,35,44,.04));border:1px solid var(--line)}
   .plan h3{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:34px;line-height:1;margin:8px 0}
   .plan p{font-size:14.5px;line-height:1.5;color:var(--dim)}
@@ -4458,9 +4458,16 @@ function setLayer(k){
       '<div class="opt lgrow"><button data-legal="confidentialite">Lire la politique de confidentialité</button></div></div>'+
       '<p class="hint">OPSIS n\'affiche pas de publicité et ne revend aucune donnée. Vos notes, citations et collections vous appartiennent.</p>';
   }else if(k==='manifeste'){
+    var MN=[['Pourquoi OPSIS existe','Le monde ne manque pas d\'informations. Il manque de récits qui nous touchent vraiment. Nous croyons que la réalité dépasse souvent la fiction : des évasions impossibles, des destins qui basculent en une nuit, des gens ordinaires placés devant des choix qui ne le sont pas. Ces histoires ont existé. Elles méritent d\'être racontées avec le même soin qu\'un grand récit.'],
+      ['Des histoires qui se lisent comme on tourne des pages','Une histoire vraie ne suffit pas. Chaque histoire d\'OPSIS doit avoir un enjeu réel, des obstacles, une progression, des rebondissements et quelque chose de singulier. Si elle est vraie mais ennuyeuse, elle n\'a pas sa place ici.'],
+      ['L\'envie de savoir la suite','Nous ne voulons pas seulement vous apprendre ce qui s\'est passé. Nous voulons que vous ayez envie de savoir ce qui va se passer, jusqu\'à la dernière ligne.'],
+      ['Des émotions universelles','Le courage, la peur, l\'amour, la trahison, l\'ambition, la chute, la seconde chance. Ces vies ne ressemblent pas à la vôtre, et pourtant vous vous y reconnaîtrez. C\'est là que les histoires nous rapprochent : elles nous rappellent que nous partageons les mêmes émotions, quelle que soit l\'époque ou le pays.'],
+      ['Des faits, pas des légendes','Une histoire n\'a de force que si elle est vraie. Chaque récit s\'appuie sur des faits vérifiés, avec ses sources consultables. Rien n\'est inventé pour faire mieux. Quand un sujet est grave, nous le traitons avec retenue, sans sensationnalisme et avec respect pour les personnes qui l\'ont vécu.'],
+      ['Un lieu sans bruit','Pas de publicité, pas de flux sans fin, pas de revente de vos données. Vous choisissez ce que vous lisez, en quelques minutes ou en prenant votre temps.']];
     b='<div class="mani"><p class="mk">OPSIS</p><p class="ml">Des histoires vraies.<br>Des émotions universelles.<br>Des vies qui nous rapprochent.</p>'+
       '<p>OPSIS est un média d\'histoires vraies qui nous fait découvrir des destins extraordinaires, vivre des expériences humaines et réfléchir à notre propre existence.</p>'+
-      '<p>Parce qu\'une histoire ne sert pas uniquement à raconter le passé.</p><p class="mz">Elle peut aussi changer notre regard sur le présent.</p></div>';
+      MN.map(function(m){return '<h3>'+m[0]+'</h3><p>'+m[1]+'</p>';}).join('')+
+      '<p class="mq">Parce qu\'une histoire ne sert pas uniquement à raconter le passé.</p><p class="mz">Elle peut aussi changer notre regard sur le présent.</p></div>';
   }else if(k==='guide'){
     b=guideHTML();
   }else if(k==='widget'){
