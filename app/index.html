@@ -367,6 +367,7 @@
   .swk-l.up{background:linear-gradient(180deg,rgba(246,211,101,.5),rgba(246,211,101,.06) 85%),rgba(6,6,6,.8);color:#fdeab0;justify-content:flex-start;padding-top:70px}
   .terr .terr-all{background:none;border:1.5px dashed rgba(255,255,255,.28);color:var(--dim)}
   .swkhost{padding-top:14px}
+  .fxs.rnd .fxs-acts{display:none}
   #fxsCard.swipe{touch-action:none;user-select:none;-webkit-user-select:none}
   .swk-all{display:block;background:none;border:0;margin:68px auto 0;padding:10px 14px;font-size:13.5px;font-weight:600;color:var(--dim);text-decoration:underline;text-underline-offset:3px}
   .swk-end{text-align:center;padding:36px 20px 0}.swk-end b{display:block;font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:28px}.swk-end p{margin:8px 0 18px;color:var(--dim);font-size:14.5px}
@@ -3098,10 +3099,9 @@ function randomPick(){
   if(!pool.length)return;
   var k=pool[Math.floor(Math.random()*pool.length)];
   pick(k);
-  var card=document.getElementById('fxsCard'),hint=fxs.querySelector('.fxs-hint'),acts=fxs.querySelector('.fxs-acts');
+  var card=document.getElementById('fxsCard');
   if(card){card.classList.add('swipe');card.insertAdjacentHTML('beforeend',SWKL);}
-  if(hint)hint.textContent='Touchez la couverture pour la retourner · glissez pour choisir';
-  if(acts)acts.insertAdjacentHTML('beforeend','<button class="btn glass" data-random style="grid-column:1/-1;flex:1 1 100%;width:100%">Une autre</button>');
+  fxs.classList.add('rnd');
 }
 function rndAct(dir){var c=document.getElementById('fxsCard');if(!c||c.__busy)return;c.__busy=1;
   var red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -3115,6 +3115,7 @@ function rndAct(dir){var c=document.getElementById('fxsCard');if(!c||c.__busy)re
   setTimeout(done,290);}
 var SWKL='<span class="swk-l ok"><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Lire</span><span class="swk-l no"><i><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></i>Passer</span><span class="swk-l up"><i><svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg></i>Ma liste</span>';
 function pick(key,src){
+  fxs.classList.remove('rnd');
   var d=pickData(key),h=hashN(key);
   if(SYN2[key]){d.syn=SYN2[key];var sx=SERIES.filter(function(z){return z.go===key;})[0];if(sx){var nn=(d.meta.match(/(\d+) (histoires|portraits)/)||[])[0];d.meta='Série · '+T[sx.t]+(nn?' · '+nn:'');}}
   var bars=Array.from({length:34},function(_,k){return '<i style="width:'+(1+(hashN(key+k)%3))+'px"></i>';}).join('');
