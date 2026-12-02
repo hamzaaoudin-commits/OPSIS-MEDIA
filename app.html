@@ -4183,12 +4183,11 @@ function wrSlides(w){
       rest=t4.slice(1).map(function(x,j){return '<div style="--k:'+(j+1)+'"><i>'+(j+2)+'</i><b>'+esc(T[x.t])+'</b><em>'+pc4(x)+' %</em></div>';}).join(''),
       seg=t4.map(function(x,j){return '<u class="s'+j+'" style="flex:'+x.c+';--k:'+j+'"></u>';}).join('');
     sl.push({th:'g',h:'<p class="wt">Mes thèmes préférés</p><div class="thx"><div class="wm" style="font-size:clamp(70px,25vw,130px);text-align:left">'+esc(T[t4[0].t])+'</div><p class="thp"><b>'+pc4(t4[0])+' %</b><span>de vos lectures</span></p><div class="ls thr">'+rest+'</div><div class="thb">'+seg+'</div></div>'});}
-  /* 4 · mon histoire préférée (carte à collectionner) */
+  /* 4 · top histoires */
   if(w.rank.length){var r=w.rank,r0=r[0],s0=STORIES[r0];
-    sl.push({th:'l',h:'<div class="fav"><div class="favart">'+PC(r0)+'</div></div><div class="favtx"><p class="wt" style="color:#F04A50;text-align:left">Mon histoire préférée</p><h2>'+esc(s0.title)+'</h2><p class="favm">'+esc(s0.th!==undefined?T[s0.th]:'')+' · '+(s0.min||'')+' min</p></div>'});
     /* 5 · top histoires */
-    if(r.length>1){var tp='';r.slice(0,3).forEach(function(id,i){tp+='<b style="'+['left:-4px;top:-12px','right:2px;top:6%','right:2%;bottom:30%'][i]+'">'+(i+1)+'</b>'+poster(STORIES[id].p).replace('class="poster"','class="poster t'+(i+1)+'"').replace(/<\/div>$/,'<span class="pn">'+esc(STORIES[id].title)+'</span></div>');});
-    sl.push({th:'l',h:'<p class="wt" style="color:#F04A50;text-align:left;align-self:flex-start">Votre top du mois</p><div class="wh" style="font-size:clamp(34px,11vw,56px)">'+esc(STORIES[r[0]].title)+'</div><div class="tops">'+tp+'</div>'});}}
+    {var tp='';r.slice(0,3).forEach(function(id,i){tp+='<b style="'+['left:-4px;top:-12px','right:2px;top:6%','right:2%;bottom:30%'][i]+'">'+(i+1)+'</b>'+poster(STORIES[id].p).replace('class="poster"','class="poster t'+(i+1)+'"').replace(/<\/div>$/,'<span class="pn">'+esc(STORIES[id].title)+'</span></div>');});
+    sl.push({th:'l',h:'<p class="wt" style="color:#F04A50;text-align:left;align-self:flex-start">Mes histoires du mois</p><div class="wh" style="font-size:clamp(54px,18vw,92px)">Mon top '+Math.min(3,r.length)+'</div><div class="tops">'+tp+'</div>'});}}
   /* 6 · mon mois en livre */
   var bc=BKC[hashN(w.ym+(w.t1||0))%BKC.length],bt=wrBook(w);
   /* 7 · mes mois */
