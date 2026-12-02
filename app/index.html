@@ -368,6 +368,7 @@
   .swk-l.up{background:linear-gradient(180deg,rgba(246,211,101,.5),rgba(246,211,101,.06) 85%),rgba(6,6,6,.8);color:#fdeab0;justify-content:flex-start;padding-top:70px}
   .terr .terr-all{background:none;border:1.5px dashed rgba(255,255,255,.28);color:var(--dim)}
   .swkhost{padding-top:14px}
+  #main{scroll-snap-type:y proximity}.hthemes{min-height:100%;scroll-snap-align:start;scroll-snap-stop:normal}
   .fxs.rnd .fxs-acts{display:none}
   #fxsCard.swipe{touch-action:none;user-select:none;-webkit-user-select:none}
   .swk-all{display:block;background:none;border:0;margin:68px auto 0;padding:10px 14px;font-size:13.5px;font-weight:600;color:var(--dim);text-decoration:underline;text-underline-offset:3px}
@@ -2090,10 +2091,10 @@ function home(){
     '<div class="cta"><button class="btn light" data-open="'+hid+'">'+(r?IC.check+'Relire':IC.play+'Lire')+'</button><button class="btn glass" data-save="'+hid+'">'+(saved?IC.check+'Dans ma liste':IC.plus+'Ma liste')+'</button></div></div></section>'+
     '<button class="rand" data-random><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor"/><circle cx="12" cy="12" r="1.1" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor"/></svg>Une histoire au hasard</span><small>Surprenez-moi</small></button>'+homeExtra()+
     homeNew()+
-    '<div class="explore" id="explore"><h2 class="exh" style="display:flex;align-items:center;justify-content:space-between"><span>Thèmes</span></h2>'+
+    '<section class="hthemes"><div class="explore" id="explore"><h2 class="exh" style="display:flex;align-items:center;justify-content:space-between"><span>Thèmes</span></h2>'+
       '<div class="terr" id="hterr">'+dcols().map(function(c,i){return '<button data-hth="'+i+'" aria-pressed="'+(HT===i)+'">'+esc(c.n)+'</button>';}).join('')+'</div></div>'+
     '<div id="thres">'+homeDeck()+'</div>'+
-    '<div class="bottomspace"></div>';
+    '<div class="bottomspace"></div></section>';
 }
 
 function library(){
