@@ -4129,10 +4129,10 @@ function wrSlides(w){
   var cal='';for(var i=0;i<off;i++)cal+='<i style="visibility:hidden"></i>';var k=0;
   for(var d=1;d<=dim;d++){var key=w.ym+'-'+('0'+d).slice(-2),on=w.dset[key];cal+='<i'+(on?' class="on" style="--k:'+(k++)+'"':'')+'></i>';}
   sl.push({bg:'#EDE6DA',c:'#09090A',lt:1,cl:1,h:'<p class="wk" style="color:#D2232C">VOTRE RÉGULARITÉ</p><div class="wh">'+w.days+' jour'+(w.days>1?'s':'')+'<br>sur '+dim+'</div><div class="cal">'+cal+'</div><p class="wp">'+(w.streak>1?'Votre plus longue série : <b>'+w.streak+' jours d\'affilée</b>.':'Chaque jour de lecture compte.')+'</p>'});
-  /* 3 · sommaire */
+  /* 3 · vos lectures */
   var RM=S.x.rmin||{},so=w.ids.slice(0,6).map(function(id,j){var m=RM[id]||STORIES[id].min||0;return '<div class="sr" style="--k:'+j+'"><i>'+('0'+(j+1)).slice(-2)+'</i><span>'+esc(STORIES[id].title)+'</span><b>'+m+' min</b></div>';}).join('');
   if(w.ids.length>6)so+='<div class="sr more" style="--k:6"><i></i><span>et '+(w.ids.length-6)+' autre'+(w.ids.length-6>1?'s':'')+' histoire'+(w.ids.length-6>1?'s':'')+'</span><b></b></div>';
-  sl.push({bg:'#EDE6DA',c:'#09090A',lt:1,h:'<p class="wk" style="color:#D2232C">LE DÉTAIL</p><div class="wh" style="font-size:clamp(54px,18vw,92px)">Sommaire</div><div class="som">'+so+'</div><div class="sot"><span>Au total</span><b>'+wrTime(w.min)+'</b></div>'});
+  sl.push({bg:'#EDE6DA',c:'#09090A',lt:1,h:'<p class="wk" style="color:#D2232C">CE MOIS-CI, VOUS AVEZ LU</p><div class="wh" style="font-size:clamp(54px,18vw,92px)">Vos lectures</div><div class="som">'+so+'</div><div class="sot"><span>Au total</span><b>'+wrTime(w.min)+'</b></div>'});
   /* 4 · thèmes : dossiers d'archives */
   if(w.tl.length){var fc=['#E9D9B0','#D9C28A','#C7A96A','#B59451'],df=w.tl.slice(0,4).map(function(x,j){var pc=Math.round(x.c/w.n*100);return '<div class="df" style="--k:'+j+';--c:'+fc[j]+'"><i class="dt">'+esc(T[x.t])+'</i><div class="db"><b>'+pc+' %</b><span>'+x.c+' histoire'+(x.c>1?'s':'')+'</span></div></div>';}).join('');
     sl.push({bg:'#2a2012',c:'#EDE6DA',h:'<p class="wk" style="color:#D3A85E">VOS DOSSIERS DU MOIS</p><div class="wh" style="font-size:clamp(46px,15vw,80px)">'+esc(T[w.t1])+'<br>en tête</div><div class="dos">'+df+'</div>'});}
