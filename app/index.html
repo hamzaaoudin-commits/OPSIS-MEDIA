@@ -547,7 +547,7 @@
   .wr .cd .st{width:100%;display:flex;gap:18px;border-top:1.5px solid rgba(237,230,218,.6);padding-top:10px;position:relative}.wr .cd .st div small{display:block;font:700 8.5px var(--disp);letter-spacing:.3px;opacity:.9}.wr .cd .st div b{font:900 19px/1.2 var(--disp);font-style:normal}
   .wr .cd.big{width:min(100%,330px);margin-top:26px}.wr .cd.sm{width:34%;padding:10px 30px 10px 10px;border-radius:20px 10px 10px 10px}.wr .cd.sm .tab{width:26px;border-radius:0 10px 10px 0;padding:8px 0}.wr .cd.sm .tab b{font-size:8px}.wr .cd.sm .tab small{display:none}.wr .cd.sm h4{font-size:10px;margin:8px 0 2px;-webkit-line-clamp:3}
   .wr .cds{display:flex;justify-content:center;margin-top:24px;width:min(100%,360px)}.wr .cds .cd{margin:0 -4px;opacity:0}.wr .cds .cd:nth-child(1){transform:rotate(-5deg) translateY(10px);z-index:3}.wr .cds .cd:nth-child(2){transform:rotate(3deg);z-index:2}.wr .cds .cd:nth-child(3){transform:rotate(-2deg) translateY(16px);z-index:1}.wr .ws.on .cds .cd{animation:wfade .8s ease both;animation-delay:calc(.5s + var(--k)*.22s);opacity:1}
-  .wr .rk{list-style:none;margin:56px 0 0;padding:0;display:flex;flex-direction:column;gap:12px;text-align:center}.wr .rk li{font:900 clamp(15px,4.8vw,19px)/1.2 var(--disp)}.wr .rk li i{font:400 clamp(15px,4.8vw,19px) var(--disp);font-style:normal;margin-right:14px}
+  .wr .rk{list-style:none;margin:34px 0 0;padding:0;display:flex;flex-direction:column;gap:12px;text-align:center}.wr .rk li{font:900 clamp(15px,4.8vw,19px)/1.2 var(--disp)}.wr .rk li i{font:400 clamp(15px,4.8vw,19px) var(--disp);font-style:normal;margin-right:14px}
   .wr .cube{width:150px;height:150px;margin:56px 0 70px;perspective:900px}.wr .cube div{position:relative;width:150px;height:150px;transform-style:preserve-3d;transform:rotateX(-32deg) rotateY(45deg);animation:wcube 9s ease-in-out infinite alternate}.wr .cube span{position:absolute;inset:0;border-radius:30px;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 3px rgba(255,255,255,.28),inset 0 -14px 30px rgba(0,0,0,.25)}.wr .cube svg{width:56%;height:56%;fill:#0a0a0a;filter:drop-shadow(0 2px 0 rgba(255,255,255,.35))}
   .wr .cube .f1{background:linear-gradient(150deg,#FF7A45,#D2232C 65%,#7a1019);transform:rotateX(90deg) translateZ(75px)}.wr .cube .f2{background:linear-gradient(150deg,#FFF6E6,#EDE6DA 55%,#b9ad98);transform:translateZ(75px)}.wr .cube .f3{background:linear-gradient(150deg,#FFE6B0,#D3A85E 60%,#8a5f1c);transform:rotateY(90deg) translateZ(75px)}
   @keyframes wcube{from{transform:rotateX(-32deg) rotateY(30deg)}to{transform:rotateX(-26deg) rotateY(62deg)}}
@@ -579,6 +579,12 @@
   .wr .cd .tab small{transform:none!important;rotate:none;writing-mode:horizontal-tb!important}
   .wr .cd.sm{border-radius:0}
   .wr .cd.sm h4{display:none}
+  .wr .cds{align-items:flex-end;gap:6px;margin-top:30px}.wr .cds .cd.sm{display:flex;flex-direction:column;width:calc(33.3% - 4px)}
+  .wr .cds .cd:nth-child(1){order:2;width:36%}.wr .cds .cd:nth-child(2){order:1}.wr .cds .cd:nth-child(3){order:3}
+  .wr .cd.sm .ph{border-radius:10px 10px 0 0}
+  .wr .pod{display:flex;align-items:flex-start;justify-content:center;padding-top:6px;color:#0a0a0b;border-radius:0 0 3px 3px}
+  .wr .pod b{font:900 38px/1 var(--disp);font-style:normal}
+  .wr .pod.p1{height:104px;background:linear-gradient(#D3A85E,#8c6a2e)}.wr .pod.p2{height:70px;background:linear-gradient(#EDE6DA,#8d877d)}.wr .pod.p3{height:44px;background:linear-gradient(#b3744a,#6e4128)}
   .wr .cds{position:relative}.wr .cd.sm{position:relative}
   
   /* fiche histoire : même langage que l'accueil (couverture plein cadre qui fond dans le noir, grand titre bone) */
@@ -4168,7 +4174,7 @@ function wrSlides(w){
   if(w.rank.length){var r=w.rank,r0=r[0],s0=STORIES[r0];
     sl.push({th:'l',h:AU('p1')+'<p class="wt">Mon histoire préférée</p><div class="cd big"><div class="tab"><b>RÉCAP '+yy+'</b><small>TON HISTOIRE N°1</small><small>'+codeOf(r0)+'</small></div><div class="ph">'+PC(r0)+'</div><h4>'+esc(s0.title)+'</h4><div class="st"><div><small>THÈME</small><b>'+esc(s0.th!==undefined?T[s0.th]:'—')+'</b></div><div><small>DURÉE</small><b>'+(s0.min||'—')+' min</b></div></div></div>'});
     /* 5 · top histoires */
-    var cds=r.slice(0,3).map(function(id,j){return '<div class="cd sm" style="--k:'+j+'"><div class="tab"><b>'+(j+1)+'</b></div><div class="ph">'+PC(id)+'</div><h4>'+esc(STORIES[id].title)+'</h4></div>';}).join('');
+    var cds=r.slice(0,3).map(function(id,j){return '<div class="cd sm" style="--k:'+j+'"><div class="tab"><b>'+(j+1)+'</b></div><div class="ph">'+PC(id)+'</div><h4>'+esc(STORIES[id].title)+'</h4><div class="pod p'+(j+1)+'"><b>'+(j+1)+'</b></div></div>';}).join('');
     var rk=r.slice(0,3).map(function(id,j){return '<li><i>'+(j+1)+'</i>'+esc(STORIES[id].title)+'</li>';}).join('');
     if(r.length>1){sl.push({th:'l',h:AU('p1')+'<p class="wt">Mon top histoires</p><div class="cds">'+cds+'</div><ul class="rk">'+rk+'</ul>'});}}
   /* 6 · mon mois en livre */
