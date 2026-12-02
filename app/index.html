@@ -4171,7 +4171,6 @@ function wrSlides(w){
     sl.push({th:'l',h:AU('p1')+'<p class="wt">Mon top histoires</p><div class="cds">'+cds+'</div><ul class="rk">'+rk+'</ul>'});}
   /* 6 · mon mois en livre */
   var bc=BKC[hashN(w.ym+(w.t1||0))%BKC.length],bt=wrBook(w);
-  sl.push({th:'s',h:AU('p3','mid')+'<p class="wt">Mon mois en livre</p><div class="bk" style="--b0:'+bc[0]+';--b1:'+bc[1]+'"><span class="bs"></span><small>OPSIS ÉDITIONS</small><h3>'+esc(bt)+'</h3><em>'+esc(mois)+' '+yy+' · '+w.n+' chapitre'+(w.n>1?'s':'')+'</em></div>'+(w.top&&STORIES[w.top]?'<p class="wb" style="font-size:15px">Chapitre préféré : <b>'+esc(STORIES[w.top].title)+'</b></p>':'')});
   /* 7 · mes mois */
   var ps=wrPast(w),pv=null;for(var q=ps.length-1;q>=0;q--)if(ps[q].n>0){pv=ps[q];break;}
   if(pv){var mxn=Math.max(w.n,Math.max.apply(null,ps.map(function(o){return o.n;}))),all=ps.concat([{ym:w.ym,m:mm,n:w.n,min:w.min,t1:w.t1,cur:1}]),
