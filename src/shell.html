@@ -533,7 +533,7 @@
   .wr .cds{position:relative}.wr .cd.sm{position:relative}.wr.scr .wtap{pointer-events:none}
   .wr canvas.scr{position:absolute;inset:0;width:100%;height:100%;border-radius:10px;touch-action:none;cursor:grab;z-index:6;transition:opacity .6s ease}.wr canvas.scr.done{opacity:0}
   .wr .hint{font:700 11px var(--ui);letter-spacing:2.4px;text-transform:uppercase;color:rgba(237,230,218,.6);margin:18px 0 0;transition:opacity .4s}.wr .hint.off{opacity:0}
-  .wr .rk li{opacity:0;transform:translateY(10px);transition:opacity .6s ease,transform .6s ease}.wr .rk li.on{opacity:1;transform:none}
+  .wr .rk li:first-child{display:none}.wr .rk li{opacity:0;transform:translateY(10px);transition:opacity .6s ease,transform .6s ease}.wr .rk li.on{opacity:1;transform:none}
   /* fiche histoire : même langage que l'accueil (couverture plein cadre qui fond dans le noir, grand titre bone) */
   .wr .cd{background:none;border:0;padding:0}
   .wr .cd.big{width:min(100%,360px);margin-top:10px;align-items:center;text-align:center;overflow:visible}
@@ -4122,7 +4122,7 @@ function wrSlides(w){
     sl.push({th:'l',h:AU('p1')+'<p class="wt">Mon histoire préférée</p><div class="cd big"><div class="tab"><b>RÉCAP '+yy+'</b><small>TON HISTOIRE N°1</small><small>'+codeOf(r0)+'</small></div><div class="ph">'+PC(r0)+'</div><h4>'+esc(s0.title)+'</h4><div class="st"><div><small>THÈME</small><b>'+esc(s0.th!==undefined?T[s0.th]:'—')+'</b></div><div><small>DURÉE</small><b>'+(s0.min||'—')+' min</b></div></div></div>'});
     /* 5 · top histoires */
     var cds=r.slice(0,3).map(function(id,j){return '<div class="cd sm" style="--k:'+j+'"><div class="tab"><b>'+(j+1)+'</b></div><div class="ph">'+PC(id)+'</div><h4>'+esc(STORIES[id].title)+'</h4><canvas class="scr" data-scr="'+j+'"'+(j?'':' data-lock="1"')+'></canvas></div>';}).join('');
-    var rk=r.slice(0,3).map(function(id,j){return '<li><i>'+(j+1)+'</i>'+(j?esc(STORIES[id].title):'À suivre…')+'</li>';}).join('');
+    var rk=r.slice(0,3).map(function(id,j){return '<li><i>'+(j+1)+'</i>'+esc(STORIES[id].title)+'</li>';}).join('');
     if(r.length>1){sl.push({th:'l',h:AU('p1')+'<p class="wt">Mon top histoires</p><div class="cds">'+cds+'</div><p class="hint">Gratte pour découvrir</p><ul class="rk">'+rk+'</ul>',scr:1});var q=sl.length,tmp=sl[q-1];sl[q-1]=sl[q-2];sl[q-2]=tmp;}}
   /* 6 · mon mois en livre */
   var bc=BKC[hashN(w.ym+(w.t1||0))%BKC.length],bt=wrBook(w);
@@ -4174,7 +4174,7 @@ function wrScratch(sl){
     c.strokeStyle='rgba(237,230,218,.10)';c.lineWidth=1;for(var x=-H;x<W;x+=7){c.beginPath();c.moveTo(x,H);c.lineTo(x+H,0);c.stroke();}
     c.strokeStyle='rgba(237,230,218,.5)';c.lineWidth=1.5;c.strokeRect(5,5,W-10,H-10);
     c.textAlign='center';c.fillStyle='#F04A50';c.font='900 '+Math.round(W*.52)+'px "Big Shoulders Display",Impact,sans-serif';c.fillText(String(j+1),W/2,H*.56);
-    c.fillStyle='rgba(237,230,218,.75)';c.font='700 '+Math.max(8,Math.round(W*.085))+'px "Hanken Grotesk",sans-serif';c.fillText(cv.dataset.lock?'À SUIVRE':'GRATTE',W/2,H*.8);if(cv.dataset.lock){lis[j]&&lis[j].classList.add('on');return;}
+    c.fillStyle='rgba(237,230,218,.75)';c.font='700 '+Math.max(8,Math.round(W*.085))+'px "Hanken Grotesk",sans-serif';c.fillText(cv.dataset.lock?'':'GRATTE',W/2,H*.8);if(cv.dataset.lock)return;
     var down=false,lx=0,ly=0,n=0,done=false;
     var scratch=function(x,y){c.save();c.globalCompositeOperation='destination-out';c.lineCap=c.lineJoin='round';c.lineWidth=Math.max(18,W*.2);c.beginPath();c.moveTo(lx,ly);c.lineTo(x,y);c.stroke();c.restore();lx=x;ly=y;};
     var check=function(){if(done)return;var d=c.getImageData(0,0,cv.width,cv.height).data,t=0,k=0;for(var q=3;q<d.length;q+=64){k++;if(d[q]<40)t++;}
