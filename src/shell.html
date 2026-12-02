@@ -461,7 +461,6 @@
   .wrc{margin:18px 20px 0;display:flex;gap:14px;align-items:center;padding:16px;border-radius:16px;border:1px solid var(--line);background:linear-gradient(135deg,#2a0b0e,#121214 70%);width:calc(100% - 40px);text-align:left;color:var(--bone)}.wrc b{display:block;font:800 20px/1.1 var(--disp);text-transform:uppercase;letter-spacing:.4px}.wrc small{display:block;color:var(--dim);margin-top:4px;font-size:12.5px}.wrc .wi{flex:none;width:44px;height:44px;border-radius:12px;background:var(--red);display:grid;place-items:center;font:800 18px var(--disp)}
   /* récap : esprit Wrapped (fond sombre grainé, formes irisées, texte large coloré) */
   .wr{--ac:#EDE6DA;background:#09090A;font-family:var(--ui)}
-  .wr::after{content:"";position:absolute;inset:0;z-index:4;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
   .wr .wbar{position:absolute;left:0;right:0;top:0;display:flex;gap:4px;padding:calc(env(safe-area-inset-top,0px) + 14px) 14px 0;z-index:5}.wr .wbar i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.2);position:relative;overflow:hidden}
   .wr .wbar i::after{content:"";position:absolute;inset:0;background:var(--ac);transform-origin:left;transform:scaleX(0)}.wr .wbar i.p::after{transform:none}.wr .wbar i.a::after{animation:wprog var(--d,7000ms) linear forwards}
   @keyframes wprog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
@@ -4072,7 +4071,7 @@ function wrSlides(w){
   var mois=MOIS[+w.ym.split('-')[1]-1],mm=+w.ym.split('-')[1],yy=+w.ym.split('-')[0],dim=new Date(yy,mm,0).getDate(),off=(new Date(yy,mm-1,1).getDay()+6)%7;
   var ar=w.t1!==null?ARCH[THEMES[w.t1].k]||['Le Lecteur','']:['Le Lecteur',''];
   var sl=[];
-  var AU=function(c,pos){return '<div class="aura '+c+(pos?' '+pos:'')+'"><i></i><i></i><i></i></div>';};
+  var AU=function(c,pos){return '';};
   var ODO=function(n){var t=String(n),k=0;return t.split('').map(function(ch){if(!/\d/.test(ch))return ch;var col='';for(var q=0;q<10;q++)col+=q+(q<9?'<br>':'');return '<span class="od"><i style="--d:'+ch+';--k:'+(k++)+'">'+col+'</i></span>';}).join('');};
   var PC=function(id){return poster(STORIES[id].p).replace(/\spreserveAspectRatio="[^"]*"/,'').replace('<svg ','<svg preserveAspectRatio="xMidYMid slice" ');};
   var codeOf=function(id){return String(100+hashN(id)%900);};
@@ -4165,9 +4164,7 @@ function wrDraw(w,done){
     /* formes irisées en haut */
     var ring=function(x,y,rx,ry,rot,cols){c.save();c.translate(x,y);c.rotate(rot);c.scale(1,ry/rx);var g=c.createRadialGradient(0,0,0,0,0,rx);var st=[0,.16,.3,.48,.64,.8,1];cols.concat(['rgba(0,0,0,0)']).forEach(function(col,j){g.addColorStop(st[j],col);});c.fillStyle=g;c.beginPath();c.arc(0,0,rx,0,7);c.fill();c.restore();};
     var P=['#FF7A45','#F04A50','#D2232C','#7a1019','#2a0709'];
-    c.filter='blur(14px)';ring(190,170,520,190,-.25,P);ring(900,230,430,150,.22,['#FFE6B0','#D3A85E','#9a6a20','#4a2e0c','#1a1006']);ring(520,40,330,110,.5,['#FFD2C0','#F04A50','#D2232C','#6d0e15','#220609']);c.filter='none';
     /* grain */
-    var gn=document.createElement('canvas');gn.width=gn.height=256;var gx=gn.getContext('2d'),id2=gx.createImageData(256,256);for(var q=0;q<id2.data.length;q+=4){var v=Math.random()*255;id2.data[q]=id2.data[q+1]=id2.data[q+2]=v;id2.data[q+3]=26;}gx.putImageData(id2,0,0);c.fillStyle=c.createPattern(gn,'repeat');c.fillRect(0,0,1080,1920);
     c.textAlign='center';c.fillStyle=AC;
     c.fillStyle=RD;c.font=ff(800,52,D);c.fillText(('Mon récap de '+mois).toUpperCase(),540,440);c.fillStyle=AC;
     var wd=ar[0].toUpperCase().split(' '),l1=wd.slice(0,wd.length>2?2:1).join(' '),l2=wd.slice(wd.length>2?2:1).join(' '),fit=function(t,y,mx){var z=mx;c.font=ff(900,z,D);while(c.measureText(t).width>940&&z>40){z-=4;c.font=ff(900,z,D);}c.fillText(t,540,y);};
