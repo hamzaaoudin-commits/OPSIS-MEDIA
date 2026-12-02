@@ -4505,7 +4505,7 @@ function ambSet(k){
 function ambVolSet(v){var a=ambCfg();a.v=v;S.x.amb=a;if(AMB.ctx&&AMB.master)AMB.master.gain.setTargetAtTime(ambLevel(),AMB.ctx.currentTime,.2);}
 function ambOpts(){
   var a=ambCfg();
-  return '<div class="opt" style="display:block"><span>Ambiance sonore<small class="os">Sons générés dans l\'app, libres de droits. Ils accompagnent la lecture, sans coupure.</small></span><div class="fontgrid">'+
+  return '<div class="opt" style="display:block"><span>Ambiance sonore</span><div class="fontgrid">'+
     AMBS.map(function(m){return '<button data-amb="'+m[0]+'" aria-pressed="'+(a.k===m[0])+'">'+m[1]+'<small>'+m[2]+'</small></button>';}).join('')+
     '<button data-amb="off" aria-pressed="'+(!a.k)+'">Silence<small>Aucun son</small></button></div></div>'+
     (a.k?'<div class="opt"><span>Volume</span><span class="seg"><button data-ambv="1" aria-pressed="'+((a.v||2)===1)+'">Doux</button><button data-ambv="2" aria-pressed="'+((a.v||2)===2)+'">Moyen</button><button data-ambv="3" aria-pressed="'+((a.v||2)===3)+'">Fort</button></span></div>':'');
