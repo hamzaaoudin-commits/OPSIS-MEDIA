@@ -4054,7 +4054,7 @@ function wrSlides(w){
   var seenR={},recs=[];(w.ids||w.rank).forEach(function(id){seenR[id]=1;});
   var tOrd=[w.t1].concat(w.tl.map(function(x){return x.t;})).filter(function(t,i,a){return t!==null&&t!==undefined&&a.indexOf(t)===i;});
   tOrd.forEach(function(t){if(recs.length>=3)return;Object.keys(STORIES).filter(function(id){return vis(id)&&STORIES[id].th===t&&!S.read[id]&&!(S.prog[id]>3)&&!seenR[id];}).sort(function(a,b){return hashN(w.ym+a)-hashN(w.ym+b);}).slice(0,3-recs.length).forEach(function(id){seenR[id]=1;recs.push(id);});});
-  if(recs.length){w.recs=recs;sl.push({hold:1,bg:'radial-gradient(100% 70% at 0% 100%,#3b0a10,#121214 70%)',c:'#EDE6DA',h:'<p class="wk" style="color:#F04A50">POUR '+esc(ar[0].toUpperCase())+' COMME VOUS</p><div class="wh" style="font-size:clamp(30px,9.5vw,44px)">Des histoires qui pourraient vous plaire</div><div class="swk wrd" id="wrd"></div><p class="wrhint">Touchez la couverture pour la retourner</p><button class="btn red wall" data-wraddall="'+recs.join(',')+'">'+IC.plus+'Tout ajouter à ma liste</button></div>'});}
+  if(recs.length){w.recs=recs;sl.push({hold:1,bg:'radial-gradient(100% 70% at 0% 100%,#3b0a10,#121214 70%)',c:'#EDE6DA',h:'<p class="wk" style="color:#F04A50">POUR '+esc(ar[0].toUpperCase())+' COMME VOUS</p><div class="wh" style="font-size:clamp(30px,9.5vw,44px)">Des histoires qui pourraient vous plaire</div><div class="swk wrd" id="wrd"></div><p class="wrhint">Touchez la couverture pour la retourner</p></div>'});}
   /* 6 · bilan */
   sl.push({bg:'#09090A',c:'#EDE6DA',h:'<div class="wfin"><div class="wimg" id="wfinimg"></div><div class="wact"><button class="btn red" data-wrshare>Partager</button><button class="btn glass" data-wrclose>Fermer</button></div></div>'});
   return sl;
