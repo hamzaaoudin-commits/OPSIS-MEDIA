@@ -530,6 +530,13 @@
   .wr .cd .tab small{transform:none!important;rotate:none;writing-mode:horizontal-tb!important}
   .wr .cd.sm{border-radius:0}
   .wr .cd.sm h4{display:none}
+  @keyframes wtilt{from{opacity:0;transform:translateY(60px) rotate(0)}to{opacity:1;transform:translateY(0) rotate(var(--r,0deg))}}
+  /* top histoires : trois affiches inclinées, numéros rouges */
+  .wr .wh{font:900 clamp(60px,21vw,104px)/.86 var(--disp);text-transform:uppercase;letter-spacing:-.5px;margin-top:14px;text-align:left;align-self:flex-start;color:#EDE6DA}
+  .wr .tops{position:relative;margin-top:22px;height:min(58vh,440px);width:100%;text-align:left}.wr .tops .poster{position:absolute;border-radius:10px;box-shadow:0 24px 50px rgba(0,0,0,.6);opacity:0}.wr .ws.on .tops .poster{animation:wtilt .8s cubic-bezier(.2,.9,.2,1) both}
+  .wr .tops .t1{left:0;top:0;width:58%;aspect-ratio:2/3;--r:-3deg;z-index:3;animation-delay:.5s!important}.wr .tops .t2{right:0;top:16%;width:40%;aspect-ratio:2/3;--r:5deg;z-index:2;animation-delay:.75s!important}.wr .tops .t3{right:8%;bottom:0;width:34%;aspect-ratio:2/3;--r:-6deg;z-index:1;animation-delay:1s!important}
+  .wr .tops b{position:absolute;z-index:4;font:900 54px/1 var(--disp);color:#F04A50;text-shadow:0 2px 14px rgba(0,0,0,.6);font-style:normal}
+  .wr .tops .pn{position:absolute;left:0;right:0;bottom:0;padding:34px 10px 10px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.85));font:900 13px/1.02 var(--disp);text-transform:uppercase;color:#EDE6DA;border-radius:0 0 10px 10px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical}.wr .tops .t1 .pn{font-size:21px;padding:46px 14px 14px;-webkit-line-clamp:3}
   .wr .cds{align-items:flex-end;gap:6px;margin-top:30px}.wr .cds .cd.sm{display:flex;flex-direction:column;width:calc(33.3% - 4px)}
   .wr .cds .cd:nth-child(1){order:2;width:36%}.wr .cds .cd:nth-child(2){order:1}.wr .cds .cd:nth-child(3){order:3}
   .wr .cd.sm .ph{border-radius:10px 10px 0 0}
@@ -4125,9 +4132,8 @@ function wrSlides(w){
   if(w.rank.length){var r=w.rank,r0=r[0],s0=STORIES[r0];
     sl.push({th:'l',h:AU('p1')+'<p class="wt">Mon histoire préférée</p><div class="cd big"><div class="tab"><b>RÉCAP '+yy+'</b><small>TON HISTOIRE N°1</small><small>'+codeOf(r0)+'</small></div><div class="ph">'+PC(r0)+'</div><h4>'+esc(s0.title)+'</h4><div class="st"><div><small>THÈME</small><b>'+esc(s0.th!==undefined?T[s0.th]:'—')+'</b></div><div><small>DURÉE</small><b>'+(s0.min||'—')+' min</b></div></div></div>'});
     /* 5 · top histoires */
-    var cds=r.slice(0,3).map(function(id,j){return '<div class="cd sm" style="--k:'+j+'"><div class="tab"><b>'+(j+1)+'</b></div><div class="ph">'+PC(id)+'</div><h4>'+esc(STORIES[id].title)+'</h4><div class="pod p'+(j+1)+'"><b>'+(j+1)+'</b></div></div>';}).join('');
-    var rk=r.slice(0,3).map(function(id,j){return '<li><i>'+(j+1)+'</i>'+esc(STORIES[id].title)+'</li>';}).join('');
-    if(r.length>1){sl.push({th:'l',h:AU('p1')+'<p class="wt">Mon top histoires</p><div class="cds">'+cds+'</div><ul class="rk">'+rk+'</ul>'});}}
+    if(r.length>1){var tp='';r.slice(0,3).forEach(function(id,i){tp+='<b style="'+['left:-4px;top:-12px','right:2px;top:6%','right:2%;bottom:30%'][i]+'">'+(i+1)+'</b>'+poster(STORIES[id].p).replace('class="poster"','class="poster t'+(i+1)+'"').replace(/<\/div>$/,'<span class="pn">'+esc(STORIES[id].title)+'</span></div>');});
+    sl.push({th:'l',h:'<p class="wt" style="color:#F04A50;text-align:left;align-self:flex-start">Votre top du mois</p><div class="wh" style="font-size:clamp(34px,11vw,56px)">'+esc(STORIES[r[0]].title)+'</div><div class="tops">'+tp+'</div>'});}}
   /* 6 · mon mois en livre */
   var bc=BKC[hashN(w.ym+(w.t1||0))%BKC.length],bt=wrBook(w);
   /* 7 · mes mois */
