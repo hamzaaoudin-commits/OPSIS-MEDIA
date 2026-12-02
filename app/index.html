@@ -522,6 +522,12 @@
   .wr .wbig{font:900 clamp(150px,56vw,260px)/.8 var(--disp);letter-spacing:-3px}
   .wr .wp{font:400 21px/1.35 var(--serif);margin-top:20px;max-width:30ch}.wr .wp b{font-weight:600}
   .wr .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;margin-top:26px}.wr .cal i{aspect-ratio:1;border-radius:50%;background:rgba(237,230,218,.12);display:block}.wr .cal i.on{background:#F04A50;box-shadow:0 0 18px rgba(240,74,80,.55);opacity:0}.wr .ws.on .cal i.on{animation:wpop .5s cubic-bezier(.2,.9,.3,1.3) both;animation-delay:calc(.35s + var(--k)*.05s)}
+  .wr .thbig{display:flex;align-items:center;gap:16px;margin:10px 0 0}.wr .thbig b{font:900 clamp(64px,22vw,104px)/.9 var(--disp);color:#fff;text-shadow:none;-webkit-text-stroke:0}
+  .wr .thbig span{font:600 18px/1.25 var(--serif);color:rgba(9,9,10,.78)}
+  .wr .bars{margin-top:24px;gap:14px}.wr .bars>div>div{font:800 20px/1 var(--disp)}.wr .bars>div>div span:first-child{display:flex;align-items:baseline;gap:10px}.wr .bars i{font:900 15px/1 var(--ui);font-style:normal;opacity:.55}
+  .wr .bars small{font:600 12px var(--ui);letter-spacing:.5px;text-transform:none;opacity:.7}
+  .wr .bars .top em{height:22px}.wr .bars .top em b{background:#fff;box-shadow:inset 0 0 0 2px #09090A}
+  .wr .thnote{font:italic 500 16px var(--serif);color:rgba(9,9,10,.75);margin:22px 0 0}
   .wr .bars{margin-top:28px;display:flex;flex-direction:column;gap:16px}.wr .bars div{font:800 22px/1 var(--disp);text-transform:uppercase;letter-spacing:.5px;display:flex;justify-content:space-between;margin-bottom:7px}.wr .bars em{display:block;height:16px;border-radius:8px;background:rgba(9,9,10,.14);overflow:hidden}.wr .bars em b{display:block;height:100%;width:0;border-radius:8px;background:#09090A}.wr .ws.on .bars em b{animation:wgrow 1s cubic-bezier(.2,.9,.2,1) .5s both}
   .wr .tops{position:relative;margin-top:22px;height:min(58vh,440px)}.wr .tops .poster{position:absolute;border-radius:10px;box-shadow:0 24px 50px rgba(0,0,0,.6);opacity:0}.wr .ws.on .tops .poster{animation:wtilt .8s cubic-bezier(.2,.9,.2,1) both}
   .wr .tops .t1{left:0;top:0;width:58%;aspect-ratio:2/3;--r:-3deg;z-index:3;animation-delay:.5s!important}.wr .tops .t2{right:0;top:16%;width:40%;aspect-ratio:2/3;--r:5deg;z-index:2;animation-delay:.75s!important}.wr .tops .t3{right:8%;bottom:0;width:34%;aspect-ratio:2/3;--r:-6deg;z-index:1;animation-delay:1s!important}
@@ -4074,8 +4080,9 @@ function wrSlides(w){
   for(var d=1;d<=dim;d++){var key=w.ym+'-'+('0'+d).slice(-2),on=w.dset[key];cal+='<i'+(on?' class="on" style="--k:'+(k++)+'"':'')+'></i>';}
   sl.push({bg:'linear-gradient(160deg,#2a0b0e,#09090A 70%)',c:'#EDE6DA',h:'<p class="wk" style="color:#F04A50">VOTRE RÉGULARITÉ</p><div class="wh">'+w.days+' jour'+(w.days>1?'s':'')+'<br>sur '+dim+'</div><div class="cal">'+cal+'</div><p class="wp">'+(w.streak>1?'Votre plus longue série : <b>'+w.streak+' jours d\'affilée</b>.':'Chaque jour de lecture compte.')+'</p>'});
   /* 3 · thèmes */
-  if(w.tl.length){var mx=w.tl[0].c,bars=w.tl.slice(0,4).map(function(x){var pc=Math.round(x.c/w.n*100);return '<div style="display:block"><div><span>'+esc(T[x.t])+'</span><span>'+pc+' %</span></div><em><b style="--w:'+Math.max(6,Math.round(x.c/mx*100))+'%;width:'+Math.max(6,Math.round(x.c/mx*100))+'%"></b></em></div>';}).join('');
-    sl.push({bg:'#D3A85E',c:'#09090A',lt:1,h:'<p class="wk">VOS THÈMES</p><div class="wh" style="font-size:clamp(54px,18vw,92px)">'+esc(T[w.t1])+'<br>en tête</div><div class="bars">'+bars+'</div>'});}
+  if(w.tl.length){var mx=w.tl[0].c,pcf=function(x){return Math.round(x.c/w.n*100);},
+      bars=w.tl.slice(0,4).map(function(x,j){return '<div class="'+(j?'':'top')+'" style="display:block;--k:'+j+'"><div><span><i>'+(j+1)+'</i>'+esc(T[x.t])+'</span><span>'+x.c+' <small>histoire'+(x.c>1?'s':'')+'</small> · '+pcf(x)+' %</span></div><em><b style="--w:'+Math.max(6,Math.round(x.c/mx*100))+'%;width:'+Math.max(6,Math.round(x.c/mx*100))+'%"></b></em></div>';}).join('');
+    sl.push({bg:'#D3A85E',c:'#09090A',lt:1,h:'<p class="wk">VOS THÈMES</p><div class="wh" style="font-size:clamp(58px,20vw,100px)">'+esc(T[w.t1])+'</div><p class="thbig"><b>'+pcf(w.tl[0])+' %</b><span>de vos lectures<br>ce mois-ci</span></p><div class="bars">'+bars+'</div><p class="thnote">'+w.n+' histoire'+(w.n>1?'s':'')+', '+w.tl.length+' thème'+(w.tl.length>1?'s':'')+' explorés'.replace('s explorés',w.tl.length>1?'s explorés':' exploré')+'.</p>'});}
   /* 4 · top histoires */
   if(w.rank.length){var r=w.rank,tp='';
     r.slice(0,3).forEach(function(id,i){tp+='<b style="'+['left:-4px;top:-12px','right:2px;top:6%','right:2%;bottom:30%'][i]+'">'+(i+1)+'</b>'+poster(STORIES[id].p).replace('class="poster"','class="poster t'+(i+1)+'"').replace(/<\/div>$/,'<span class="pn">'+esc(STORIES[id].title)+'</span></div>');});
