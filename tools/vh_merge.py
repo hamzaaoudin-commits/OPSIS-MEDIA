@@ -17,7 +17,7 @@ def card(i,svg,n):
     """Fiche « récap » : cadre fin, couverture en médaillon, bandeau vertical rouge (ancien style des cartes du récap)."""
     inner=svg[svg.index('>')+1:svg.rindex('</svg>')]
     return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300"><defs><clipPath id="cc%s"><circle cx="114" cy="100" r="66"/></clipPath>'
-     '<linearGradient id="tg%s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F04A50"/><stop offset=".55" stop-color="#D2232C"/><stop offset="1" stop-color="#EDE6DA"/></linearGradient></defs>'
+     '<linearGradient id="tg%s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F04A50"/><stop offset="1" stop-color="#D2232C"/></linearGradient></defs>'
      '<rect width="200" height="300" fill="#0a0a0b"/>'
      '<g clip-path="url(#cc%s)"><g transform="translate(114 100) scale(.62) translate(-100 -150)">%s</g></g>'
      '<circle cx="114" cy="100" r="66" fill="none" stroke="#EDE6DA" stroke-width="2.5"/>'
