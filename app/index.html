@@ -4218,7 +4218,7 @@ function wrAct(dir){
   var c=document.getElementById('wrCard');if(!c||!WR)return;var id=c.dataset.id;c.__stop=1;
   function done(){
     if(dir>0){wrClose();push({type:'read',id:id});}
-    else{if(dir===0){var was=!!S.saved[id];S.saved[id]=true;toast(was?'Déjà dans ma liste':'Ajoutée à ma liste');}WR.ri=(WR.ri||0)+1;wrDeck();}}
+    else{if(dir===0){var was=!!S.saved[id];S.saved[id]=true;toast(was?'Déjà dans ma liste':'Ajoutée à ma liste');}WR.ri=(WR.ri||0)+1;if(WR.ri>=WR.w.recs.length)wrShow(WR.i+1);else wrDeck();}}
   c.style.transition='transform .28s cubic-bezier(.3,.7,.3,1),opacity .28s';
   c.style.transform=dir===0?'translateY(-460px) scale(.85)':'translateX('+(dir*420)+'px) rotate('+(dir*22)+'deg)';c.style.opacity='0';
   setTimeout(done,290);}
