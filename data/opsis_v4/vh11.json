@@ -1,0 +1,31 @@
+{
+ "name": "Le jour où mon cargo a coulé en 50 secondes",
+ "sub": "Atlantique, 29 juin 1941 — Un mousse de quinze ans voit son navire torpillé par un sous-marin allemand. Dix-huit hommes sur un radeau, un bidon d'eau, quinze jours de dérive. Ils ne seront que huit à survivre.",
+ "dates": "Juin 1941",
+ "country": "Atlantique Nord",
+ "job": "Colin Mannings",
+ "yr": 1941,
+ "src": [
+  "Témoignage de Colin Mannings, recueilli par Patrick Barkham, « Experience: I survived 15 days adrift on a raft », The Guardian, 16 août 2019. theguardian.com (récit réécrit par OPSIS)"
+ ],
+ "body": [
+  "Je prends la mer à quinze ans, quand la guerre éclate. Mon école, à Stockton-on-Tees, a été réquisitionnée par l'administration, et mon directeur me laisse partir. Après six mois de formation, je suis engagé comme mousse sur le cargo à vapeur SS Rio Azul, dans la marine marchande.",
+  "Notre premier voyage nous mène à Freetown, en Sierra Leone, chercher du minerai de fer pour l'effort de guerre. Au retour, nous naviguons dans un convoi de plus de vingt navires, escortés par le HMS Esperance Bay. Les sous-marins allemands, la « meute de loups », attaquent, et le convoi perd des navires chaque jour. Le commodore ordonne à tous de se disperser. Le Rio Azul reste seul pendant deux jours.",
+  "# Cinquante secondes",
+  "Le 29 juin 1941, en début de soirée, un sous-marin nous torpille. Le navire coule en une cinquantaine de secondes. J'atteins le pont des embarcations alors que l'eau monte jusqu'au pont. Les canots de sauvetage sont fracassés : il ne reste que deux radeaux, faits chacun de deux bidons de deux cents litres liés par des planches. J'en attrape un pendant que la poupe sombre. L'eau m'entraîne sous la surface, et je remonte en tenant toujours le radeau.",
+  "Dans le noir, des survivants appellent à l'aide. Nous finissons par être dix-huit, sur le radeau ou accrochés à ses côtés. Le maître d'équipage prend les choses en main. Nous avons une dame-jeanne qui contient un gallon d'eau douce, soit environ quatre litres, rationnée à un bouchon, environ trois cuillères à café, par personne et par jour. Nous partageons une boîte d'œufs en poudre et une boîte de mélasse : on trempe un bâton dans l'eau, puis dans la poudre, et on le lèche.",
+  "Je porte un maillot de corps, un caleçon et un gilet de sauvetage. Pour supporter le soleil, nous nous relayons sur le radeau et dans l'eau, et ceux qui sont dans l'eau aspergent les autres. Après trois ou quatre jours, la fumée d'un navire apparaît à l'horizon. Il s'éloigne sans nous voir : nous n'avons pas de fusée. Le moral s'effondre. Nous ne chantons plus, nous parlons peu, nous économisons notre énergie, et certains tentent de prendre un peu d'eau en plus.",
+  "# Les hommes qui partent",
+  "Le chef steward, soixantenaire, est le premier à passer par-dessus bord. Un artilleur boit de l'eau de mer, devient fou et s'éloigne à la nage. Un jeune troisième officier appelle sa mère et part lui aussi. J'essaie de le suivre, mais le maître d'équipage me retient : je ne peux rien faire pour lui. Deux autres disparaissent sans un mot.",
+  "Le quinzième jour, une fumée apparaît de nouveau. Je me lève, soutenu par les autres, et j'agite une rame au bout de laquelle je tiens une boîte de cigarettes en fer-blanc. Une vigie du HMS Esperance Bay aperçoit l'éclat du métal au soleil. Nous sommes trop faibles pour monter à bord : l'équipage nous porte sur le pont. Le maître d'équipage meurt après avoir été hissé.",
+  "Sur quarante-deux hommes à bord, huit survivent. Je crois que ma jeunesse et ma forme m'ont sauvé. Le radeau avait dérivé d'environ trois cents kilomètres au sud des Açores.",
+  "Mes parents avaient été informés que j'étais présumé perdu en mer. Quand je rentre à la maison, mon frère me claque la porte au nez : il croit voir un fantôme. Je reçois une petite pension, je m'ennuie à la maison, et je passe encore onze ans en mer. Pendant des années, je me réveille la nuit, désorienté, trempé de sueur, avec une envie de fuir. Je le garde pour moi, de peur de devenir fou. Puis je me suis marié avec Margaret, nous avons eu deux enfants, et j'ai eu une bonne vie."
+ ],
+ "blurb": {
+  "b": "Mousse de quinze ans sur un cargo à vapeur, un jeune Anglais voit son navire torpillé et coulé en cinquante secondes au retour de Sierra Leone. Dix-huit hommes s'accrochent à un radeau, avec quatre litres d'eau pour tous. Quinze jours plus tard, il agite une boîte de cigarettes pour attirer un navire.",
+  "h": "Une boîte de cigarettes, au soleil."
+ },
+ "note": "Récit à la première personne, écrit par OPSIS à partir du témoignage de Colin Mannings publié par The Guardian (Experience, 16 août 2019). Aucun fait ajouté. Conversions : 45 gallons ≈ 200 litres (bidons), 1 gallon ≈ 4,5 litres, 200 miles ≈ 320 km. Les chiffres (18 sur le radeau, 8 survivants sur 42) sont ceux de l'auteur. Non indiqués : les noms des hommes disparus (sauf leur fonction), le nom du sous-marin. À faire avant publication : obtenir l'accord de l'auteur ou le remplacer par un récit envoyé par un lecteur.",
+ "id": "vh11",
+ "fmt": 3
+}

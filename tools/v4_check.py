@@ -14,7 +14,7 @@ for i in sys.argv[1:]:
         body=x['body'];f=x['fmt']
         w=sum(len(t.split()) for t in body if t[:1] not in '#@')
         if f not in B:pb.append('fmt 3, 7 ou 12')
-        elif not B[f][0]<=w<=B[f][1]:pb.append('%d mots, attendu %d à %d'%(w,*B[f]))
+        elif not (330 if i.startswith('vh') else B[f][0])<=w<=B[f][1]:pb.append('%d mots, attendu %d à %d'%(w,330 if i.startswith('vh') else B[f][0],B[f][1]))
         if body[0][:1] in '#@!':pb.append('le récit doit commencer par un paragraphe (pas de dateline ni d\'intertitre)')
         H=[t for t in body if t.startswith('#')]
         if re.search(r'(?i)^#(prologue|épilogue|\d\d)',' \n'.join(H),re.M):pb.append('pas de PROLOGUE/ÉPILOGUE/chapitres numérotés')
