@@ -49,3 +49,6 @@ pt49 ok
 pt50 ok
 pt51 ok
 pt52 ok
+
+## Garde-fou durées / indexation
+`node tools/build.js && node tests/durations.js` : chaque histoire visible doit afficher >= 5 min, avoir >= 1035 mots, ne pas afficher plus d une minute de plus que sa durée réelle (mots/230) et être classée dans TH. Les histoires « socle » (pénicilline, Joconde) vivent dans data/content.json, clé CORE. À lancer après toute modification de contenu.
