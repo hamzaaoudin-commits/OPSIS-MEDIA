@@ -2154,7 +2154,7 @@ function home(){
     '<div class="topnav"><span class="mark" role="img" aria-label="OPSIS">'+logoSVG()+'<span class="wordmark" aria-hidden="true">PSIS</span></span><span class="tools"><button class="iconbtn" data-search aria-label="Rechercher">'+IC.search+'</button><button class="iconbtn" data-lib aria-label="Mon espace">'+IC.lib+(libCount()?'<span class="count">'+libCount()+'</span>':'')+'</button></span></div>'+
     '<div class="heroinfo"><p class="kick"><b>Histoire du jour</b> · '+dateFr()+'</p>'+
     '<button data-pick="'+hid+'" style="display:block;width:100%;text-align:center"><h1 class="bigtitle">'+esc(st.title)+'</h1></button>'+
-    '<p class="meta">'+(hid==='eiffel'?'Flash · '+st.min+' min · Personnes':esc(st.kind==='Récit'?(st.min<=4?'Flash':st.min<=9?'Récit':'Long'):st.kind)+' · '+st.min+' min'+(st.meta?' · '+esc(st.meta.split(' · ')[0]):''))+'</p>'+
+    '<p class="meta">'+(hid==='eiffel'?'Flash · '+st.min+' min · Personnes':esc(st.kind==='Récit'?(st.min<=5?'Flash':st.min<=9?'Récit':'Long'):st.kind)+' · '+st.min+' min'+(st.meta?' · '+esc(st.meta.split(' · ')[0]):''))+'</p>'+
     '<div class="cta"><button class="btn light" data-open="'+hid+'">'+(r?IC.check+'Relire':IC.play+'Lire')+'</button><button class="btn glass" data-save="'+hid+'">'+(saved?IC.check+'Dans ma liste':IC.plus+'Ma liste')+'</button></div></div></section>'+
     '<button class="rand" data-random><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor"/><circle cx="12" cy="12" r="1.1" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor"/></svg>Une histoire au hasard</span><small>Surprenez-moi</small></button>'+homeExtra()+
     homeNew()+
@@ -3023,7 +3023,7 @@ function pickData(key){
   if(key.indexOf('soon:')===0){var x=SERIES[+key.slice(5)];return {p:x.p,c:x.c||'#F04A50',no:SNO[x.p]||String(60+(+key.slice(5))).padStart(3,'0'),front:x.n,title:x.n,
     meta:'Série · '+T[x.t]+' · bientôt',syn:x.syn,tag:x.tag,fmt:'Série',
     acts:'<button class="btn glass" data-go="close">Plus tard</button>'};}
-  var s=STORIES[key],sv=!!S.saved[key],fmt=s.min<=4?'Flash':s.min<=9?'Récit':'Long';
+  var s=STORIES[key],sv=!!S.saved[key],fmt=s.min<=5?'Flash':s.min<=9?'Récit':'Long';
   return {p:s.p,c:s.c,no:s.no,front:s.title,title:s.title,meta:(s.kind==='Récit'?fmt:s.kind)+' · '+s.min+' min · '+(s.series||s.terr)+(subName(subKey(key))&&subName(subKey(key))!==s.series?' · '+subName(subKey(key)):''),syn:(BLURB[s.p]&&BLURB[s.p].b)||s.syn,tag:(BLURB[s.p]&&BLURB[s.p].h)||s.quote,fmt:fmt,
     acts:'<button class="btn red" data-go="read" data-id="'+key+'">'+IC.play+'Lire</button>'+(S.read[key]?'<button class="btn glass" data-go="rate" data-id="'+key+'">'+rateLabel(key)+'</button><button class="btn glass" data-share="'+key+'" style="grid-column:1/-1">'+IC.share+'Partager l\'histoire</button>':inRec(key)?'<button class="btn glass" data-unrec="'+key+'">Retirer de la liste</button>':'<button class="btn glass" data-go="save" data-id="'+key+'">'+(sv?IC.check+'Dans ma liste':IC.plus+'Ma liste')+'</button>')};
 }
@@ -3311,7 +3311,7 @@ function storyCanvas(id){
     if(im)g.drawImage(im,px,py,pw,ph);else{g.fillStyle=c;g.fillRect(px,py,pw,ph);}
     g.restore();
     g.fillStyle='rgba(244,238,228,.62)';g.font='600 32px '+disp;if('letterSpacing' in g)g.letterSpacing='6px';
-    g.fillText(((s.kind==='Récit'?(s.min<=4?'Flash':s.min<=9?'Récit':'Long'):s.kind)+' · '+s.min+' MIN · '+(s.terr||'')).toUpperCase(),W/2,1306);if('letterSpacing' in g)g.letterSpacing='0px';
+    g.fillText(((s.kind==='Récit'?(s.min<=5?'Flash':s.min<=9?'Récit':'Long'):s.kind)+' · '+s.min+' MIN · '+(s.terr||'')).toUpperCase(),W/2,1306);if('letterSpacing' in g)g.letterSpacing='0px';
     function wrap(t,font,maxW){g.font=font;var w=t.split(' '),l=[],cur='';w.forEach(function(x){var tt=cur?cur+' '+x:x;if(g.measureText(tt).width>maxW&&cur){l.push(cur);cur=x;}else cur=tt;});if(cur)l.push(cur);return l;}
     var title=(s.title||'').toUpperCase(),fs=116,lines;
     for(;fs>=64;fs-=6){lines=wrap(title,'900 '+fs+'px '+disp,900);if(lines.length<=2)break;}
