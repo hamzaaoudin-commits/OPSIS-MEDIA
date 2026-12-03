@@ -290,6 +290,17 @@
   .tile .ttl{overflow-wrap:normal;word-break:normal;hyphens:none;position:absolute;left:8px;right:8px;bottom:8px;z-index:2;font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:23px;line-height:.92;text-shadow:0 2px 12px rgba(0,0,0,.6)}
   .tile .num{position:absolute;top:7px;right:8px;z-index:2;font-family:var(--disp);font-weight:800;font-size:13px;opacity:.85}
   /* carte collection : silhouette de dossier (onglet en haut à gauche), « COLLECTION » dans l'espace libre à droite de l'onglet */
+  .tile.vhcta{background:none;border:0;padding:0;text-align:left;color:inherit;font:inherit}
+  .vhcta .vhp{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;width:122px;height:183px;border-radius:8px;padding:12px;background:linear-gradient(180deg,#1b1012,#09090A);border:1px solid rgba(237,230,218,.16);box-sizing:border-box;position:relative;overflow:hidden}
+  .vhcta .vhp b{position:absolute;top:10px;left:12px;font:300 44px/1 var(--ui);color:#F04A50}
+  .vhcta .vhp i{font:900 20px/1 var(--disp);font-style:normal;letter-spacing:.04em;color:#EDE6DA}
+  .vhcta .vhs{display:block;margin-top:7px;font-size:12px;color:var(--dim)}
+  .vhw{padding:104px 20px 0}.vhk{margin:0;font:700 11px/1 var(--ui);letter-spacing:.2em;color:#F04A50}
+  .vht{margin:12px 0 0;font:900 30px/1.05 var(--disp);text-transform:uppercase;color:var(--bone)}
+  .vhl{margin:14px 0 18px;font:400 16px/1.55 var(--serif);color:var(--dim)}
+  .vhta{min-height:190px}.vhin{display:block;width:100%;margin-top:10px;height:46px;border-radius:12px;border:1px solid var(--line);background:var(--coal);color:var(--bone);padding:0 12px;font:inherit;font-size:16px;box-sizing:border-box}
+  .vhck{display:flex;gap:10px;align-items:flex-start;margin:16px 0 0;font-size:13.5px;line-height:1.45;color:var(--dim)}.vhck input{margin-top:2px;width:18px;height:18px;flex:none;accent-color:#F04A50}
+  .vhgo{width:100%;margin-top:18px}
   .tile.ctile{position:relative}
   .tile.ctile .poster{clip-path:url(#ctab)}
   .tile.ctile .ctag{position:absolute;top:0;left:calc(32.7% + 6px);height:16px;display:flex;align-items:center;font:700 9px/1 var(--ui);letter-spacing:.9px;color:rgba(237,230,218,.75);pointer-events:none;font-weight:800}
@@ -1698,6 +1709,26 @@ var MQD=DATA.D.MQD,MQSN="Marques",MQIDS=[];
     MQIDS.push(d.id);
   });
 })();
+var VHD=DATA.D.VHD||[],VHSN="Vos histoires",VHIDS=[];
+(function(){
+  function mins(w){return Math.max(3,Math.round(w/230));}
+  function syn(body){
+    for(var i=0;i<body.length;i++){var t=body[i];if('#@*'.indexOf(t.charAt(0))>=0)continue;
+      if(t.charAt(0)==='!')t=t.slice(1);
+      var re=/[.!?]+»?(?=\s|$)|»(?=\s+[A-ZÀ-Ý])/g,o='',m;while((m=re.exec(t))&&o.length<150)o=t.slice(0,m.index+m[0].length);
+      return (o||t).trim();}
+    return '';
+  }
+  var VHA=['#6FB5C4','#F04A50','#D98A5A'];
+  VHD.forEach(function(d,k){
+    if(GONE[d.id])return;
+    var w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
+    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:VHSN,terr:'Vos histoires',title:d.name,sub:d.sub,
+      meta:[d.dates,d.country,d.job].join(' · '),klabel:'VOS HISTOIRES · '+('0'+(k+1)).slice(-2),
+      body:d.body,quote:d.sub,no:'VH'+('0'+(k+1)).slice(-2),c:VHA[k%3],syn:syn(d.body),vh:1,src:d.src,g:0,next:null};
+    VHIDS.push(d.id);
+  });
+})();
 var LCD=DATA.D.LCD,LCSN="Licences",LCIDS=[];
 (function(){
   function mins(w){return Math.max(3,Math.round(w/230));}
@@ -2742,7 +2773,7 @@ function themeLayer(i,sub){
     (eps.length?'<div class="grid" style="padding-top:14px">'+eps.map(function(id){return epTile(id,dt,true);}).join('')+'</div>':'<div class="empty"><b>Bientôt</b>Les premières histoires de ce thème arrivent après le lancement.</div>')+
     '<div class="bottomspace"></div>';
 }
-function layerHTML(top){var t=top.type;return t==='read'?reader(top.id):t==='lib'?saved():t==='theme'?themeLayer(top.i,top.sub):t==='legal'?legalLayer(top.k):t==='search'?searchLayer():t==='col'?colLayer(top.k):t==='swk'?swkLayer(top):t==='allcols'?allColsLayer():t==='path'?pathLayer(top.k):t==='mycol'?myColLayer(top.i):t==='quotes'?quotesLayer():t==='set'?setLayer(top.k):t==='life'?lifeLayer(top.id):serie(top.key);}
+function layerHTML(top){var t=top.type;return t==='read'?reader(top.id):t==='lib'?saved():t==='theme'?themeLayer(top.i,top.sub):t==='legal'?legalLayer(top.k):t==='search'?searchLayer():t==='col'?colLayer(top.k):t==='swk'?swkLayer(top):t==='allcols'?allColsLayer():t==='vhsend'?vhLayer():t==='path'?pathLayer(top.k):t==='mycol'?myColLayer(top.i):t==='quotes'?quotesLayer():t==='set'?setLayer(top.k):t==='life'?lifeLayer(top.id):serie(top.key);}
 function renderLayer(){
   var top=S.stack[S.stack.length-1];
   if(!top){layer.classList.remove('in');return;}
@@ -3698,6 +3729,8 @@ var FAVC=['espions','evasions','casses','faussaires','tribunaux','disparus','hol
 function homeNew(){
   var ids=hr(DJIDS.slice().reverse().concat(SPIDS.concat(PEIDS,SCIDS,LCIDS,MQIDS).reverse()).filter(vis));   /* les histoires du jour publiées arrivent en tête */
   var h=ids.length?'<div class="shelf"><h2><span>Nouveautés <small>Dernières histoires ajoutées</small></span></h2><div class="rail">'+mixRail(ids,colObjs(COLLS.slice(-3).map(function(c){return c.k;}).reverse()))+'</div></div>':'';
+  var vv=VHIDS.filter(vis);
+  h+='<div class="shelf"><h2><span>Vos histoires <small>Ce qui arrive à des gens comme vous</small></span></h2><div class="rail"><button class="tile vhcta" data-vhopen="1" aria-label="Envoyer votre histoire"><span class="vhp"><b>+</b><i>VOTRE</i><i>HISTOIRE</i></span></button>'+vv.map(function(id){return epTile(id);}).join('')+'</div></div>';
   
   /* sélection éditoriale, classée selon les lectures, les enregistrements et les thèmes choisis par le lecteur */
   var rc=recoColls(999),rk={};rc.list.forEach(function(c,n){rk[c.k]=n;});
@@ -3771,6 +3804,16 @@ function acCards(list){var X=epIndex();return '<div class="cgrid">'+list.map(fun
 function acHtml(){var gs=acGroups(),one=gs.filter(function(g){return g.n===ACG;})[0];
   if(one)return acCards(one.list);
   return gs.map(function(g){return '<section class="cgroup"><h2>'+esc(g.n)+'</h2>'+acCards(g.list)+'</section>';}).join('');}
+function vhLayer(){
+  return '<div class="rbar"><button class="circle" data-back aria-label="Retour">'+IC.back+'</button><span class="rt">Vos histoires</span><span style="width:38px"></span></div>'+
+  '<div class="vhw"><p class="vhk">ENVOYEZ LA VÔTRE</p><h1 class="vht">Il vous est arrivé quelque chose d\'incroyable ?</h1>'+
+  '<p class="vhl">À vous, ou à quelqu\'un que vous connaissez. Collez ici votre texte tel qu\'il est : pas besoin de le mettre en forme. Nous choisissons les histoires que nous publions, nous les reprenons avec vous au format OPSIS, et rien n\'est publié sans votre accord. Vous pouvez rester anonyme.</p>'+
+  '<textarea id="vhtxt" class="ta vhta" rows="9" placeholder="Collez votre histoire ici" aria-label="Votre histoire"></textarea>'+
+  '<input id="vhsig" class="vhin" type="text" maxlength="60" autocomplete="off" placeholder="Comment signer (facultatif)" aria-label="Comment signer">'+
+  '<input id="vhmail" class="vhin" type="email" maxlength="120" autocomplete="email" placeholder="Votre e-mail, pour vous répondre" aria-label="Votre e-mail">'+
+  '<label class="vhck"><input id="vhok" type="checkbox"><span>Ce texte est de moi, ou son auteur m\'a autorisé à l\'envoyer. Les faits racontés sont vrais.</span></label>'+
+  '<button class="btn red vhgo" data-vhsend="1">Envoyer mon histoire</button></div><div class="bottomspace"></div>';
+}
 function allColsLayer(){
   ACG='';var gs=acGroups();
   var chips='<div class="terr" id="acg">'+[''].concat(gs.map(function(g){return g.n;})).map(function(n){return '<button data-acg="'+esc(n)+'" aria-pressed="'+(n===ACG)+'">'+(n?esc(n):'Toutes')+'</button>';}).join('')+'</div>';
@@ -4041,7 +4084,7 @@ function gift(id){
   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt+' '+url).then(done).catch(function(){prompt('Copiez ce lien',url);done();});else{prompt('Copiez ce lien',url);done();}
 }
 function reportSheet(id){var s=STORIES[id];return '<div class="grab"></div><h3 class="sth">Signaler une erreur</h3><p class="hint" style="padding:0 0 12px">Une date, un nom, un fait vous semble inexact dans « '+esc(s.title)+' » ? Dites-nous lequel, avec votre source si vous en avez une. Nous vérifions chaque signalement.</p><textarea id="rpt" class="ta" rows="5" maxlength="1200" placeholder="Le passage concerné, et ce qui vous semble inexact" aria-label="Votre signalement"></textarea><div class="row2"><button class="btn glass" data-closesettings>Annuler</button><button class="btn red" data-rptsend="'+id+'">Envoyer</button></div>';}
-function srcBlock(id){var s=STORIES[id];return '<div class="srcwrap">'+((s.book||s.ar||s.cs||s.fa||s.pa||s.sv||s.cb||s.ev||s.im||s.es||s.pn||s.ex||s.ce||s.fi||s.di||s.pr||s.mq||s.lc||s.sc||s.pe||s.sp||s.ld||s.vc||s.du||s.tm)&&s.src?srcHTML(s.src):'<p class="src"><b>Sources.</b> Prototype : les sources vérifiées apparaîtront ici avant publication.</p>')+finNote(id)+'<div class="srep"><button class="btn glass sm2" data-report="'+id+'">'+IC.flag+'Signaler une erreur</button></div></div>';}
+function srcBlock(id){var s=STORIES[id];return '<div class="srcwrap">'+((s.book||s.ar||s.cs||s.fa||s.pa||s.sv||s.cb||s.ev||s.im||s.es||s.pn||s.ex||s.ce||s.fi||s.di||s.pr||s.mq||s.vh||s.lc||s.sc||s.pe||s.sp||s.ld||s.vc||s.du||s.tm)&&s.src?srcHTML(s.src):'<p class="src"><b>Sources.</b> Prototype : les sources vérifiées apparaîtront ici avant publication.</p>')+finNote(id)+'<div class="srep"><button class="btn glass sm2" data-report="'+id+'">'+IC.flag+'Signaler une erreur</button></div></div>';}
 function tailExtra(id){
   var s=STORIES[id];
   return starsHTML(id)+quizHTML(id)+
@@ -4720,6 +4763,16 @@ function featClick(b,d){
   if(top&&top.type==='search'&&(d.pick||d.col||d.path||d.terr!==undefined)&&QCUR.trim())addHist(QCUR);
   if(d.wrapped){wrOpen(d.wrapped);return true;}
   if(d.hall){push({type:'allcols'});return true;}
+  if(d.vhopen){push({type:'vhsend'});return true;}
+  if(d.vhsend){var vt=((document.getElementById('vhtxt')||{}).value||'').trim(),vs=((document.getElementById('vhsig')||{}).value||'').trim(),vm=((document.getElementById('vhmail')||{}).value||'').trim(),vok=document.getElementById('vhok');
+    if(vt.length<200){toast('Collez votre histoire (200 caractères au minimum)');return true;}
+    if(!vok||!vok.checked){toast('Cochez la case de confirmation');return true;}
+    var vb='Signature : '+(vs||'anonyme')+'\nContact : '+(vm||'non indiqué')+'\n\n';
+    try{if(navigator.clipboard)navigator.clipboard.writeText(vb+vt);}catch(e){}
+    var vq=vb+vt,vlong=encodeURIComponent(vq).length>6000;
+    if(vlong)vq=vb+vt.slice(0,1500)+'\n\n[Texte complet copié dans le presse-papiers : collez-le ici.]';
+    try{window.open('mailto:hamza@gostrawberryprod.com?subject='+encodeURIComponent('OPSIS · Vos histoires · envoi')+'&body='+encodeURIComponent(vq),'_self');}catch(e){}
+    toast('Votre histoire est prête à être envoyée.');return true;}
   if(d.col){push({type:'col',k:d.col});return true;}
   if(d.path){push({type:'path',k:d.path});return true;}
   if(d.mycol!==undefined){push({type:'mycol',i:+d.mycol});return true;}
