@@ -1,5 +1,5 @@
 {
- "fmt": 3,
+ "fmt": 5,
  "name": "Le jour où mes parents m'ont fait enlever",
  "sub": "Connecticut, 1989 — Deux inconnus réveillent une adolescente de quinze ans au milieu de la nuit. Elle passera quatre-vingt-six jours dans le désert de l'Utah, dans un programme que ses parents ont payé.",
  "dates": "1989",
@@ -11,20 +11,29 @@
  ],
  "body": [
   "Une nuit de mai 1989, au Connecticut, deux hommes que je ne connais pas me réveillent dans ma chambre. J'ai quinze ans. Je n'étais pas une mauvaise fille : mes rapports avec mes parents étaient tendus, comme ceux de beaucoup d'adolescents, et rien de ce que j'avais fait ne me semblait justifier ce qui allait arriver.",
+  "Je me souviens surtout du silence. Ce n'est pas le bruit d'une dispute ni celui d'une porte qui claque : c'est celui d'une maison où tout a été préparé à l'avance, sans que personne m'ait prévenue. Je comprends, en un instant, que mes parents savent, et que la scène qui se déroule dans ma chambre a été organisée avec leur accord. Cette idée fait plus mal que les menottes.",
   "Les deux hommes sont grands. Le chien n'a pas aboyé, et la maison est silencieuse.",
   "Ils me disent de m'habiller et que je pars avec eux. Ils me tendent un mot de l'écriture de mon père : il y a écrit que c'est pour mon bien. J'essaie de m'enfuir, et on me met des menottes.",
   "On m'emmène à l'aéroport, puis dans un jet privé, où on me donne à manger. En Utah, on me remet à deux autres personnes. Je pleure.",
+  "Pendant tout le trajet, je cherche une explication qui tienne. Je repasse en boucle les semaines précédentes, mes disputes, mes silences, mes réponses sèches, et je ne trouve rien qui égale ce qui m'arrive. On ne me dit pas où nous allons ni combien de temps cela durera. Les adultes autour de moi ont l'air de faire leur travail, et ce calme me fait peur.",
   "# Le désert",
   "Dans une remorque, au milieu du désert, on me fouille entièrement, déshabillée. On me donne un poncho militaire, des couvertures, des rations et une boîte de soupe au poulet. Puis on m'emmène encore plus loin dans le noir.",
+  "Je n'ai jamais été aussi exposée. On m'enlève mes vêtements, mes affaires, ce qui me reste d'un monde que je croyais le mien, et on me donne en échange un poncho et quelques rations. J'ai quinze ans, et en quelques minutes, plus rien de ce qui m'appartenait ne m'appartient.",
   "Autour d'un feu, il y a une quinzaine d'enfants. Ils ont l'air mal nourris et pas lavés. Des moniteurs me présentent. Les autres prennent mon chewing-gum et demandent ma soupe. Une fille m'empêche de la donner. Il n'y a pas de tentes : on dort sous des ponchos. Je ne dors pas.",
+  "Autour du feu, personne ne m'accueille vraiment. Les autres ont déjà appris ce que je n'ai pas encore compris : ici, tout se partage, tout se prend, et rien n'est acquis. Je comprendrai vite que cette dureté n'est pas seulement de la méchanceté, mais aussi une façon de survivre quand on n'a presque rien.",
   "On m'explique que c'est un programme de survie extrême pour les enfants que leurs parents jugent difficiles. Je resterai soixante-trois jours si je coopère, et plus longtemps sinon.",
   "Les journées passent à marcher avec un sac, à porter des pierres, avec très peu d'eau. Il n'y a pas de papier toilette. J'ai trois culottes, et je peux rarement me laver. Les enfants se protègent entre eux et partagent la nourriture qu'ils volent aux moniteurs. Beaucoup viennent de familles riches.",
+  "Le corps s'habitue avant la tête. Je finis par connaître le poids du sac, la soif, la façon de marcher en économisant mes forces. Mais l'esprit ne s'habitue pas. Il y a les heures de marche où je ne pense à rien d'autre qu'à la maison, à ma chambre, à mon lit, et les nuits sans sommeil sous le poncho, à attendre que la nuit passe.",
   "Les moniteurs me traitent de menteuse. Un jour, je dis que je suis trop malade pour marcher. Ils m'ignorent jusqu'à ce que je m'effondre. On m'emmène à l'hôpital, où je suis soignée pendant une semaine pour une infection des reins. En chemin, on s'arrête dans un grand magasin pour que j'aie des vêtements propres. Le regard des gens m'ébranle, et mon propre reflet aussi : je ne me reconnais plus. Ensuite, je retourne dans le désert.",
   "Avec mes parents, nous nous écrivons. Les lettres de mes parents contiennent des exigences sur mon comportement. Moi, j'écris que je les aime et qu'ils me manquent, mais au fond, j'éprouve du ressentiment.",
+  "Ces lettres sont un étrange exercice. Je sais qu'elles seront lues, et je m'applique à écrire ce qu'on attend de moi. Ce n'est pas tout à fait un mensonge : je les aime, et ils me manquent. Mais sous chaque phrase, il y a ce que je ne dis pas, et que je ne peux pas dire à des gens qui ont signé pour que je sois là.",
   "Au bout de quatre-vingt-six jours, soit bien plus que les soixante-trois annoncés, je cours un parcours de huit miles, avec les baskets que j'avais aux pieds en partant de la maison, pour retrouver mes parents. Mon père me serre dans ses bras. On m'envoie ensuite en pensionnat.",
+  "Quand je retrouve mon père, je ne sais pas ce que je ressens. Du soulagement, bien sûr, de la fatigue, et aussi quelque chose qui ressemble à de la méfiance. Je suis libérée, mais pas rassurée. Je ne sais pas encore que cette méfiance va m'accompagner longtemps.",
   "# Ce qu'il en reste",
   "Je ne changerais rien à ce qui s'est passé. Cela m'a montré ma propre résistance, et j'ai rencontré des gens bien. Je ne le souhaiterais à personne. Cela a abîmé ma capacité à faire confiance. Je dors avec un marteau près de mon lit, et je cache encore de la nourriture.",
-  "Mon père est mort depuis. Je travaille encore à ma relation avec ma mère. Mes parents m'ont dit plus tard que le programme leur avait coûté seize mille dollars. Je le considère comme une grosse erreur, et une erreur chère."
+  "Mon père est mort depuis. Je travaille encore à ma relation avec ma mère. Mes parents m'ont dit plus tard que le programme leur avait coûté seize mille dollars. Je le considère comme une grosse erreur, et une erreur chère.",
+  "Quand j'y repense aujourd'hui, ce n'est pas le désert que je revois en premier, mais cette chambre, la nuit, et les deux silhouettes au pied de mon lit. C'est là que quelque chose s'est brisé, bien avant le premier kilomètre de marche, et c'est là aussi que je reviens quand je cherche à comprendre pourquoi la confiance, chez moi, met si longtemps à revenir.",
+  "Je raconte cette histoire sans chercher à désigner un coupable. Le mot de mon père disait que c'était pour mon bien, et je veux croire qu'il le pensait. Cela ne rend pas ce que j'ai vécu plus doux, mais cela le rend plus compliqué à porter. On peut avoir été aimée et blessée par la même décision, et il faut parfois toute une vie pour faire tenir les deux ensemble."
  ],
  "blurb": {
   "b": "Une nuit de mai 1989, deux inconnus réveillent une adolescente de quinze ans dans sa chambre du Connecticut. Ils lui tendent un mot de son père, la menottent et l'emmènent en jet privé jusqu'au désert de l'Utah. Soixante-trois jours, lui promet-on. Il y en aura quatre-vingt-six, et ses parents ont payé.",
