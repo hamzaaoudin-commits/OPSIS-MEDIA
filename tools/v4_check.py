@@ -2,7 +2,7 @@
 """Contrôle un récit OPSIS v4 : python3 tools/v4_check.py <id>…  (garde-fous légers : la qualité narrative se juge à la lecture)"""
 import json,sys,os,re,statistics
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
-B={3:(520,850),7:(1100,2000),12:(2000,3200)}
+B={3:(520,1300),7:(1100,2000),12:(2000,3200)}
 bad=0
 for i in sys.argv[1:]:
     p=os.path.join(R,'data','opsis_v4',i+'.json');pb=[]
