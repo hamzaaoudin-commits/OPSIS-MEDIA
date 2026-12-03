@@ -17,7 +17,7 @@ def card(i,svg,n):
     """Fiche « récap » : cadre fin, couverture en médaillon, bandeau vertical rouge pleine hauteur à gauche."""
     inner=svg[svg.index('>')+1:svg.rindex('</svg>')]
     return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">'
-     '<rect width="200" height="300" fill="#0a0a0b"/><rect x="1" y="1" width="198" height="298" fill="none" stroke="#EDE6DA" stroke-opacity=".7" stroke-width="2"/>'
+     '<rect width="200" height="300" fill="#0a0a0b"/>'
      '<g clip-path="url(#zc%s)"><g transform="translate(114 100) scale(.62) translate(-100 -150)">%s</g></g>'
      '<circle cx="114" cy="100" r="66" fill="none" stroke="#EDE6DA" stroke-width="2.5"/>'
      '<rect x="0" y="0" width="28" height="300" fill="url(#gt%s)"/>'
