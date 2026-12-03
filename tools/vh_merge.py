@@ -18,11 +18,11 @@ def card(i,svg,n):
     inner=svg[svg.index('>')+1:svg.rindex('</svg>')]
     return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">'
      '<rect width="200" height="300" fill="#0a0a0b"/>'
-     '<g clip-path="url(#zc%s)"><g transform="translate(114 100) scale(.62) translate(-100 -150)">%s</g></g>'
-     '<circle cx="114" cy="100" r="66" fill="none" stroke="#EDE6DA" stroke-width="2.5"/>'
+     '<g clip-path="url(#zc%s)"><g transform="translate(114 104) scale(.66) translate(-100 -150)">%s</g></g>'
+     '<circle cx="114" cy="104" r="70" fill="none" stroke="#EDE6DA" stroke-width="2.5"/>'
      '<rect x="0" y="0" width="28" height="300" fill="url(#gt%s)"/>'
      '<text transform="translate(18 150) rotate(-90)" text-anchor="middle" style="font-family:var(--disp);font-weight:800;font-size:12px;letter-spacing:2.4px" fill="#EDE6DA">VOS HISTOIRES · N°%02d</text>'
-     '<defs><clipPath id="zc%s"><circle cx="114" cy="100" r="66"/></clipPath><linearGradient id="gt%s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B71C26"/><stop offset="1" stop-color="#8E141D"/></linearGradient></defs></svg>')%(i,inner,i,n,i,i)
+     '<defs><clipPath id="zc%s"><circle cx="114" cy="104" r="70"/></clipPath><linearGradient id="gt%s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B71C26"/><stop offset="1" stop-color="#8E141D"/></linearGradient></defs></svg>')%(i,inner,i,n,i,i)
 RED='#F04A50';BONE='#EDE6DA'
 COV={
 # coque retournée, poche d'air, eau
