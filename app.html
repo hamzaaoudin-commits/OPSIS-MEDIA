@@ -4157,7 +4157,7 @@ function wrSlides(w){
   var ar=w.t1!==null?ARCH[THEMES[w.t1].k]||['Le Lecteur','']:['Le Lecteur',''];
   var sl=[];
   /* 0 · ouverture */
-  sl.push({bg:'#D2232C',c:'#09090A',lt:1,h:'<p class="wk">OPSIS · VOTRE RÉCAP</p><div class="wh" style="font-size:clamp(70px,25vw,120px)">'+esc(mois)+'</div><p class="wp" style="font-weight:600">Voici votre mois en histoires vraies.</p><p class="wk" style="margin-top:30px">'+(w.demo?'EXEMPLE AVEC DES LECTURES FICTIVES':'TOUCHEZ POUR CONTINUER')+'</p>'});
+  sl.push({bg:'#D2232C',c:'#09090A',lt:1,h:'<p class="wk">OPSIS · VOTRE RÉCAP</p><div class="wh" style="font-size:clamp(44px,15.5vw,100px);overflow-wrap:anywhere">'+esc(mois)+'</div><p class="wp" style="font-weight:600">Voici votre mois en histoires vraies.</p><p class="wk" style="margin-top:30px">'+(w.demo?'EXEMPLE AVEC DES LECTURES FICTIVES':'TOUCHEZ POUR CONTINUER')+'</p>'});
   /* 1 · total */
   sl.push({bg:'radial-gradient(120% 70% at 50% 0,#4a0c12,#09090A 65%)',c:'#EDE6DA',h:'<p class="wk" style="color:#F04A50">VOUS AVEZ LU</p><div class="wbig" style="margin-top:22px" data-cnt="'+w.n+'">0</div><div class="wh" style="margin-top:8px">histoire'+(w.n>1?'s':'')+'</div><p class="wp">Soit <b>'+wrTime(w.min)+'</b> de lecture. '+(w.min>=110?'Plus qu\'un film.':w.min>=45?'Plus qu\'un épisode de série.':'Un bon début.')+'</p>'});
   /* 2 · calendrier */
@@ -4186,7 +4186,7 @@ function wrSlides(w){
 
 function wrDeck(){
   if(!WR||!WR.w.recs)return;var h=WR.el.querySelector('#wrd');if(!h)return;var r=WR.w.recs,i=WR.ri||0;
-  if(i>=r.length){h.innerHTML='<div class="swk-end"><b>Vous avez fait le tour</b><p>Vos trois conseils ont été vus.</p><button class="btn light" data-wrdreset style="margin:0 auto">Les revoir</button></div>';return;}
+  if(i>=r.length){h.innerHTML='<div class="swk-end"><b>Vous avez fait le tour</b><p>Vos trois conseils ont été vus.</p></div>';var hn=WR.el.querySelector('.wrhint');if(hn)hn.style.display='none';return;}
   var nx=r[i+1];
   h.innerHTML='<div class="swk-stack"><div class="swk-back">'+(nx&&STORIES[nx]?poster(STORIES[nx].p):'')+'</div>'+swkCard(r[i],'wrCard')+'</div><p class="wcnt">'+(i+1)+' / '+r.length+'</p>';
   if(typeof artScan==='function')artScan();
