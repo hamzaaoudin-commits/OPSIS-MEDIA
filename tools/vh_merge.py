@@ -122,6 +122,15 @@ for f in sorted(glob.glob(os.path.join(R,'data','opsis_v4','[ov][hg]*.json'))):
     else:L[k]=rec
     d['TH'][i]=TH[i];d['YR'][i]=x['yr'];d['BLURB'][i]=x['blurb'];d['FMT'][i]=x['fmt'];d['FIN'][i]={'n':x['note']}
     t,b,lt,sh=COV[i];cv[i]=card(i,S(i,t,b,lt,sh),int(i[2:])) if fam=='VHD' else S(i,t,b,lt,sh)
+
+# couverture « Votre histoire » (même dessin que la tuile de l'accueil) pour la grande vue
+import re
+_sh=open(os.path.join(R,'src','shell.html'),encoding='utf-8').read()
+_m=re.search(r'<svg class="vhsv" viewBox="0 0 200 300" aria-hidden="true">(.*?)</svg>',_sh,re.S)
+_in=_m.group(1).replace('id="vcg"','id="gvcg"').replace('url(#vcg)','url(#gvcg)')
+cv['vhcta']=('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">'+_in+
+ '<text x="100" y="24" text-anchor="middle" style="font-family:var(--disp);font-weight:800;font-size:11px;letter-spacing:1.6px" fill="#EDE6DA">LES HISTOIRES</text>'
+ '<text x="100" y="38" text-anchor="middle" style="font-family:var(--disp);font-weight:800;font-size:11px;letter-spacing:1.6px" fill="#EDE6DA">DE LA COMMUNAUTÉ</text></svg>')
 json.dump(d,open(C,'w'),ensure_ascii=False,separators=(',',':'))
 json.dump(cv,open(CV,'w'),ensure_ascii=False,separators=(',',':'))
 print(len(d['D']['VHD']),'vos histoires,',len(d['D']['OGD']),'originals')
