@@ -246,13 +246,26 @@
   .vhcta .vhp b{position:absolute;top:10px;left:12px;font:300 44px/1 var(--ui);color:#F04A50}
   .vhcta .vhp i{font:900 20px/1 var(--disp);font-style:normal;letter-spacing:.04em;color:#EDE6DA}
   .vhcta .vhs{display:block;margin-top:7px;font-size:12px;color:var(--dim)}
-  .vhw{padding:104px 20px 0}.vhk{margin:0;font:700 11px/1 var(--ui);letter-spacing:.2em;color:#F04A50}
-  .vht{margin:12px 0 0;font:900 30px/1.05 var(--disp);text-transform:uppercase;color:var(--bone)}
-  .vhl{margin:14px 0 18px;font:400 16px/1.55 var(--serif);color:var(--dim)}
-  .vhta{min-height:190px}.vhin{display:block;width:100%;margin-top:10px;height:46px;border-radius:12px;border:1px solid var(--line);background:var(--coal);color:var(--bone);padding:0 12px;font:inherit;font-size:16px;box-sizing:border-box}
-  .vhck{display:flex;gap:10px;align-items:flex-start;margin:16px 0 0;font-size:13.5px;line-height:1.45;color:var(--dim)}.vhck input{margin-top:2px;width:18px;height:18px;flex:none;accent-color:#F04A50}
-  .vhgo{width:100%;margin-top:18px}
-  .vhfile{display:flex;align-items:center;margin-top:10px;min-height:46px;border-radius:12px;border:1px dashed rgba(237,230,218,.28);padding:0 12px;color:var(--dim);font-size:15px;cursor:pointer;overflow:hidden}.vhfile input{position:absolute;opacity:0;width:1px;height:1px}.vhfile em{font-style:normal;color:var(--faint)}.vhfile.has{color:var(--bone);border-style:solid}
+  .vhw{padding:0 0 8px}
+  .vhhero{position:relative;height:360px;overflow:hidden}.vhart{position:absolute;inset:0;width:100%;height:100%;display:block}
+  .vhtt{position:absolute;left:20px;right:20px;bottom:6px}
+  .vhk{margin:0;font:700 11px/1 var(--ui);letter-spacing:.2em;color:#F04A50}
+  .vht{margin:10px 0 0;font:900 50px/.95 var(--disp);text-transform:uppercase;color:var(--bone)}
+  .vhl{margin:16px 20px 0;font:400 17px/1.55 var(--serif);color:var(--dim)}
+  .vhsteps{margin:22px 20px 0;border-top:1px solid var(--line)}
+  .vhst{display:flex;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+  .vhst i{font:900 22px/1 var(--disp);font-style:normal;color:var(--red-type);flex:none;width:30px}
+  .vhst b{display:block;font:700 16px/1.25 var(--ui);color:var(--bone)}.vhst span{display:block;margin-top:3px;font-size:14px;line-height:1.45;color:var(--dim)}
+  .vhcard{margin:24px 20px 0;padding:18px 16px 18px;border-radius:18px;background:var(--coal);border:1px solid var(--line)}
+  .vhlab{display:flex;justify-content:space-between;align-items:baseline;font:700 11px/1 var(--ui);letter-spacing:.18em;color:var(--faint)}.vhlab em{font-style:normal;letter-spacing:0;font-weight:500;font-size:12px}
+  .vhta{display:block;width:100%;margin-top:12px;min-height:220px;border:0;border-radius:12px;background:#0b0b0d;color:var(--bone);padding:14px;font:400 17px/1.6 var(--serif);resize:none;box-sizing:border-box;outline:1px solid rgba(237,230,218,.08)}.vhta:focus{outline-color:rgba(240,74,80,.7)}
+  .vhta::placeholder{color:rgba(237,230,218,.32)}
+  .vhfile{position:relative;display:flex;align-items:center;gap:10px;margin-top:10px;min-height:48px;border-radius:12px;border:1px dashed rgba(237,230,218,.26);padding:0 14px;color:var(--dim);font-size:15px;cursor:pointer;overflow:hidden}.vhfile svg{width:20px;height:20px;flex:none;color:#F04A50}.vhfile input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}.vhfile em{font-style:normal;color:var(--faint);margin-left:4px;font-size:13px}.vhfile.has{color:var(--bone);border-style:solid;border-color:rgba(240,74,80,.6)}
+  .vhin{display:block;width:100%;margin-top:10px;height:50px;border-radius:12px;border:0;outline:1px solid rgba(237,230,218,.1);background:#0b0b0d;color:var(--bone);padding:0 14px;font:inherit;font-size:16px;box-sizing:border-box}.vhin:focus{outline-color:rgba(240,74,80,.7)}.vhin::placeholder{color:rgba(237,230,218,.34)}
+  .vhck{display:flex;gap:12px;align-items:flex-start;margin:18px 0 0;font-size:13.5px;line-height:1.5;color:var(--dim);cursor:pointer}.vhck input{position:absolute;opacity:0;width:1px;height:1px}
+  .vhck i{flex:none;width:22px;height:22px;border-radius:7px;border:1.5px solid rgba(237,230,218,.35);margin-top:0;position:relative;box-sizing:border-box}.vhck input:checked+i{background:#D2232C;border-color:#D2232C}.vhck input:checked+i:after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .vhbar{position:sticky;bottom:0;margin-top:18px;padding:22px 20px calc(14px + env(safe-area-inset-bottom,0px));background:linear-gradient(180deg,rgba(9,9,10,0),#09090A 38%);text-align:center}
+  .vhgo{width:100%;height:54px;font-size:17px}.vhbar small{display:block;margin-top:10px;font-size:12px;color:var(--faint)}
   .tile.ctile{position:relative}
   .tile.ctile .poster{clip-path:url(#ctab)}
   .tile.ctile .ctag{position:absolute;top:0;left:calc(32.7% + 6px);height:16px;display:flex;align-items:center;font:700 9px/1 var(--ui);letter-spacing:.9px;color:rgba(237,230,218,.75);pointer-events:none;font-weight:800}
@@ -3721,8 +3734,8 @@ function searchLayer(){
   return '<div class="rbar solid"><button class="circle" data-back aria-label="Retour">'+IC.back+'</button><span class="rt" style="opacity:1">Recherche</span><span style="width:38px"></span></div>'+
     '<div class="qwrap"><label class="qbox">'+IC.search+'<input id="q" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Titre, personnage, événement, thème" aria-label="Rechercher une histoire" value="'+esc(QCUR)+'"></label></div><div id="qres">'+searchBody(QCUR)+'</div><div class="bottomspace"></div>';
 }
-lv.addEventListener('change',function(e){if(e.target&&e.target.id==='vhfile'){var f=e.target.files&&e.target.files[0],l=e.target.parentNode,n=document.getElementById('vhfn');if(n)n.textContent=f?f.name:'Ou joindre un document';if(l)l.classList.toggle('has',!!f);}});
-lv.addEventListener('input',function(e){if(e.target&&e.target.id==='q'){QCUR=e.target.value;document.getElementById('qres').innerHTML=searchBody(QCUR);}
+lv.addEventListener('change',function(e){if(e.target&&e.target.id==='vhfile'){var f=e.target.files&&e.target.files[0],l=e.target.parentNode,n=document.getElementById('vhfn');if(n)n.textContent=f?f.name:'Joindre un document';if(l)l.classList.toggle('has',!!f);}});
+lv.addEventListener('input',function(e){if(e.target&&e.target.id==='vhtxt'){var cn=document.getElementById('vhcnt');if(cn)cn.textContent=e.target.value.length.toLocaleString('fr-FR')+' caractères';}if(e.target&&e.target.id==='q'){QCUR=e.target.value;document.getElementById('qres').innerHTML=searchBody(QCUR);}
   if(e.target&&e.target.id==='qnote'){/* saisie d'une note : rien à faire avant validation */}});
 lv.addEventListener('keydown',function(e){if(e.target&&e.target.id==='q'&&e.key==='Enter'){addHist(QCUR);e.target.blur();}
   if(e.target&&e.target.id==='newcol'&&e.key==='Enter'){e.preventDefault();var b=document.querySelector('[data-colnew]');if(b)b.click();}});
@@ -3758,15 +3771,20 @@ function acHtml(){var gs=acGroups(),one=gs.filter(function(g){return g.n===ACG;}
   if(one)return acCards(one.list);
   return gs.map(function(g){return '<section class="cgroup"><h2>'+esc(g.n)+'</h2>'+acCards(g.list)+'</section>';}).join('');}
 function vhLayer(){
+  var art='<svg class="vhart" viewBox="0 0 390 360" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><defs><linearGradient id="vhg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A1218"/><stop offset=".62" stop-color="#1A0A0C"/><stop offset="1" stop-color="#09090A"/></linearGradient><linearGradient id="vhf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#09090A" stop-opacity="0"/><stop offset="1" stop-color="#09090A"/></linearGradient></defs><rect width="390" height="360" fill="url(#vhg)"/><g transform="translate(0,-52)"><circle cx="262" cy="136" r="96" fill="#EDE6DA" opacity=".93"/><g transform="rotate(-9 170 170)"><rect x="104" y="64" width="128" height="164" rx="5" fill="#EDE6DA"/><rect x="120" y="92" width="84" height="5" rx="2" fill="#4A1218"/><rect x="120" y="110" width="96" height="3" rx="1.5" fill="#4A1218" opacity=".5"/><rect x="120" y="122" width="90" height="3" rx="1.5" fill="#4A1218" opacity=".5"/><rect x="120" y="134" width="96" height="3" rx="1.5" fill="#4A1218" opacity=".5"/><rect x="120" y="146" width="70" height="3" rx="1.5" fill="#4A1218" opacity=".5"/><rect x="120" y="164" width="96" height="3" rx="1.5" fill="#4A1218" opacity=".5"/><rect x="120" y="176" width="82" height="3" rx="1.5" fill="#4A1218" opacity=".5"/></g><g transform="rotate(8 270 190)"><rect x="214" y="104" width="122" height="156" rx="5" fill="#D9CFBF"/><rect x="230" y="130" width="70" height="5" rx="2" fill="#09090A"/><rect x="230" y="148" width="90" height="3" rx="1.5" fill="#09090A" opacity=".45"/><rect x="230" y="160" width="84" height="3" rx="1.5" fill="#09090A" opacity=".45"/><rect x="230" y="172" width="90" height="3" rx="1.5" fill="#09090A" opacity=".45"/><rect x="230" y="184" width="56" height="3" rx="1.5" fill="#09090A" opacity=".45"/><rect x="230" y="214" width="46" height="14" rx="2" fill="#D2232C"/></g></g><rect y="150" width="390" height="210" fill="url(#vhf)"/></svg>';
+  function step(n,t,d){return '<div class="vhst"><i>'+n+'</i><div><b>'+t+'</b><span>'+d+'</span></div></div>';}
   return '<div class="rbar"><button class="circle" data-back aria-label="Retour">'+IC.back+'</button><span class="rt">Vos histoires</span><span style="width:38px"></span></div>'+
-  '<div class="vhw"><p class="vhk">ENVOYEZ LA VÔTRE</p><h1 class="vht">Il vous est arrivé quelque chose d\'incroyable ?</h1>'+
-  '<p class="vhl">À vous, ou à quelqu\'un que vous connaissez. Collez ici votre texte tel qu\'il est : pas besoin de le mettre en forme. Nous choisissons les histoires que nous publions, nous les reprenons avec vous au format OPSIS, et rien n\'est publié sans votre accord. Vous pouvez rester anonyme.</p>'+
-  '<textarea id="vhtxt" class="ta vhta" rows="9" placeholder="Collez votre histoire ici" aria-label="Votre histoire"></textarea>'+
-  '<label class="vhfile"><input id="vhfile" type="file" accept=".txt,.pdf,.doc,.docx,.rtf,.odt,.pages,text/plain,application/pdf"><span id="vhfn">Ou joindre un document <em>(PDF, Word, texte)</em></span></label>'+
+  '<div class="vhw"><div class="vhhero">'+art+'<div class="vhtt"><p class="vhk">VOS HISTOIRES</p><h1 class="vht">À vous de raconter</h1></div></div>'+
+  '<p class="vhl">Il vous est arrivé quelque chose d\'incroyable, ou à quelqu\'un que vous connaissez ? Envoyez-le-nous tel quel, sans mise en forme. Nous choisissons, nous écrivons avec vous, et rien n\'est publié sans votre accord.</p>'+
+  '<div class="vhsteps">'+step('01','Vous envoyez','Votre texte collé, ou un document.')+step('02','Nous choisissons','La rédaction retient les histoires qui entrent dans OPSIS.')+step('03','Nous l\'écrivons avec vous','Au format OPSIS, relu et validé par vous avant toute publication.')+'</div>'+
+  '<div class="vhcard"><div class="vhlab"><span>VOTRE HISTOIRE</span><em id="vhcnt">0</em></div>'+
+  '<textarea id="vhtxt" class="vhta" rows="10" placeholder="Collez votre histoire ici" aria-label="Votre histoire"></textarea>'+
+  '<label class="vhfile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5l-8.6 8.6a5.5 5.5 0 0 1-7.8-7.8l8.6-8.6a3.7 3.7 0 0 1 5.2 5.2l-8.6 8.6a1.8 1.8 0 0 1-2.6-2.6l7.9-7.9"/></svg><span id="vhfn">Joindre un document <em>PDF, Word, texte</em></span><input id="vhfile" type="file" accept=".txt,.pdf,.doc,.docx,.rtf,.odt,.pages,text/plain,application/pdf"></label>'+
+  '<div class="vhlab" style="margin-top:20px"><span>VOUS</span></div>'+
   '<input id="vhsig" class="vhin" type="text" maxlength="60" autocomplete="off" placeholder="Comment signer (facultatif)" aria-label="Comment signer">'+
   '<input id="vhmail" class="vhin" type="email" maxlength="120" autocomplete="email" placeholder="Votre e-mail, pour vous répondre" aria-label="Votre e-mail">'+
-  '<label class="vhck"><input id="vhok" type="checkbox"><span>Ce texte est de moi, ou son auteur m\'a autorisé à l\'envoyer. Les faits racontés sont vrais.</span></label>'+
-  '<button class="btn red vhgo" data-vhsend="1">Envoyer mon histoire</button></div><div class="bottomspace"></div>';
+  '<label class="vhck"><input id="vhok" type="checkbox"><i></i><span>Ce texte est de moi, ou son auteur m\'a autorisé à l\'envoyer. Les faits racontés sont vrais.</span></label></div>'+
+  '<div class="vhbar"><button class="btn red vhgo" data-vhsend="1">Envoyer mon histoire</button><small>Anonymat possible · Rien n\'est publié sans votre accord</small></div></div><div class="bottomspace"></div>';
 }
 function allColsLayer(){
   ACG='';var gs=acGroups();
