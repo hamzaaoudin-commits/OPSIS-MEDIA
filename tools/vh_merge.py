@@ -14,16 +14,15 @@ def p(dd,s,w,f='none'):return '<path d="%s" stroke="%s" stroke-width="%s" fill="
 def pg(pts,f):return '<polygon points="%s" fill="%s"/>'%(pts,f)
 
 def card(i,svg,n):
-    """Fiche « récap » : cadre fin, couverture en médaillon, bandeau vertical rouge (ancien style des cartes du récap)."""
+    """Fiche « récap » : cadre fin, couverture en médaillon, bandeau vertical rouge pleine hauteur à gauche."""
     inner=svg[svg.index('>')+1:svg.rindex('</svg>')]
-    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300"><defs><clipPath id="cc%s"><circle cx="114" cy="100" r="66"/></clipPath>'
-     '<linearGradient id="tg%s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B71C26"/><stop offset="1" stop-color="#8E141D"/></linearGradient></defs>'
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">'
      '<rect width="200" height="300" fill="#0a0a0b"/><rect x="1" y="1" width="198" height="298" fill="none" stroke="#EDE6DA" stroke-opacity=".7" stroke-width="2"/>'
-     '<g clip-path="url(#cc%s)"><g transform="translate(114 100) scale(.62) translate(-100 -150)">%s</g></g>'
+     '<g clip-path="url(#zc%s)"><g transform="translate(114 100) scale(.62) translate(-100 -150)">%s</g></g>'
      '<circle cx="114" cy="100" r="66" fill="none" stroke="#EDE6DA" stroke-width="2.5"/>'
-     '<rect x="0" y="0" width="28" height="300" fill="url(#tg%s)"/>'
+     '<rect x="0" y="0" width="28" height="300" fill="url(#gt%s)"/>'
      '<text transform="translate(18 150) rotate(-90)" text-anchor="middle" style="font-family:var(--disp);font-weight:800;font-size:12px;letter-spacing:2.4px" fill="#EDE6DA">VOS HISTOIRES · N°%02d</text>'
-     '</svg>')%(i,i,i,inner,i,n)
+     '<defs><clipPath id="zc%s"><circle cx="114" cy="100" r="66"/></clipPath><linearGradient id="gt%s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B71C26"/><stop offset="1" stop-color="#8E141D"/></linearGradient></defs></svg>')%(i,inner,i,n,i,i)
 RED='#F04A50';BONE='#EDE6DA'
 COV={
 # coque retournée, poche d'air, eau
