@@ -12,6 +12,18 @@ def c(x,y,r,f,o=1):return '<circle cx="%s" cy="%s" r="%s" fill="%s" opacity="%s"
 def r(x,y,w,h,f,rx=0,t=''):return '<rect x="%s" y="%s" width="%s" height="%s" rx="%s" fill="%s"%s/>'%(x,y,w,h,rx,f,(' transform="%s"'%t if t else ''))
 def p(dd,s,w,f='none'):return '<path d="%s" stroke="%s" stroke-width="%s" fill="%s" stroke-linecap="round"/>'%(dd,s,w,f)
 def pg(pts,f):return '<polygon points="%s" fill="%s"/>'%(pts,f)
+
+def card(i,svg,n):
+    """Fiche « récap » : cadre fin, couverture en médaillon, bandeau vertical rouge (ancien style des cartes du récap)."""
+    inner=svg[svg.index('>')+1:svg.rindex('</svg>')]
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300"><defs><clipPath id="cc%s"><circle cx="84" cy="98" r="68"/></clipPath>'
+     '<linearGradient id="tg%s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F04A50"/><stop offset=".55" stop-color="#D2232C"/><stop offset="1" stop-color="#EDE6DA"/></linearGradient></defs>'
+     '<rect width="200" height="300" fill="#0a0a0b"/>'
+     '<g clip-path="url(#cc%s)"><g transform="translate(84 98) scale(.64) translate(-100 -150)">%s</g></g>'
+     '<circle cx="84" cy="98" r="68" fill="none" stroke="#EDE6DA" stroke-width="2.5"/>'
+     '<rect x="172" y="38" width="28" height="262" fill="url(#tg%s)"/>'
+     '<text transform="translate(190 170) rotate(90)" text-anchor="middle" style="font-family:var(--disp);font-weight:800;font-size:12px;letter-spacing:2.4px" fill="#09090A">VOS HISTOIRES · N°%02d</text>'
+     '<rect x="1" y="1" width="198" height="298" fill="none" stroke="#EDE6DA" stroke-opacity=".7" stroke-width="2"/></svg>')%(i,i,i,inner,i,n)
 RED='#F04A50';BONE='#EDE6DA'
 COV={
 # coque retournée, poche d'air, eau
@@ -40,7 +52,7 @@ for f in sorted(glob.glob(os.path.join(R,'data','opsis_v4','vh*.json'))):
     if k is None:L.append(rec)
     else:L[k]=rec
     d['TH'][i]=TH[i];d['YR'][i]=x['yr'];d['BLURB'][i]=x['blurb'];d['FMT'][i]=x['fmt'];d['FIN'][i]={'n':x['note']}
-    t,b,lt,sh=COV[i];cv[i]=S(i,t,b,lt,sh)
+    t,b,lt,sh=COV[i];cv[i]=card(i,S(i,t,b,lt,sh),sorted(glob.glob(os.path.join(R,'data','opsis_v4','vh*.json'))).index(f)+1)
 json.dump(d,open(C,'w'),ensure_ascii=False,separators=(',',':'))
 json.dump(cv,open(CV,'w'),ensure_ascii=False,separators=(',',':'))
 print(len(d['D']['VHD']),'histoires « Vos histoires »')
