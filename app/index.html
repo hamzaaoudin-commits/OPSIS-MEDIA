@@ -3730,7 +3730,7 @@ function homeNew(){
   var ids=hr(DJIDS.slice().reverse().concat(SPIDS.concat(PEIDS,SCIDS,LCIDS,MQIDS).reverse()).filter(vis));   /* les histoires du jour publiées arrivent en tête */
   var h=ids.length?'<div class="shelf"><h2><span>Nouveautés <small>Dernières histoires ajoutées</small></span></h2><div class="rail">'+mixRail(ids,colObjs(COLLS.slice(-3).map(function(c){return c.k;}).reverse()))+'</div></div>':'';
   var vv=VHIDS.filter(vis);
-  h+='<div class="shelf"><h2><span>Vos histoires</span></h2><div class="rail"><button class="tile vhcta" data-vhopen="1" aria-label="Envoyer votre histoire"><span class="vhp"><b>+</b><i>VOTRE</i><i>HISTOIRE</i></span></button>'+vv.map(function(id){return epTile(id);}).join('')+'</div></div>';
+  h+='<div class="shelf"><h2><span>Vos histoires <small>Des histoires vécues, à lire et à envoyer</small></span></h2><div class="rail"><button class="tile vhcta" data-vhopen="1" aria-label="Envoyer votre histoire"><span class="vhp"><b>+</b><i>VOTRE</i><i>HISTOIRE</i></span></button>'+vv.map(function(id){return epTile(id);}).join('')+'</div></div>';
   
   /* sélection éditoriale, classée selon les lectures, les enregistrements et les thèmes choisis par le lecteur */
   var rc=recoColls(999),rk={};rc.list.forEach(function(c,n){rk[c.k]=n;});
