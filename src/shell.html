@@ -4246,7 +4246,7 @@ function wrSend(kind){
 }
 function wrCard(){
   var ym=prevYM(),r=wrReal(ym);
-  if(r&&r.n)return '<button class="wrc" data-wrapped="'+ym+'"><span class="wi">'+r.n+'</span><span><b>Votre récap de '+MOIS[+ym.split('-')[1]-1]+'</b><small>'+r.n+' histoire'+(r.n>1?'s':'')+' · '+wrTime(r.min)+'. Touchez pour le voir.</small></span></button>';
+  if(r&&r.n)return '<button class="wrc" data-wrapped="'+ym+'"><span class="wi">★</span><span><b>Votre récap de '+MOIS[+ym.split('-')[1]-1]+'</b><small>Votre mois en histoires vraies. Touchez pour le découvrir.</small></span></button>';
   return '<button class="wrc" data-wrapped="demo"><span class="wi">★</span><span><b>Récap du mois · aperçu</b><small>Chaque début de mois, vos lectures en quelques écrans. Exemple avec des lectures fictives.</small></span></button>';
 }
 function twoSame(id){var s=STORIES[id];if(!s||s.th===undefined||s.ep)return '';var X=epIndex(),all=hr(X.byT[s.th]),pick=[],def=null;
