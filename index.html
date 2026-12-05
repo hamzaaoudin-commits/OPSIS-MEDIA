@@ -119,6 +119,9 @@
   @media(max-width:900px){#instagram .insta-layout{grid-template-columns:1fr;gap:42px}#instagram .insta-copy{max-width:700px}#instagram .insta-showcase{max-width:680px;width:100%;justify-self:center}}
   @media(max-width:560px){#instagram{padding:76px 0}#instagram .insta-heading{align-items:flex-start;gap:16px}#instagram .insta-index{font-size:8px;white-space:nowrap;padding-top:3px}#instagram h2{font-size:clamp(55px,14vw,76px)}#instagram .insta-showcase{padding:13px}#instagram .insta-grid{gap:6px}#instagram .insta-tile{padding:10px;aspect-ratio:.72}#instagram .insta-tile-no{font-size:7px;letter-spacing:.07em}#instagram .insta-tile strong{font-size:clamp(20px,6vw,29px)}#instagram .insta-tile-foot{font-size:7px}#instagram .insta-profile-mark{font-size:8px}}
   @media(prefers-reduced-motion:reduce){#instagram .insta-link,#instagram .insta-tile{transition:none}}
+
+/* Language selector */
+.lang-switch{flex:none;display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid rgba(237,230,218,.28);color:var(--bone);font-size:11px;font-weight:800;letter-spacing:.12em;background:rgba(9,9,10,.35);transition:border-color .2s,background .2s}.lang-switch:hover{border-color:var(--red-type);background:rgba(210,35,44,.12)}.lang-switch span{color:var(--faint)}@media(max-width:760px){header.top .wrap{gap:10px}.lang-switch{padding:7px 8px;font-size:10px}.links{min-width:0}}
 </style>
 <style>
   :root{
@@ -611,6 +614,7 @@
       <a href="#manifeste">Manifeste</a>
       <a href="#instagram">Instagram</a>
     </nav>
+    <button class="lang-switch" id="langSwitch" type="button" aria-label="Switch website language" aria-pressed="false">FR <span>/</span> EN</button>
   </div>
 </header>
 
@@ -1200,6 +1204,112 @@ function art(key){
     dl.textContent=days;du.textContent=days>1?'jours avant l\'ouverture':'jour avant l\'ouverture';
   }
   tick();setInterval(tick,600000);
+})();
+</script>
+
+<script>
+(function(){
+var T={
+"Découvrir":"Discover","Les univers":"Our worlds","Vos histoires":"Your Stories","Le catalogue":"The catalogue","L’application":"The app","Manifeste":"Manifesto",
+"Des histoires vraies. Des vies extraordinaires. Des événements improbables. Racontés comme des films, à découvrir en quelques minutes.":"True stories. Extraordinary lives. Unbelievable events. Told like films, ready to discover in just a few minutes.",
+"Découvrir une histoire":"Discover a story","Défiler":"Scroll","Une histoire à découvrir":"A story to discover","Personnes":"People","Histoire vraie":"True story","Explorer":"Explore",
+"Douze thèmes. Aucune limite.":"Twelve themes. No limits.","Chaque sujet peut devenir un récit OPSIS : un destin extraordinaire, un mystère, une rivalité ou un événement improbable.":"Any subject can become an OPSIS story: an extraordinary fate, a mystery, a rivalry or an unlikely event.",
+"Histoire":"History","L'Histoire vue de près, à hauteur de ceux qui l'ont vécue, souvent sans savoir qu'ils la faisaient.":"History up close, through the eyes of those who lived it—often without knowing they were making it.",
+"La science telle qu'elle se fait : avec des doutes, de l'ego et des erreurs, jusqu'au jour où quelqu'un a raison.":"Science as it really happens: doubts, egos and mistakes, until someone finally gets it right.",
+"Marques":"Brands","Ce qui se passe derrière un nom que tout le monde connaît, et pourquoi certaines marques deviennent des légendes quand d'autres s'effondrent.":"What happens behind a name everyone knows, and why some brands become legends while others collapse.",
+"Des gens dont on raconte la vie parce qu'elle dépasse ce qu'on oserait inventer, et qu'elle dit quelque chose de nous.":"People whose lives are so extraordinary we would hesitate to invent them—and whose stories tell us something about ourselves.",
+"Une vie":"A life","Chaque portrait pose la même question : qu'aurait-on fait à leur place ?":"Every portrait asks the same question: what would we have done in their place?",
+"Le jour qui a tout changé":"The day that changed everything","Ce qu'on fait quand tout bascule, et ce que ce jour a laissé derrière lui.":"What people do when everything changes—and what that day leaves behind.",
+"Une date, une histoire":"A date, a story","Des jours précis qui ont marqué le monde, racontés de l'intérieur : ce qui s'est joué, qui était là, et pourquoi on s'en souvient encore.":"Defining days in history, told from the inside: what happened, who was there, and why we still remember.",
+"Arts":"Arts","Ce que l'art a coûté à ceux qui l'ont fait, et ce que certains ont fait passer pour de l'art.":"What art cost the people who made it—and what some managed to pass off as art.",
+"Sport":"Sport","Le sport comme théâtre : ce qui se passe dans la tête d'un athlète quand tout se décide en quelques secondes.":"Sport as theatre: what goes through an athlete's mind when everything is decided in seconds.",
+"Aventure":"Adventure","Ce que l'endurance a de plus extrême.":"Endurance at its most extreme.",
+"Crimes et mystères":"Crime & mysteries","Ce que l'on sait, ce que l'on soupçonne, et ce que personne n'a jamais su, y compris quand l'enquête est close.":"What we know, what we suspect, and what may never be known—even when an investigation is officially closed.",
+"Licences":"Franchises","Qui possède un héros, qui l'a vraiment créé, et combien tout cela a coûté à ceux qu'on a oubliés.":"Who owns a hero, who really created them, and what it cost those who were forgotten.",
+"La Série de la semaine":"The series of the week","Jusqu'à la chute":"Until the fall","Theranos · cinq épisodes":"Theranos · five episodes",
+"Des gens au sommet, suivis jusqu'à ce que leur réussite les détruise. Ce mois-ci, Elizabeth Holmes et la start-up qui promettait de lire la santé dans une goutte de sang.":"People at the top, followed until their success brings them down. This month: Elizabeth Holmes and the start-up that promised to read your health from a single drop of blood.",
+"Le réel,":"The real world,","raconté comme un film.":"told like a film.",
+"Le monde réel est rempli d'histoires que l'on croirait inventées. OPSIS Originals les révèle et les raconte de l'intérieur : des destins extraordinaires, des décisions qui changent tout, des secrets longtemps enfouis, des exploits, des échecs et des événements qui ont marqué leur époque.":"The real world is full of stories that seem too extraordinary to be true. OPSIS Originals brings them to light and tells them from the inside: extraordinary lives, life-changing decisions, long-buried secrets, triumphs, failures and events that shaped their time.",
+"Pas une succession de faits. Un véritable récit, construit pour vous faire entrer dans l'histoire, comprendre ce qui s'y joue et en ressortir avec un regard nouveau sur le monde.":"Not a sequence of facts. A crafted narrative that draws you into the story, helps you understand what is at stake and leaves you seeing the world differently.",
+"Chaque vie":"Every life","a son histoire.":"has a story.",
+"Il y a les histoires qui ont marqué le monde. Et il y a celles qui ont marqué une personne. Une rencontre, une décision, une épreuve, un hasard, un moment de courage ou de vérité : votre vécu peut devenir un récit qui compte pour quelqu'un d'autre.":"Some stories have changed the world. Others have changed one person's life. An encounter, a decision, a hardship, a chance event, a moment of courage or truth: what you have lived through can become a story that matters to someone else.",
+"Vos histoires est l'espace où les expériences réellement vécues peuvent être transmises. Pas pour s'exposer, accumuler des réactions ou faire défiler des publications. Pour raconter quelque chose qui mérite d'être entendu.":"Your Stories is a space for sharing experiences that really happened. Not to put yourself on display, collect reactions or scroll through posts—but to tell something worth hearing.",
+"UNE HISTOIRE PERSONNELLE PEUT DEVENIR UN RÉCIT UNIVERSEL":"A PERSONAL STORY CAN BECOME A UNIVERSAL ONE",
+"Ce que vous avez vécu peut résonner chez quelqu'un que vous ne rencontrerez jamais.":"What you have lived through may resonate with someone you will never meet.",
+"Peut-être avez-vous traversé une situation qui a changé votre manière de voir les choses. Vécu une rencontre improbable. Pris une décision difficile. Gardé un secret, surmonté une peur, fait une erreur ou découvert quelque chose sur vous-même.":"Perhaps you have faced a situation that changed the way you see things. Experienced an unlikely encounter. Made a difficult decision. Kept a secret, overcome a fear, made a mistake or discovered something about yourself.",
+"Ce sont ces expériences singulières qui nous intéressent : des récits sincères, avec leurs détails, leurs contradictions, leurs émotions et ce qu'ils nous apprennent sur la vie.":"These are the experiences we are interested in: honest stories, with their details, contradictions, emotions and everything they teach us about life.",
+"Vous racontez":"You tell your story","Vous partagez une expérience que vous avez réellement vécue, avec les éléments qui vous semblent importants. Chaque histoire commence par une voix, un souvenir, un point de vue.":"You share an experience you have genuinely lived through, including the details that matter to you. Every story begins with a voice, a memory, a point of view.",
+"Nous lui donnons forme":"We shape it into a story","Avec votre accord et dans le respect de votre témoignage, l'histoire est travaillée pour devenir un récit clair, vivant et captivant, sans trahir ce que vous avez vécu.":"With your permission, and always respecting your testimony, we shape it into a clear, vivid and compelling narrative without distorting what you experienced.",
+"Elle rencontre les autres":"It reaches others","Votre expérience peut alors être découverte par des lecteurs, susciter une émotion, ouvrir une réflexion ou aider quelqu'un à se sentir moins seul.":"Readers can discover your experience. It may move them, spark reflection or help someone feel less alone.",
+"Votre histoire. Votre voix. Une portée qui vous dépasse.":"Your story. Your voice. A reach beyond yourself.",
+"Pas de bruit.":"No noise.","Juste l'histoire.":"Just the story.",
+"Une application faite pour lire, comme on entre dans un film : une couverture, une histoire, et rien d'autre à l'écran.":"An app designed for reading, like stepping into a film: a cover, a story, and nothing else on screen.",
+"Un seul abonnement":"One simple subscription","3,99 € par mois, sans engagement, résiliable à tout moment. Toutes les histoires, tous les thèmes.":"€3.99 per month, no commitment, cancel anytime. Every story, every topic.",
+"Deux façons de lire":"Two ways to read","Verticale, en défilant, ou horizontale, page après page, pour entrer dans le récit.":"Read vertically as you scroll, or horizontally, page by page, and immerse yourself in the story.",
+"Tout est vrai":"Grounded in truth","Des faits vérifiés, des reconstitutions signalées, et les sources de chaque histoire à portée de main.":"Verified facts, clearly identified reconstructions, and sources for every story, always within reach.",
+"Disponible à l'ouverture, le 4 janvier 2027.":"Available when we launch on 4 January 2027.",
+"La philosophie OPSIS":"The OPSIS philosophy","Les cinq lettres, une vision.":"Five letters. One vision.",
+"Regarder le monde avec curiosité. Chaque détail, chaque personne, chaque événement peut être le début d'une histoire.":"Look at the world with curiosity. Every detail, every person, every event can be the beginning of a story.",
+"Aller au-delà des apparences et découvrir les perspectives qui composent le monde.":"Look beyond appearances and discover the perspectives that shape our world.",
+"Transformer les expériences, les découvertes et les idées en histoires.":"Turn experiences, discoveries and ideas into stories.",
+"Se mettre à la place de ceux qui ont vécu l'histoire pour la raconter de l'intérieur, sans jamais inventer les faits.":"Put yourself in the shoes of those who lived the story and tell it from the inside—without ever inventing facts.",
+"Une histoire prend une nouvelle dimension lorsqu’elle est partagée.":"A story takes on a new dimension when it is shared.",
+"Le manifeste":"The manifesto","Certaines histoires ont changé le cours de l'Histoire. D'autres ont bouleversé une seule vie. Toutes se sont réellement produites.":"Some stories have changed the course of history. Others have transformed a single life. Every one of them really happened.",
+"Elles nous permettent de découvrir ce que nous ne connaissons pas et de comprendre ce que nous ne vivons pas.":"They let us discover what we do not know and understand experiences we have never had.",
+"Nous croyons que chaque personne a une histoire à raconter, et que la réalité est parfois plus extraordinaire que la fiction.":"We believe everyone has a story to tell, and that reality is sometimes more extraordinary than fiction.",
+"Des histoires vraies qui méritent d'être connues, et racontées comme elles le méritent.":"True stories that deserve to be discovered—and told as they deserve to be told.",
+"Nous ne voulons pas simplement ajouter du contenu au bruit ambiant. Nous voulons créer un lieu où les histoires circulent, où les expériences se rencontrent et où la curiosité nous rapproche.":"We do not want to add more content to the noise. We want to create a place where stories travel, experiences meet and curiosity brings us closer.",
+"Pourquoi nous existons":"Why we exist","Les histoires sont l'un des meilleurs moyens de découvrir le monde, mais elles sont dispersées entre supports, formats et plateformes. Nous voulons les rendre plus accessibles et plus agréables à explorer, en quelques minutes.":"Stories are one of the best ways to discover the world, yet they are scattered across formats, media and platforms. We want to make them easier and more enjoyable to explore—in just a few minutes.",
+"Notre mission":"Our mission","Rendre les histoires vraies accessibles, captivantes et universelles, et faire de leur découverte une expérience à part entière : immersive et internationale.":"To make true stories accessible, compelling and universal—and turn discovering them into an experience in its own right: immersive and international.",
+"Notre vision":"Our vision","Devenir la destination de référence pour découvrir et lire des histoires, comme d'autres le sont pour les films et les séries, et réunir des millions de lecteurs autour d'une même passion.":"To become the go-to destination for discovering and reading stories, as others are for films and series, bringing millions of readers together around a shared passion.",
+"Curiosité":"Curiosity","Chaque histoire est une occasion de découvrir quelque chose de nouveau.":"Every story is an opportunity to discover something new.",
+"Créativité":"Creativity","De nouvelles manières de raconter, de présenter et de faire vivre les histoires.":"New ways to tell, present and bring stories to life.",
+"Authenticité":"Authenticity","Les faits sont vérifiés, les reconstitutions signalées et les sources consultables pour chaque histoire.":"Facts are verified, reconstructions are identified and sources are available for every story.",
+"Immersion":"Immersion","Chaque histoire est une expérience qui captive, émeut et donne envie de continuer.":"Every story is an experience that captivates, moves you and makes you want to keep reading.",
+"Accessibilité":"Accessibility","Des formats adaptés, une expérience simple, une plateforme ouverte à tous.":"Formats that fit, a simple experience and a platform open to everyone.",
+"À la fin d'une histoire OPSIS, on a passé un bon moment, compris quelque chose qu'on ignorait, et retenu au moins une idée, un fait ou une émotion. On vient pour découvrir une histoire. On repart avec une nouvelle perspective.":"After an OPSIS story, you have spent a good moment, learned something new and taken away an idea, a fact or an emotion. You come to discover a story. You leave with a new perspective.",
+"L’univers OPSIS · Sur Instagram":"The OPSIS world · On Instagram","01 — 03 / SUIVRE":"01 — 03 / FOLLOW",
+"Une autre façon":"Another way","de":"to","regarder le monde.":"see the world.",
+"Des histoires qui éveillent la curiosité. Des découvertes qui donnent envie d’aller plus loin. Retrouvez OPSIS sur Instagram et entrez dans notre univers, une publication après l’autre.":"Stories that spark curiosity. Discoveries that make you want to go further. Find OPSIS on Instagram and step into our world, one post at a time.",
+"Rejoindre OPSIS sur Instagram":"Follow OPSIS on Instagram","Des histoires. Le monde autrement.":"Stories. A different view of the world.",
+"01 / LE RÉEL":"01 / THE REAL","Le monde":"The world","est plein":"is full","d’histoires.":"of stories.","À découvrir ↗":"Discover ↗",
+"02 / LES RÉCITS":"02 / THE STORIES","Entrer":"Step into","dans une":"a","histoire.":"story.","À ressentir ↗":"Feel it ↗",
+"03 / OPSIS":"03 / OPSIS","Voir":"See","autrement.":"differently.","À suivre ↗":"Follow ↗",
+"UN REGARD SUR LE MONDE":"A DIFFERENT VIEW OF THE WORLD","RETROUVEZ-NOUS":"FIND US",
+"Questions fréquentes":"Frequently asked questions","Tout ce qu’il faut savoir pour découvrir OPSIS, ses récits et celles et ceux qui les partagent.":"Everything you need to know about OPSIS, its stories and the people who share them.",
+"Comprendre OPSIS":"Understanding OPSIS","Qu’est-ce qu’OPSIS ?":"What is OPSIS?","OPSIS est une plateforme dédiée aux histoires. Des récits vrais, racontés de manière immersive, pour découvrir des personnes, des événements et des expériences qui éclairent le monde autrement.":"OPSIS is a platform dedicated to stories. True accounts, told immersively, that introduce you to people, events and experiences that offer a different perspective on the world.",
+"Les histoires publiées sont-elles vraies ?":"Are the published stories true?","Les OPSIS Originals s’appuient sur des faits réels et des sources. Lorsqu’une reconstitution est utilisée, elle est signalée. La narration peut être immersive : elle ne doit pas inventer les faits.":"OPSIS Originals are based on real events and sources. Any reconstruction is clearly identified. The storytelling may be immersive, but facts are never invented.",
+"Quelle est la différence entre OPSIS Originals et Vos histoires ?":"What is the difference between OPSIS Originals and Your Stories?","OPSIS Originals rassemble les récits conçus par la rédaction autour de faits et de personnages réels. Vos histoires donne la parole à celles et ceux qui souhaitent partager une expérience qu’ils ont vécue.":"OPSIS Originals brings together stories created by our editorial team about real events and people. Your Stories gives a voice to anyone who wants to share an experience they have lived through.",
+"Les récits":"The stories","Quels sujets peut-on découvrir sur OPSIS ?":"What subjects can you discover on OPSIS?","Les récits explorent douze grands thèmes et traversent les époques, les lieux et les domaines de la vie humaine. L’idée est de faire découvrir des histoires très différentes, toujours ancrées dans le réel.":"Stories explore twelve broad themes, spanning eras, places and every aspect of human life. The aim is to introduce you to very different stories, always rooted in reality.",
+"De nouvelles histoires seront-elles publiées régulièrement ?":"Will new stories be published regularly?","Oui. OPSIS a vocation à s’enrichir de nouveaux récits au fil du temps, pour offrir régulièrement de nouvelles découvertes.":"Yes. OPSIS is designed to grow over time, with new stories and discoveries published regularly.",
+"Comment les informations sont-elles vérifiées ?":"How is information verified?","Les récits OPSIS Originals sont documentés à partir de sources. Les faits sont vérifiés et les sources sont accessibles depuis la lecture afin que chacun puisse approfondir le sujet.":"OPSIS Originals stories are researched using sources. Facts are checked, and sources can be accessed while reading so everyone can explore a subject further.",
+"Comment proposer mon histoire ?":"How can I submit my story?","Vos histoires est pensé pour permettre à chacun de partager un récit personnel. Les modalités de proposition seront précisées au lancement de la plateforme.":"Your Stories is designed to let anyone share a personal account. Submission details will be announced when the platform launches.",
+"Mon histoire sera-t-elle publiée automatiquement ?":"Will my story be published automatically?","Non. Une proposition n’a pas vocation à être publiée automatiquement. Chaque récit devra pouvoir être étudié avant toute éventuelle publication.":"No. Submissions are not published automatically. Every story will be reviewed before any possible publication.",
+"Puis-je partager une histoire concernant une autre personne ?":"Can I share a story about someone else?","Vous devez respecter la vie privée et les droits des personnes concernées. Évitez de transmettre des informations personnelles ou identifiantes sans leur accord.":"You must respect the privacy and rights of everyone involved. Do not share personal or identifying information without their consent.",
+"Accès et abonnement":"Access & subscription","Combien coûte OPSIS ?":"How much does OPSIS cost?","L’abonnement est annoncé à 3,99 € par mois, sans engagement et résiliable à tout moment. Il donne accès à l’ensemble des histoires et des thèmes.":"The subscription is €3.99 per month, with no commitment and cancellation at any time. It gives access to every story and theme.",
+"Quand OPSIS sera-t-il disponible ?":"When will OPSIS be available?","L’ouverture est prévue le lundi 4 janvier 2027. La plateforme sera accessible à partir de cette date.":"The launch is scheduled for Monday, 4 January 2027. The platform will be available from that date.",
+"Dans quelles langues OPSIS sera-t-il disponible ?":"Which languages will OPSIS be available in?","Le lancement est préparé en français. Des adaptations en anglais et en espagnol sont envisagées pour ouvrir progressivement les récits à davantage de lecteurs.":"The launch is being prepared in French. English and Spanish adaptations are planned to gradually make the stories accessible to more readers.",
+"jours avant l'ouverture":"days until launch","jour avant l'ouverture":"day until launch","OPSIS est ouvert":"OPSIS is now open",
+"Lundi 4 janvier 2027, OPSIS ouvre.":"Monday, 4 January 2027: OPSIS launches.",
+"Touchez pour retourner":"Tap to flip","Flash":"Flash","Récit":"Story","Long":"Long","Histoire vraie · 5 min":"True story · 5 min","L'histoire du jour":"Today's story"
+};
+var originals=new WeakMap(),lang="fr";
+function walk(n,en){
+ if(n.nodeType===3){if(!originals.has(n))originals.set(n,n.nodeValue);var o=originals.get(n),k=o.trim();if(en&&T[k])n.nodeValue=o.replace(k,T[k]);else if(!en)n.nodeValue=o;return;}
+ if(n.nodeType!==1||/^(SCRIPT|STYLE|SVG|PATH|CIRCLE|RECT|LINE|POLYGON|DEFS|STOP|RADIALGRADIENT|ELLIPSE|G|FILTER)$/.test(n.tagName))return;
+ Array.prototype.forEach.call(n.childNodes,function(c){walk(c,en);});
+ ["aria-label","placeholder","title"].forEach(function(a){if(!n.hasAttribute(a))return;var key="data-original-"+a;if(!n.hasAttribute(key))n.setAttribute(key,n.getAttribute(a));var v=n.getAttribute(key);if(en&&T[v])n.setAttribute(a,T[v]);else if(!en)n.setAttribute(a,v);});
+}
+function setLang(next){
+ lang=next;walk(document.body,next==="en");document.documentElement.lang=next;
+ document.title=next==="en"?"OPSIS · True stories told like films":"OPSIS · Histoires vraies racontées comme des films";
+ var d=document.querySelector('meta[name="description"]');if(d)d.content=next==="en"?"True stories told like films, to discover in 5, 7 or 12 minutes. History, science, brands, crime, adventure and sport. Launching 4 January 2027.":"Plus de 450 histoires vraies, racontées comme des films, à lire en 5, 7 ou 12 minutes. Histoire, science, marques, crimes, aventure, sport. Ouverture le 4 janvier 2027.";
+ var b=document.getElementById("langSwitch");if(b){b.innerHTML=next==="en"?'EN <span>/</span> FR':'FR <span>/</span> EN';b.setAttribute("aria-pressed",next==="en"?"true":"false");b.setAttribute("aria-label",next==="en"?"Switch website to French":"Switch website to English");}
+ try{localStorage.setItem("opsis-language",next)}catch(e){}
+}
+var b=document.getElementById("langSwitch");if(b)b.addEventListener("click",function(){setLang(lang==="fr"?"en":"fr")});
+new MutationObserver(function(rs){if(lang==="en")rs.forEach(function(r){r.addedNodes.forEach(function(n){walk(n,true)})})}).observe(document.body,{childList:true,subtree:true});
+var saved="fr";try{saved=localStorage.getItem("opsis-language")||"fr"}catch(e){}if(saved==="en")setLang("en");
 })();
 </script>
 </body>
