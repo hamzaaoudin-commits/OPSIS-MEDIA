@@ -205,6 +205,10 @@
   .fan:hover .ep{margin-left:1.4%}
   .fan:hover .ep:first-child{margin-left:0}
   .fan .ep:hover{transform:rotate(0) translateY(-22px) scale(1.07);z-index:20}
+  .fan .ep .episode-title{position:absolute;top:calc(100% + 14px);left:50%;width:max-content;max-width:220px;transform:translateX(-50%);text-align:center;font-size:12px;line-height:1.35;letter-spacing:.04em;color:var(--dim);opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;pointer-events:none}
+  .fan .ep .episode-title b{display:block;margin-top:4px;font-family:var(--disp);font-size:17px;line-height:1.15;letter-spacing:.04em;text-transform:uppercase;color:var(--bone)}
+  .fan .ep:hover .episode-title{opacity:1;visibility:visible}
+  .fan .ep:focus-within .episode-title{opacity:1;visibility:visible}
   .eplist{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:22px;border-top:1px solid var(--line);padding-top:24px}
   .eplist div{font-size:14px;color:var(--dim)}
   .eplist b{display:block;font-family:var(--disp);font-size:24px;font-weight:900;line-height:1;letter-spacing:.04em;text-transform:uppercase;color:var(--bone);margin-top:6px}
@@ -450,7 +454,6 @@
         <p class="sub">Des gens au sommet, suivis jusqu'à ce que leur réussite les détruise. Ce mois-ci, Elizabeth Holmes et la start-up qui promettait de lire la santé dans une goutte de sang.</p>
       </div>
       <div class="fan rv" id="fan2"></div>
-      <div class="eplist rv" id="eplist2" aria-label="Les cinq épisodes"></div>
     </div>
   </section>
 
@@ -837,12 +840,8 @@ function art(key){
   var EPS=[['Lundi','Quelques gouttes de sang','theranos'],['Mardi','Ceux qui savaient','ep2'],['Mercredi',"L'article",'ep3'],['Jeudi',"L'effondrement",'ep4'],['Vendredi','Le verdict','ep5']];
   var rot2=[-9,-4.5,0,4.5,9],yy2=[26,8,0,8,26],zz2=[1,2,5,2,1];
   document.getElementById('fan2').innerHTML=EPS.map(function(e,i){
-    return '<div class="ep" style="--r:'+rot2[i]+'deg;--y:'+yy2[i]+'px;--z:'+zz2[i]+'"><div class="poster">'+art(e[2])+'</div></div>';
+    return '<div class="ep" style="--r:'+rot2[i]+'deg;--y:'+yy2[i]+'px;--z:'+zz2[i]+'"><div class="poster">'+art(e[2])+'</div><span class="episode-title">Épisode '+(i+1)+' · <b>'+e[1]+'</b></span></div>';
   }).join('');
-  document.getElementById('eplist2').innerHTML=EPS.map(function(e,i){
-    return '<div>Épisode '+(i+1)+'<b>'+e[1]+'</b></div>';
-  }).join('');
-
   var AF=['sc10','lc02','sp18'],ar=[-8,0,8],ay=[18,0,18];
   document.getElementById('appfan').innerHTML=AF.map(function(k,i){return '<div class="ep" style="--r:'+ar[i]+'deg;--y:'+ay[i]+'px;--z:'+(i===1?5:1)+';width:clamp(96px,14vw,150px)"><div class="poster">'+art(k)+'</div></div>';}).join('');
 
