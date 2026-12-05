@@ -1329,7 +1329,11 @@ var T={
 "Il leur demande le secret absolu. La tour Eiffel coûte trop cher à entretenir, explique-t-il. L'État veut s'en débarrasser, et il cherche un acheteur pour sa ferraille.":"He asks them to keep everything strictly confidential. The Eiffel Tower is too expensive to maintain, he explains. The state wants to get rid of it and is looking for a buyer for its scrap metal.",
 "La demande a de quoi surprendre, mais elle n'a rien d'absurde à l'époque. La tour avait été construite pour l'Exposition universelle de 1889, et personne ne l'avait conçue pour rester debout éternellement.":"The proposal is surprising, but not entirely absurd for the time. The tower had been built for the 1889 World's Fair, and no one had designed it to stand forever.",
 "La suite dans OPSIS — avec les faits, les sources et toute l'histoire.":"The rest of the story is on OPSIS—with the facts, the sources and the full account.",
-"Quelques gouttes de sang":"A few drops of blood","Ceux qui savaient":"Those who knew","L'article":"The article","L'effondrement":"The collapse","Le verdict":"The verdict","Épisode":"Episode"
+"Quelques gouttes de sang":"A few drops of blood","Ceux qui savaient":"Those who knew","L'article":"The article","L'effondrement":"The collapse","Le verdict":"The verdict","Épisode":"Episode",
+"L'autre cœur d'OPSIS · Vos histoires":"The other heart of OPSIS · Your Stories",
+"L'app":"The app","OPSIS Originals":"OPSIS Originals","La suite dans OPSIS — avec les faits, les sources et toute l'histoire.":"The rest of the story is on OPSIS—with the facts, the sources and the full account.",
+"Le monde réel est rempli d'histoires que l'on croirait inventées.":"The real world is full of stories that seem too extraordinary to be true."
+
 
 };
 var originals=new WeakMap(),lang="fr";
@@ -1340,7 +1344,7 @@ function walk(n,en){
  ["aria-label","placeholder","title"].forEach(function(a){if(!n.hasAttribute(a))return;var key="data-original-"+a;if(!n.hasAttribute(key))n.setAttribute(key,n.getAttribute(a));var v=n.getAttribute(key);if(en&&T[v])n.setAttribute(a,T[v]);else if(!en)n.setAttribute(a,v);});
 }
 function setLang(next){
- lang=next;walk(document.body,next==="en");document.documentElement.lang=next;
+ lang=next;walk(document.body,next==="en");document.documentElement.lang=next;var ogLocale=document.querySelector('meta[property="og:locale"]');if(ogLocale)ogLocale.content=next==="en"?"en_US":"fr_FR";
  document.title=next==="en"?"OPSIS · True stories told like films":"OPSIS · Histoires vraies racontées comme des films";
  var d=document.querySelector('meta[name="description"]');if(d)d.content=next==="en"?"True stories told like films, to discover in 5, 7 or 12 minutes. History, science, brands, crime, adventure and sport. Launching 4 January 2027.":"Plus de 450 histoires vraies, racontées comme des films, à lire en 5, 7 ou 12 minutes. Histoire, science, marques, crimes, aventure, sport. Ouverture le 4 janvier 2027.";
  var b=document.getElementById("langSwitch");if(b){b.innerHTML=next==="en"?'EN <span>/</span> FR':'FR <span>/</span> EN';b.setAttribute("aria-pressed",next==="en"?"true":"false");b.setAttribute("aria-label",next==="en"?"Switch website to French":"Switch website to English");}
