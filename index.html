@@ -450,6 +450,7 @@
         <p class="sub">Des gens au sommet, suivis jusqu'à ce que leur réussite les détruise. Ce mois-ci, Elizabeth Holmes et la start-up qui promettait de lire la santé dans une goutte de sang.</p>
       </div>
       <div class="fan rv" id="fan2"></div>
+      <div class="eplist rv" id="eplist2" aria-label="Les cinq épisodes"></div>
     </div>
   </section>
 
@@ -837,6 +838,9 @@ function art(key){
   var rot2=[-9,-4.5,0,4.5,9],yy2=[26,8,0,8,26],zz2=[1,2,5,2,1];
   document.getElementById('fan2').innerHTML=EPS.map(function(e,i){
     return '<div class="ep" style="--r:'+rot2[i]+'deg;--y:'+yy2[i]+'px;--z:'+zz2[i]+'"><div class="poster">'+art(e[2])+'</div></div>';
+  }).join('');
+  document.getElementById('eplist2').innerHTML=EPS.map(function(e,i){
+    return '<div>Épisode '+(i+1)+'<b>'+e[1]+'</b></div>';
   }).join('');
 
   var AF=['sc10','lc02','sp18'],ar=[-8,0,8],ay=[18,0,18];
