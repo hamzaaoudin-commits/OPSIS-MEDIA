@@ -380,6 +380,12 @@
 .ecosystem .eco-community:before{background:radial-gradient(ellipse at 100% 0,rgba(178,150,108,.2),transparent 58%)}
 @media(max-width:700px){.ecosystem .eco-card{grid-template-columns:1fr;min-height:0;row-gap:0;padding:28px}.ecosystem .eco-card .eco-index{grid-column:1;margin-bottom:26px}.ecosystem .eco-card .chap,.ecosystem .eco-card h3,.ecosystem .eco-card>p:not(.chap),.ecosystem .eco-card .text-link,.ecosystem .eco-card .eco-note{grid-column:1;grid-row:auto}.ecosystem .eco-card h3{max-width:15ch;font-size:clamp(34px,9vw,46px)}.ecosystem .eco-card>p:not(.chap){font-size:15px;line-height:1.7}.ecosystem .eco-card .text-link,.ecosystem .eco-card .eco-note{margin-top:12px}}
 
+/* Signature iconographique OPSIS Originals */
+.originals-kicker{display:flex;align-items:center;gap:11px}
+.originals-mark{display:block;flex:0 0 27px;width:27px;height:27px;color:var(--red-type);overflow:visible}
+.originals-kicker span{display:inline-block}
+@media(max-width:700px){.originals-mark{width:24px;height:24px;flex-basis:24px}}
+ 
 /* Deux grandes sections éditoriales : Originals et Vos histoires */
 .world-lead{max-width:780px;margin:24px 0 0;padding-left:22px;border-left:2px solid var(--red);font-family:var(--serif);font-size:clamp(19px,2vw,24px);line-height:1.55;color:var(--bone)}
 .originals-pillars{margin-top:64px}
@@ -504,7 +510,7 @@
   <section class="sec alt originals-section" id="univers-opsis">
     <div class="wrap">
       <div class="rv">
-        <p class="chap">OPSIS Originals</p>
+        <p class="chap originals-kicker"><svg class="originals-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="13.2" fill="none" stroke="currentColor" stroke-width="1.25"/><path d="M16 5.2 23.2 10.1 23.2 21.9 16 26.8 8.8 21.9 8.8 10.1Z" fill="none" stroke="currentColor" stroke-width="1.25"/><path d="M16 10.1 20.3 16 16 21.9 11.7 16Z" fill="currentColor"/><path d="M2.8 16h5.9M23.3 16h5.9" stroke="currentColor" stroke-width="1.25"/></svg><span>OPSIS Originals</span></p>
         <h2 class="big">Le réel,<br>raconté comme un film.</h2>
         <p class="sub">Le monde réel est rempli d'histoires que l'on croirait inventées. OPSIS Originals les révèle et les raconte de l'intérieur : des destins extraordinaires, des décisions qui changent tout, des secrets longtemps enfouis, des exploits, des échecs et des événements qui ont marqué leur époque.</p>
         <p class="world-lead">Pas une succession de faits. Un véritable récit, construit pour vous faire entrer dans l'histoire, comprendre ce qui s'y joue et en ressortir avec un regard nouveau sur le monde.</p>
