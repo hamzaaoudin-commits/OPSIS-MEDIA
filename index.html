@@ -359,7 +359,16 @@
   .icols ul{margin:0;padding:0}
   .durees{margin-top:90px}
   .durees .weeknote{margin-top:26px;max-width:36em}
-  .phil{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:64px;border-top:1px solid var(--line);text-align:left}
+  .phil-experience{margin:54px auto 0;max-width:1120px}
+  .phil-letters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;border-bottom:1px solid var(--line);padding:0 0 24px}
+  .phil-letter{appearance:none;background:none;border:0;border-bottom:3px solid transparent;color:#55545A;font-family:var(--disp);font-size:clamp(110px,19vw,230px);font-weight:900;line-height:.78;letter-spacing:-.07em;padding:0 0 12px;cursor:pointer;transition:color .35s ease,border-color .35s ease,transform .35s ease}
+  .phil-letter:hover{color:#A6A1A0}
+  .phil-letter.is-active{color:var(--red-type);border-bottom-color:var(--red-type);transform:translateY(-5px)}
+  .phil-definition{min-height:180px;padding:26px 0 0;max-width:720px}
+  .phil-index{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--red-type);margin:0 0 12px}
+  .phil-definition h3{font-family:var(--disp);font-size:clamp(34px,5vw,58px);font-weight:900;text-transform:uppercase;letter-spacing:.01em;margin:0 0 8px;color:var(--bone)}
+  .phil-definition>p:last-child{font-size:17px;line-height:1.65;color:var(--dim);max-width:58ch;margin:0}
+
   .phil>div{padding:26px 22px 0 0}
   .phil>div+div{padding-left:22px;border-left:1px solid var(--line)}
   .phil b{display:block;font-family:var(--disp);font-weight:900;font-size:72px;line-height:.9;color:var(--red-type)}
@@ -373,8 +382,8 @@
   .vals b{display:block;font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:24px;letter-spacing:.03em;margin-bottom:8px}
   .vals span{font-size:15px;color:var(--dim)}
   .promise{font-family:var(--serif);font-style:italic;font-size:clamp(19px,2vw,24px);line-height:1.55;color:var(--bone);max-width:40em;margin:64px auto 0;text-align:center}
-  @media (max-width:1000px){.phil{grid-template-columns:1fr 1fr}.phil>div,.phil>div+div{padding:24px 18px 0 0;border-left:0}.manif{grid-template-columns:1fr;gap:28px}.vals{grid-template-columns:1fr 1fr}}
-  @media (max-width:640px){.phil{grid-template-columns:1fr}.vals{grid-template-columns:1fr}}
+  @media (max-width:1000px){.manif{grid-template-columns:1fr;gap:28px}.vals{grid-template-columns:1fr 1fr}}
+  @media (max-width:640px){.phil-experience{margin-top:42px}.phil-letters{padding-bottom:18px}.phil-letter{font-size:clamp(62px,17vw,110px);padding-bottom:10px}.phil-definition{min-height:190px;padding-top:22px}.phil-definition>p:last-child{font-size:15px}.vals{grid-template-columns:1fr}}
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     .wall,.wall .row{animation:none}
@@ -657,14 +666,21 @@
     <div class="wrap">
       <div class="headc rv">
         <p class="chap">La philosophie OPSIS</p>
-        <h2>Observer. Percevoir.<em>Raconter · Imaginer · Partager</em></h2>
+        <h2>Les cinq lettres, une vision.</h2>
       </div>
-      <div class="phil rv">
-        <div><b>O</b><h3>Observe</h3><p>Regarder le monde avec curiosité. Chaque détail, chaque personne, chaque événement peut être le début d'une histoire.</p></div>
-        <div><b>P</b><h3>Perceive</h3><p>Aller au-delà des apparences et découvrir les perspectives qui composent le monde.</p></div>
-        <div><b>S</b><h3>Storytell</h3><p>Transformer les expériences, les découvertes et les idées en histoires.</p></div>
-        <div><b>I</b><h3>Imagine</h3><p>Se mettre à la place de ceux qui ont vécu l'histoire pour la raconter de l'intérieur, sans jamais inventer les faits.</p></div>
-        <div><b>S</b><h3>Share</h3><p>Une histoire prend une nouvelle dimension lorsqu'elle est partagée.</p></div>
+      <div class="phil-experience rv" id="philExperience">
+        <div class="phil-letters" role="group" aria-label="Les cinq lettres de la philosophie OPSIS">
+          <button type="button" class="phil-letter is-active" data-index="0" aria-pressed="true">O</button>
+          <button type="button" class="phil-letter" data-index="1" aria-pressed="false">P</button>
+          <button type="button" class="phil-letter" data-index="2" aria-pressed="false">S</button>
+          <button type="button" class="phil-letter" data-index="3" aria-pressed="false">I</button>
+          <button type="button" class="phil-letter" data-index="4" aria-pressed="false">S</button>
+        </div>
+        <div class="phil-definition" aria-live="polite">
+          <p class="phil-index">01 / 05</p>
+          <h3 id="philWord">Observe</h3>
+          <p id="philMeaning">Regarder le monde avec curiosité. Chaque détail, chaque personne, chaque événement peut être le début d'une histoire.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -992,6 +1008,28 @@ function art(key){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.08,rootMargin:'0px 0px -6% 0px'});
     rv.forEach(function(el){io.observe(el);});
   }else{rv.forEach(function(el){el.classList.add('in');});}
+
+  /* ---------- philosophie OPSIS : lettres actives ---------- */
+  var philItems=[
+    ['Observe',"Regarder le monde avec curiosité. Chaque détail, chaque personne, chaque événement peut être le début d'une histoire."],
+    ['Perceive','Aller au-delà des apparences et découvrir les perspectives qui composent le monde.'],
+    ['Storytell','Transformer les expériences, les découvertes et les idées en histoires.'],
+    ['Imagine',"Se mettre à la place de ceux qui ont vécu l'histoire pour la raconter de l'intérieur, sans jamais inventer les faits."],
+    ['Share','Une histoire prend une nouvelle dimension lorsqu’elle est partagée.']
+  ];
+  var philRoot=document.getElementById('philExperience');
+  if(philRoot){
+    var philButtons=[].slice.call(philRoot.querySelectorAll('.phil-letter'));
+    var philWord=document.getElementById('philWord'),philMeaning=document.getElementById('philMeaning'),philIndex=document.querySelector('.phil-index'),philActive=0;
+    function setPhil(index){
+      philActive=index;
+      philButtons.forEach(function(btn,i){var active=i===index;btn.classList.toggle('is-active',active);btn.setAttribute('aria-pressed',active?'true':'false');});
+      philIndex.textContent=('0'+(index+1)).slice(-2)+' / 05';
+      philWord.textContent=philItems[index][0];philMeaning.textContent=philItems[index][1];
+    }
+    philButtons.forEach(function(btn){btn.addEventListener('click',function(){setPhil(Number(btn.getAttribute('data-index')));});});
+    if(!reduce){setInterval(function(){setPhil((philActive+1)%philItems.length);},2800);}
+  }
 
   /* ---------- jours restants ---------- */
   var LAUNCH=new Date('2027-01-04T07:00:00+01:00').getTime();
