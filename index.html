@@ -362,10 +362,11 @@
   .phil-experience{margin:54px auto 0;max-width:1120px}
   .phil-letters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;border-bottom:1px solid var(--line);padding:0 0 24px}
   .phil-letter{appearance:none;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;background:none;border:0;color:#55545A;font-family:var(--disp);font-size:clamp(110px,19vw,230px);font-weight:900;line-height:.78;letter-spacing:-.07em;padding:0 0 12px;cursor:pointer;transition:color .35s ease,transform .35s ease}
-  .phil-letter::after{content:"";display:block;flex:0 0 2px;width:clamp(28px,4vw,58px);height:2px;margin-top:14px;background:var(--red-type);transform:scaleX(0);transform-origin:center;transition:transform .3s ease}
+  .phil-glyph{display:inline-block;position:relative}
+  .phil-glyph::after{content:"";display:block;width:clamp(28px,4vw,58px);height:2px;margin:14px auto 0;background:var(--red-type);transform:scaleX(0);transform-origin:center;transition:transform .3s ease}
+  .phil-letter.is-active .phil-glyph::after{transform:scaleX(1)}
   .phil-letter:hover{color:#A6A1A0}
   .phil-letter.is-active{color:var(--red-type);transform:translateY(-5px)}
-  .phil-letter.is-active::after{transform:scaleX(1)}
   .phil-definition{min-height:180px;padding:26px 0 0;max-width:720px}
   .phil-index{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--red-type);margin:0 0 12px}
   .phil-definition h3{font-family:var(--disp);font-size:clamp(34px,5vw,58px);font-weight:900;text-transform:uppercase;letter-spacing:.01em;margin:0 0 8px;color:var(--bone)}
@@ -672,11 +673,11 @@
       </div>
       <div class="phil-experience rv" id="philExperience">
         <div class="phil-letters" role="group" aria-label="Les cinq lettres de la philosophie OPSIS">
-          <button type="button" class="phil-letter is-active" data-index="0" aria-pressed="true">O</button>
-          <button type="button" class="phil-letter" data-index="1" aria-pressed="false">P</button>
-          <button type="button" class="phil-letter" data-index="2" aria-pressed="false">S</button>
-          <button type="button" class="phil-letter" data-index="3" aria-pressed="false">I</button>
-          <button type="button" class="phil-letter" data-index="4" aria-pressed="false">S</button>
+          <button type="button" class="phil-letter is-active" data-index="0" aria-pressed="true"><span class="phil-glyph">O</span></button>
+          <button type="button" class="phil-letter" data-index="1" aria-pressed="false"><span class="phil-glyph">P</span></button>
+          <button type="button" class="phil-letter" data-index="2" aria-pressed="false"><span class="phil-glyph">S</span></button>
+          <button type="button" class="phil-letter" data-index="3" aria-pressed="false"><span class="phil-glyph">I</span></button>
+          <button type="button" class="phil-letter" data-index="4" aria-pressed="false"><span class="phil-glyph">S</span></button>
         </div>
         <div class="phil-definition" aria-live="polite">
           <p class="phil-index">01 / 05</p>
