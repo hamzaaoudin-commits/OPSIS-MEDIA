@@ -1433,7 +1433,26 @@ function walk(n,en){
  ["aria-label","placeholder","title","alt"].forEach(function(a){if(!n.hasAttribute(a))return;var key="data-original-"+a;if(!n.hasAttribute(key))n.setAttribute(key,n.getAttribute(a));var v=n.getAttribute(key);if(en&&T[v])n.setAttribute(a,T[v]);else if(!en)n.setAttribute(a,v);});
 }
 function setLang(next){
- lang=next;walk(document.body,next==="en");document.documentElement.lang=next;var ogLocale=document.querySelector('meta[property="og:locale"]');if(ogLocale)ogLocale.content=next==="en"?"en_US":"fr_FR";
+ lang=next;walk(document.body,next==="en");
+ var faqQuestions=[
+ ["Qu’est-ce qu’OPSIS ?","What is OPSIS?"],
+ ["Les histoires publiées sont-elles vraies ?","Are the published stories true?"],
+ ["Quelle est la différence entre OPSIS Originals et Vos histoires ?","What is the difference between OPSIS Originals and Your Stories?"],
+ ["Quels sujets peut-on découvrir sur OPSIS ?","What subjects can you discover on OPSIS?"],
+ ["De nouvelles histoires seront-elles publiées régulièrement ?","Will new stories be published regularly?"],
+ ["Comment les informations sont-elles vérifiées ?","How is information verified?"],
+ ["Comment proposer mon histoire ?","How can I submit my story?"],
+ ["Mon histoire sera-t-elle publiée automatiquement ?","Will my story be published automatically?"],
+ ["Puis-je partager une histoire concernant une autre personne ?","Can I share a story about someone else?"],
+ ["Combien coûte OPSIS ?","How much does OPSIS cost?"],
+ ["Quand OPSIS sera-t-il disponible ?","When will OPSIS be available?"],
+ ["Dans quelles langues OPSIS sera-t-il disponible ?","Which languages will OPSIS be available in?"]
+ ];
+ document.querySelectorAll("#faq details summary").forEach(function(el,i){
+ if(!el.hasAttribute("data-original-question"))el.setAttribute("data-original-question",el.textContent);
+ el.textContent=next==="en"?(faqQuestions[i]?faqQuestions[i][1]:el.getAttribute("data-original-question")):el.getAttribute("data-original-question");
+ });
+ document.documentElement.lang=next;var ogLocale=document.querySelector('meta[property="og:locale"]');if(ogLocale)ogLocale.content=next==="en"?"en_US":"fr_FR";
  document.title=next==="en"?"OPSIS · True stories told like films":"OPSIS · Histoires vraies racontées comme des films";
  var d=document.querySelector('meta[name="description"]');if(d)d.content=next==="en"?"More than 450 true stories, told like films, to discover in 5, 7 or 12 minutes. History, science, brands, crime, adventure and sport. Launching 4 January 2027.":"Plus de 450 histoires vraies, racontées comme des films, à lire en 5, 7 ou 12 minutes. Histoire, science, marques, crimes, aventure, sport. Ouverture le 4 janvier 2027.";
  var socialTitle="OPSIS · "+(next==="en"?"True stories told like films":"Histoires vraies racontées comme des films");
