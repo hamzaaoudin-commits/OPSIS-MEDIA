@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OPSIS · Histoires vraies racontées comme des films</title>
-<meta name="description" content="Plus de 450 histoires vraies, racontées comme des films, à lire en 3, 7 ou 12 minutes. Histoire, science, marques, crimes, aventure, sport. Ouverture le 4 janvier 2027.">
+<meta name="description" content="Plus de 450 histoires vraies, racontées comme des films, à lire en 5, 7 ou 12 minutes. Histoire, science, marques, crimes, aventure, sport. Ouverture le 4 janvier 2027.">
 <link rel="canonical" href="https://opsis-media.vercel.app/">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="author" content="Strawberry Production">
@@ -1412,7 +1412,16 @@ var T={
 "01 — 03 / SUIVRE":"01 — 03 / FOLLOW","Une autre façon":"Another way","regarder le monde.":"see the world.","Des histoires qui éveillent la curiosité. Des découvertes qui donnent envie d’aller plus loin. Retrouvez OPSIS sur Instagram et entrez dans notre univers, une publication après l’autre.":"Stories that spark curiosity. Discoveries that make you want to go further. Find OPSIS on Instagram and step into our world, one post at a time.",
 "Rejoindre OPSIS sur Instagram":"Follow OPSIS on Instagram","Des histoires. Le monde autrement.":"Stories. A different view of the world.","01 / LE RÉEL":"01 / THE REAL","Le monde":"The world","est plein":"is full","d’histoires.":"of stories.","À découvrir ↗":"Discover ↗","02 / LES RÉCITS":"02 / THE STORIES","Entrer":"Step into","dans une":"a","histoire.":"story.","À ressentir ↗":"Feel it ↗","03 / OPSIS":"03 / OPSIS","Voir":"See","autrement.":"differently.","À suivre ↗":"Follow ↗",
 "Questions fréquentes":"Frequently asked questions","Comprendre OPSIS":"Understanding OPSIS","Les récits":"The stories","Accès et abonnement":"Access & subscription","RETROUVEZ-NOUS":"FIND US","UN REGARD SUR LE MONDE":"A DIFFERENT VIEW OF THE WORLD"
-
+,"OPSIS, accueil":"OPSIS, home"
+,"Sections":"Sections"
+,"Les cinq lettres de la philosophie OPSIS":"The five letters of the OPSIS philosophy"
+,"Visiter le compte Instagram OPSIS, nouvel onglet":"Visit the OPSIS Instagram account, new tab"
+,"Les trois dimensions de l’univers OPSIS sur Instagram":"The three dimensions of the OPSIS world on Instagram"
+,"Découvrir les histoires sur Instagram":"Discover stories on Instagram"
+,"Découvrir les récits sur Instagram":"Discover stories on Instagram"
+,"Suivre l’univers OPSIS sur Instagram":"Follow the OPSIS world on Instagram"
+,"Couverture":"Cover"
+,"Fermer":"Close"
 
 
 };
@@ -1426,7 +1435,12 @@ function walk(n,en){
 function setLang(next){
  lang=next;walk(document.body,next==="en");document.documentElement.lang=next;var ogLocale=document.querySelector('meta[property="og:locale"]');if(ogLocale)ogLocale.content=next==="en"?"en_US":"fr_FR";
  document.title=next==="en"?"OPSIS · True stories told like films":"OPSIS · Histoires vraies racontées comme des films";
- var d=document.querySelector('meta[name="description"]');if(d)d.content=next==="en"?"True stories told like films, to discover in 5, 7 or 12 minutes. History, science, brands, crime, adventure and sport. Launching 4 January 2027.":"Plus de 450 histoires vraies, racontées comme des films, à lire en 5, 7 ou 12 minutes. Histoire, science, marques, crimes, aventure, sport. Ouverture le 4 janvier 2027.";
+ var d=document.querySelector('meta[name="description"]');if(d)d.content=next==="en"?"More than 450 true stories, told like films, to discover in 5, 7 or 12 minutes. History, science, brands, crime, adventure and sport. Launching 4 January 2027.":"Plus de 450 histoires vraies, racontées comme des films, à lire en 5, 7 ou 12 minutes. Histoire, science, marques, crimes, aventure, sport. Ouverture le 4 janvier 2027.";
+ var socialTitle="OPSIS · "+(next==="en"?"True stories told like films":"Histoires vraies racontées comme des films");
+ var socialDescription=next==="en"?"More than 450 true stories, told like films, to discover in 5, 7 or 12 minutes. History, science, brands, crime, adventure and sport. Launching 4 January 2027.":"Plus de 450 histoires vraies, racontées comme des films, à lire en 5, 7 ou 12 minutes. Histoire, science, marques, crimes, aventure, sport. Ouverture le 4 janvier 2027.";
+ ["og:title","twitter:title"].forEach(function(k){var m=document.querySelector('meta[property="'+k+'"],meta[name="'+k+'"]');if(m)m.content=socialTitle;});
+ ["og:description","twitter:description"].forEach(function(k){var m=document.querySelector('meta[property="'+k+'"],meta[name="'+k+'"]');if(m)m.content=socialDescription;});
+ ["og:image:alt","twitter:image:alt"].forEach(function(k){var m=document.querySelector('meta[property="'+k+'"],meta[name="'+k+'"]');if(m)m.content=next==="en"?"OPSIS, The world is made of stories: the logo and covers of true stories.":"OPSIS, The world is made of stories : le logo et des couvertures d'histoires vraies.";});
  var b=document.getElementById("langSwitch");if(b){b.innerHTML=next==="en"?'EN <span>/</span> FR':'FR <span>/</span> EN';b.setAttribute("aria-pressed",next==="en"?"true":"false");b.setAttribute("aria-label",next==="en"?"Switch website to French":"Switch website to English");}
  try{localStorage.setItem("opsis-language",next)}catch(e){}
 }
