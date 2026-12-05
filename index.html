@@ -363,8 +363,10 @@
   .phil-letters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;border-bottom:1px solid var(--line);padding:0 0 24px}
   .phil-letter{appearance:none;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;background:none;border:0;color:#55545A;font-family:var(--disp);font-size:clamp(110px,19vw,230px);font-weight:900;line-height:.78;letter-spacing:-.07em;padding:0 0 12px;cursor:pointer;transition:color .35s ease,transform .35s ease}
   .phil-glyph{display:inline-block;position:relative}
-  .phil-glyph::after{content:"";position:absolute;left:50%;bottom:-16px;width:clamp(28px,4vw,58px);height:2px;background:var(--red-type);transform:translateX(-50%) scaleX(0);transform-origin:center;transition:transform .3s ease}
-  .phil-letter.is-active .phil-glyph::after{transform:translateX(-50%) scaleX(1)}
+  .phil-glyph::after{content:"";position:absolute;left:50%;bottom:-16px;width:clamp(28px,4vw,58px);height:2px;background:var(--red-type);transform:translateX(calc(-50% + var(--underline-shift, 0px))) scaleX(0);transform-origin:center;transition:transform .3s ease}
+  .phil-letter.is-active .phil-glyph::after{transform:translateX(calc(-50% + var(--underline-shift, 0px))) scaleX(1)}
+  .phil-letter[data-index="0"]{--underline-shift:5px}
+  .phil-letter[data-index="2"],.phil-letter[data-index="4"]{--underline-shift:5px}
   .phil-letter:hover{color:#A6A1A0}
   .phil-letter.is-active{color:var(--red-type);transform:translateY(-5px)}
   .phil-definition{min-height:180px;padding:26px 0 0;max-width:720px}
