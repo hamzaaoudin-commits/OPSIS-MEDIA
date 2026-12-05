@@ -379,6 +379,36 @@
 .ecosystem .eco-card .text-link,.ecosystem .eco-card .eco-note{grid-column:2;grid-row:5;align-self:end;margin-top:18px;padding-top:12px}
 .ecosystem .eco-community:before{background:radial-gradient(ellipse at 100% 0,rgba(178,150,108,.2),transparent 58%)}
 @media(max-width:700px){.ecosystem .eco-card{grid-template-columns:1fr;min-height:0;row-gap:0;padding:28px}.ecosystem .eco-card .eco-index{grid-column:1;margin-bottom:26px}.ecosystem .eco-card .chap,.ecosystem .eco-card h3,.ecosystem .eco-card>p:not(.chap),.ecosystem .eco-card .text-link,.ecosystem .eco-card .eco-note{grid-column:1;grid-row:auto}.ecosystem .eco-card h3{max-width:15ch;font-size:clamp(34px,9vw,46px)}.ecosystem .eco-card>p:not(.chap){font-size:15px;line-height:1.7}.ecosystem .eco-card .text-link,.ecosystem .eco-card .eco-note{margin-top:12px}}
+
+/* Deux grandes sections éditoriales : Originals et Vos histoires */
+.world-lead{max-width:780px;margin:24px 0 0;padding-left:22px;border-left:2px solid var(--red);font-family:var(--serif);font-size:clamp(19px,2vw,24px);line-height:1.55;color:var(--bone)}
+.originals-pillars{margin-top:64px}
+.originals-pillars>div,.vos-pillars>div{position:relative;padding:28px 24px 30px;border-top:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.025),transparent 70%)}
+.pillar-no{display:block;margin-bottom:26px;font-family:var(--disp);font-size:13px;letter-spacing:.16em;color:var(--red-type)}
+.originals-pillars h3,.vos-pillars h3{max-width:14ch;font-size:clamp(27px,3vw,38px);line-height:.98;margin-bottom:16px}
+.originals-pillars p,.vos-pillars p{font-size:15px;line-height:1.75;color:var(--dim)}
+.originals-signature{margin:38px 0 0;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:var(--serif);font-size:clamp(20px,2.4vw,27px);font-style:italic;color:var(--bone)}
+.vos-section{position:relative;overflow:hidden;background:linear-gradient(180deg,#101012 0%,#0B0B0D 100%)}
+.vos-section:before{content:"";position:absolute;top:0;right:-12%;width:55vw;height:55vw;max-height:680px;pointer-events:none;background:radial-gradient(circle,rgba(178,150,108,.11),transparent 68%)}
+.vos-section .wrap{position:relative}
+.vos-intro{max-width:900px}
+.vos-intro .chap{color:#C5A779}
+.vos-intro .chap:before{background:#C5A779}
+.vos-intro h2{max-width:780px}
+.vos-intro .world-lead{border-color:#C5A779}
+.vos-feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,7vw,100px);align-items:center;margin:72px 0 48px;padding:clamp(28px,5vw,58px);border:1px solid rgba(197,167,121,.25);background:linear-gradient(125deg,rgba(197,167,121,.09),rgba(255,255,255,.012) 62%)}
+.vos-kicker{font-size:11px;letter-spacing:.18em;line-height:1.7;color:#C5A779;font-weight:700}
+.vos-statement h3{margin-top:22px;max-width:16ch;font-size:clamp(34px,4.2vw,58px);line-height:.96}
+.vos-copy p{font-family:var(--serif);font-size:19px;line-height:1.7;color:#CFC8BB}
+.vos-copy p+p{margin-top:18px}
+.vos-pillars{margin-top:48px}
+.vos-pillars .pillar-no{color:#C5A779}
+.vos-footer{max-width:850px;margin:64px auto 0;padding:32px 0 0;border-top:1px solid rgba(197,167,121,.28)}
+.vos-footer .chap{color:#C5A779}
+.vos-footer .chap:before{background:#C5A779}
+.vos-footer>p:not(.chap){max-width:720px;margin-top:22px;font-size:17px;line-height:1.8;color:var(--dim)}
+.vos-footer>span{display:block;margin-top:24px;font-family:var(--serif);font-size:clamp(21px,2.4vw,28px);font-style:italic;color:var(--bone)}
+@media(max-width:700px){.originals-pillars{margin-top:38px}.originals-pillars>div,.vos-pillars>div{padding:24px 8px}.vos-feature{grid-template-columns:1fr;gap:26px;margin:46px 0 32px;padding:26px 22px}.vos-copy p{font-size:17px}.vos-footer{margin-top:42px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"OPSIS","url":"https://opsis-media.vercel.app/","inLanguage":"fr","description":"Des histoires vraies racontées comme des films, à découvrir en quelques minutes."}</script>
 </head>
@@ -468,25 +498,22 @@
     </div>
   </section>
 
-  <!-- LES DEUX DIMENSIONS D'OPSIS -->
-<section class="sec ecosystem alt" id="univers-opsis"><div class="wrap">
-<div class="ecosystem-grid">
-<article class="eco-card eco-original rv"><span class="eco-index">01 / LE RÉEL</span><p class="chap">OPSIS Originals</p><h3>Le monde tel qu'il s'est passé.</h3><p>Des histoires vraies, sélectionnées, documentées et racontées comme de véritables expériences narratives. Des destins hors du commun, des événements qui ont marqué leur époque, des découvertes qui changent notre regard sur le monde. L'immersion d'un film, la rigueur du réel.</p><a class="text-link" href="#explorer">Découvrir les histoires ↗</a></article>
-<article class="eco-card eco-community rv"><span class="eco-index">02 / LES VOIX</span><p class="chap">Vos histoires</p><h3>Votre vécu mérite d'être raconté.</h3><p>Une expérience qui vous a transformé, une rencontre qui a tout changé, un moment que vous n'avez jamais oublié… Partagez une histoire réellement vécue. OPSIS lui donne une forme narrative, une voix et la place qu'elle mérite, pour qu'elle puisse toucher et faire réfléchir d'autres personnes.</p><span class="eco-note">Des histoires vécues par vous, transmises aux autres.</span></article>
-</div></div></section>
+  
   <!-- L'UNIVERS -->
-  <section class="sec alt" id="univers">
+  <section class="sec alt originals-section" id="univers-opsis">
     <div class="wrap">
       <div class="rv">
         <p class="chap">OPSIS Originals</p>
         <h2 class="big">Le réel,<br>raconté comme un film.</h2>
-        <p class="sub">OPSIS Originals transforme la culture générale en expériences narratives : l'intrigue, les personnages, les enjeux et les découvertes, plutôt que l'accumulation de faits.</p>
+        <p class="sub">Le monde réel est rempli d'histoires que l'on croirait inventées. OPSIS Originals les révèle et les raconte de l'intérieur : des destins extraordinaires, des décisions qui changent tout, des secrets longtemps enfouis, des exploits, des échecs et des événements qui ont marqué leur époque.</p>
+        <p class="world-lead">Pas une succession de faits. Un véritable récit, construit pour vous faire entrer dans l'histoire, comprendre ce qui s'y joue et en ressortir avec un regard nouveau sur le monde.</p>
       </div>
-      <div class="formats rv">
-        <div class="s"><h3>Immersion</h3><p>On a l'impression d'entrer dans l'histoire : on visualise les scènes et les lieux, on comprend les personnages et leurs motivations, on ressent les enjeux.</p></div>
-        <div><h3>Captivation</h3><p>Une accroche qui donne envie, une progression qui tient en haleine, des révélations au bon moment, et une fin qui reste en mémoire.</p></div>
-        <div><h3>Enrichissement</h3><p>On apprend sans avoir l'impression d'étudier : une connaissance nouvelle, une compréhension plus profonde, une perspective différente sur le monde.</p></div>
+      <div class="formats rv originals-pillars">
+        <div class="s"><span class="pillar-no">01</span><h3>Entrer dans le réel</h3><p>Des lieux, des époques, des personnages et des situations concrètes. Chaque récit vous place au cœur des événements, au plus près de celles et ceux qui les ont vécus.</p></div>
+        <div><span class="pillar-no">02</span><h3>Se laisser emporter</h3><p>Une véritable construction narrative : une accroche forte, des enjeux clairs, une tension qui progresse, des révélations maîtrisées et une conclusion qui donne du sens à l'ensemble.</p></div>
+        <div><span class="pillar-no">03</span><h3>Voir le monde autrement</h3><p>Au-delà du plaisir de lire, chaque histoire apporte quelque chose : une connaissance, une émotion, une idée ou une perspective que vous n'aviez pas auparavant.</p></div>
       </div>
+      <p class="originals-signature rv">Des faits réels. Une exigence documentaire. Une expérience de lecture pensée comme un film.</p>
       <div class="durees rv">
         <p class="chap">3, 7 ou 12 minutes</p>
         <div class="formats">
@@ -496,6 +523,28 @@
         </div>
         <p class="weeknote" style="opacity:1">Chaque histoire a la durée qui lui convient : on n'écrit jamais pour remplir un format, c'est le format qui s'adapte à la richesse de l'histoire.</p>
       </div>
+    </div>
+  </section>
+
+  <!-- VOS HISTOIRES -->
+  <section class="sec vos-section" id="vos-histoires">
+    <div class="wrap">
+      <div class="vos-intro rv">
+        <p class="chap">L'autre cœur d'OPSIS · Vos histoires</p>
+        <h2 class="big">Chaque vie<br>a son histoire.</h2>
+        <p class="sub">Il y a les histoires qui ont marqué le monde. Et il y a celles qui ont marqué une personne. Une rencontre, une décision, une épreuve, un hasard, un moment de courage ou de vérité : votre vécu peut devenir un récit qui compte pour quelqu'un d'autre.</p>
+        <p class="world-lead">Vos histoires est l'espace où les expériences réellement vécues peuvent être transmises. Pas pour s'exposer, accumuler des réactions ou faire défiler des publications. Pour raconter quelque chose qui mérite d'être entendu.</p>
+      </div>
+      <div class="vos-feature rv">
+        <div class="vos-statement"><span class="vos-kicker">UNE HISTOIRE PERSONNELLE PEUT DEVENIR UN RÉCIT UNIVERSEL</span><h3>Ce que vous avez vécu peut résonner chez quelqu'un que vous ne rencontrerez jamais.</h3></div>
+        <div class="vos-copy"><p>Peut-être avez-vous traversé une situation qui a changé votre manière de voir les choses. Vécu une rencontre improbable. Pris une décision difficile. Gardé un secret, surmonté une peur, fait une erreur ou découvert quelque chose sur vous-même.</p><p>Ce sont ces expériences singulières qui nous intéressent : des récits sincères, avec leurs détails, leurs contradictions, leurs émotions et ce qu'ils nous apprennent sur la vie.</p></div>
+      </div>
+      <div class="formats rv vos-pillars">
+        <div class="s"><span class="pillar-no">01</span><h3>Vous racontez</h3><p>Vous partagez une expérience que vous avez réellement vécue, avec les éléments qui vous semblent importants. Chaque histoire commence par une voix, un souvenir, un point de vue.</p></div>
+        <div><span class="pillar-no">02</span><h3>Nous lui donnons forme</h3><p>Avec votre accord et dans le respect de votre témoignage, l'histoire est travaillée pour devenir un récit clair, vivant et captivant, sans trahir ce que vous avez vécu.</p></div>
+        <div><span class="pillar-no">03</span><h3>Elle rencontre les autres</h3><p>Votre expérience peut alors être découverte par des lecteurs, susciter une émotion, ouvrir une réflexion ou aider quelqu'un à se sentir moins seul.</p></div>
+      </div>
+      <div class="vos-footer rv"><p class="chap">Une plateforme de récits, pas un réseau social</p><p>Pas de course aux likes, pas de fil de publications à alimenter, pas d'obligation de se mettre en scène. L'ambition est de faire émerger des histoires qui ont du sens et de leur offrir une vraie qualité de narration.</p><span>Votre histoire. Votre voix. Une portée qui vous dépasse.</span></div>
     </div>
   </section>
 
