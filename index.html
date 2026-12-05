@@ -481,6 +481,26 @@
 .vos-footer>span{display:block;margin-top:24px;font-family:var(--serif);font-size:clamp(21px,2.4vw,28px);font-style:italic;color:var(--bone)}
 @media(max-width:700px){.originals-pillars{margin-top:38px}.originals-pillars>div,.vos-pillars>div{padding:24px 8px}.vos-feature{grid-template-columns:1fr;gap:26px;margin:46px 0 32px;padding:26px 22px}.vos-copy p{font-size:17px}.vos-footer{margin-top:42px}}
 
+/* OPSIS Originals — piliers sobres et équilibrés */
+.originals-pillars{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:54px 0 0;padding:0;border:0}
+.originals-pillars>div,.originals-pillars>div+div{min-width:0;position:relative;padding:0 30px 0!important;border:0!important;border-left:1px solid rgba(237,230,218,.14)!important;border-radius:0;background:none!important;box-shadow:none!important;transition:none}
+.originals-pillars>div:first-child{padding-left:0!important;border-left:0!important}
+.originals-pillars>div:last-child{padding-right:0!important}
+.originals-pillars>div:hover{background:none!important;border-top-color:transparent!important}
+.originals-pillars .pillar-top{display:flex;align-items:center;justify-content:space-between;min-height:62px;margin:0 0 22px;padding:0 0 15px;border-bottom:1px solid rgba(237,230,218,.14)}
+.originals-pillars .pillar-no{display:block;width:auto;height:auto;margin:0;border:0;border-radius:0;font:500 13px/1 var(--ui);letter-spacing:.13em;color:var(--red-type)}
+.originals-pillars .pillar-icon{width:42px!important;height:42px!important;max-width:42px;max-height:42px;color:#C9BDAE;opacity:.72;filter:none!important;stroke-width:1.35}
+.originals-pillars h3{max-width:15ch;min-height:0;margin:0 0 13px;font:400 clamp(23px,2.1vw,29px)/1.04 var(--disp);letter-spacing:0;text-transform:uppercase;color:var(--bone)}
+.originals-pillars p{max-width:39ch;margin:0;font:400 14px/1.75 var(--ui);color:#AAA49B}
+@media(max-width:760px){
+ .originals-pillars{grid-template-columns:1fr!important;gap:26px;margin-top:38px}
+ .originals-pillars>div,.originals-pillars>div+div,.originals-pillars>div:first-child,.originals-pillars>div:last-child{padding:0 0 24px!important;border:0!important;border-bottom:1px solid rgba(237,230,218,.14)!important}
+ .originals-pillars .pillar-top{min-height:52px;margin-bottom:16px;padding-bottom:12px}
+ .originals-pillars .pillar-icon{width:36px!important;height:36px!important;max-width:36px;max-height:36px}
+ .originals-pillars h3{max-width:18ch;font-size:27px}
+ .originals-pillars p{max-width:58ch;font-size:14px}
+}
+ 
 /* Mur de couvertures net, fondu uniquement vers le bas */
 .hero::after{content:""!important;display:block!important;position:absolute;left:0;right:0;bottom:0;top:auto;height:24%;z-index:1;pointer-events:none;background:linear-gradient(to bottom,transparent 0%,rgba(9,9,10,.18) 30%,var(--black) 100%)!important}
 .wall{opacity:1!important;animation:none!important}
@@ -585,7 +605,7 @@
         <p class="sub">Le monde réel est rempli d'histoires que l'on croirait inventées. OPSIS Originals les révèle et les raconte de l'intérieur : des destins extraordinaires, des décisions qui changent tout, des secrets longtemps enfouis, des exploits, des échecs et des événements qui ont marqué leur époque.</p>
         <p class="world-lead">Pas une succession de faits. Un véritable récit, construit pour vous faire entrer dans l'histoire, comprendre ce qui s'y joue et en ressortir avec un regard nouveau sur le monde.</p>
       </div>
-      <div class="formats rv originals-pillars">
+      <div class="rv originals-pillars">
         <div class="s">
           <div class="pillar-top"><span class="pillar-no">01</span><svg class="pillar-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="23" stroke="currentColor" stroke-width="1.5"/><path d="M9 32h46M32 9c7 7 11 15 11 23S39 48 32 55M32 9c-7 7-11 15-11 23s4 16 11 23M14 18h36M14 46h36" stroke="currentColor" stroke-width="1.5"/><circle cx="32" cy="32" r="4" fill="currentColor"/></svg></div>
           <h3>Entrer dans le réel</h3><p>Des lieux, des époques, des personnages et des situations concrètes. Chaque récit vous place au cœur des événements, au plus près de celles et ceux qui les ont vécus.</p>
