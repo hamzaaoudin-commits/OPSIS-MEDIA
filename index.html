@@ -343,6 +343,22 @@
     .scrollcue i{animation:none}
     .rv{opacity:1;transform:none;transition:none}
   }
+
+/* Ajustement : la couverture de l'histoire du jour prend davantage de présence */
+#aujourdhui .today{grid-template-columns:minmax(0,0.95fr) minmax(0,1.05fr);gap:clamp(34px,5vw,76px);align-items:stretch}
+#aujourdhui .cardcol{display:flex;flex-direction:column;justify-content:center;min-width:0}
+#aujourdhui .cardcol .flipcard{width:100%;max-width:440px;aspect-ratio:2/3;margin-inline:auto}
+#aujourdhui .textcol{max-width:none}
+@media(max-width:1000px){
+  #aujourdhui .today{grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);gap:32px}
+  #aujourdhui .cardcol .flipcard{max-width:380px}
+}
+@media(max-width:640px){
+  #aujourdhui .today{grid-template-columns:1fr;gap:42px}
+  #aujourdhui .cardcol .flipcard{width:min(100%,360px);max-width:360px}
+  #aujourdhui .textcol{max-width:100%}
+}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"OPSIS","url":"https://opsis-media.vercel.app/","inLanguage":"fr","description":"Des histoires vraies racontées comme des films, à découvrir en quelques minutes."}</script>
 </head>
