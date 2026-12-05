@@ -486,7 +486,7 @@
       <div class="textcol rv">
         <p class="chap">Une histoire à découvrir</p>
         <h2>L'homme qui a vendu la tour Eiffel</h2>
-        <div class="meta"><span class="tag r">3 min</span><span class="tag">Personnes</span><span class="tag">Histoire vraie</span></div>
+        <div class="meta"><span class="tag r">5 min</span><span class="tag">Personnes</span><span class="tag">Histoire vraie</span></div>
         <div class="excerpt">
           <p>Paris, 1925. Dans un salon de l'hôtel de Crillon, quelques ferrailleurs écoutent un homme qui se présente comme un haut fonctionnaire.</p>
           <p>Il leur demande le secret absolu. La tour Eiffel coûte trop cher à entretenir, explique-t-il. L'État veut s'en débarrasser, et il cherche un acheteur pour sa ferraille.</p>
@@ -908,9 +908,9 @@ function art(key){
 
   /* histoire du jour : se retourne quand elle entre à l'écran */
   var tc=document.getElementById('todaycard');
-  tc.innerHTML=cardHTML({p:'eiffel',kind:'Histoire vraie · 3 min',kick:"L'histoire du jour",title:"L'homme qui a vendu la tour Eiffel",
+  tc.innerHTML=cardHTML({p:'eiffel',kind:'Histoire vraie · 5 min',kick:"L'histoire du jour",title:"L'homme qui a vendu la tour Eiffel",
     syn:"Paris, 1925. Un homme réunit en secret quelques ferrailleurs dans un salon de l'hôtel de Crillon. Il leur annonce que l'État veut se débarrasser de la tour Eiffel et cherche un acheteur pour sa ferraille. Il n'a jamais travaillé pour l'État.",
-    tag:"On croit plus facilement un secret qu'une annonce.",meta:'3 min · Personnes',seed:11})+'<p class="hintf">Touchez pour retourner</p>';
+    tag:"On croit plus facilement un secret qu'une annonce.",meta:'5 min · Personnes',seed:11})+'<p class="hintf">Touchez pour retourner</p>';
   var tcard=tc.querySelector('.flipcard');
   tcard.addEventListener('click',function(){tcard.classList.toggle('flip');});
   tcard.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tcard.classList.toggle('flip');}});
