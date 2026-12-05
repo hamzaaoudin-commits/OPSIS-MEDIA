@@ -365,6 +365,9 @@
   .phil-glyph{display:inline-block;position:relative}
   .phil-glyph::after{content:"";display:block;width:clamp(28px,4vw,58px);height:2px;margin:14px auto 0;background:var(--red-type);transform:scaleX(0);transform-origin:center;transition:transform .3s ease}
   .phil-letter.is-active .phil-glyph::after{transform:scaleX(1)}
+  /* Ajustements optiques selon la forme de chaque capitale */
+  .phil-letter[data-index="1"] .phil-glyph::after{margin-left:2px}
+  .phil-letter[data-index="3"] .phil-glyph::after{margin-left:-1px}
   .phil-letter:hover{color:#A6A1A0}
   .phil-letter.is-active{color:var(--red-type);transform:translateY(-5px)}
   .phil-definition{min-height:180px;padding:26px 0 0;max-width:720px}
