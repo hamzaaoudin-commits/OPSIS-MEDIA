@@ -239,15 +239,15 @@
   .icols.theme-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:32px}
   .theme-card{min-width:0;border:1px solid rgba(237,230,218,.12);background:#111113;overflow:hidden;transition:border-color .3s,transform .3s,background .3s}
   .theme-card:hover{border-color:rgba(210,35,44,.58);transform:translateY(-4px);background:#151416}
-  .theme-card summary{display:flex;align-items:stretch;gap:12px;min-height:94px;cursor:pointer;list-style:none;outline:none}
+  .theme-card summary{display:flex;align-items:center;gap:14px;min-height:117px;cursor:pointer;list-style:none;outline:none}
   .theme-card summary::-webkit-details-marker{display:none}
   .theme-card summary:focus-visible{outline:2px solid var(--red-type);outline-offset:-3px}
-  .theme-art{display:block;position:relative;flex:0 0 62px;width:62px;aspect-ratio:2/3;overflow:hidden;background:#0b0b0c;isolation:isolate}
+  .theme-art{display:block;position:relative;flex:0 0 76px;width:76px;height:114px;aspect-ratio:auto;overflow:hidden;background:#0b0b0c;isolation:isolate}
   .theme-art svg{display:block;width:100%;height:100%;object-fit:cover;transition:transform .65s cubic-bezier(.2,.8,.2,1),filter .65s}
   .theme-art:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.2),transparent 30%,transparent 70%,rgba(0,0,0,.35));pointer-events:none}
   .theme-index{position:absolute;z-index:2;left:6px;top:6px;font:800 9px var(--ui);letter-spacing:.12em;color:var(--bone);text-shadow:0 1px 8px #000}
   .theme-card:hover .theme-art svg,.theme-card:focus-within .theme-art svg{transform:scale(1.045);filter:contrast(1.06)}
-  .theme-card-foot{display:flex;min-width:0;flex:1;flex-direction:column;align-items:flex-start;justify-content:center;gap:9px;padding:10px 10px 10px 0}
+  .theme-card-foot{display:flex;min-width:0;flex:1;flex-direction:column;align-items:flex-start;justify-content:center;gap:9px;padding:10px 12px 10px 0}
   .theme-name{font:900 clamp(13px,1.05vw,16px)/1.08 var(--disp);letter-spacing:.015em;text-transform:uppercase;color:var(--bone)}
   .theme-open{flex:none;font:600 10px var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);transition:color .2s}
   .theme-card:hover .theme-open,.theme-card[open] .theme-open{color:var(--red-type)}
