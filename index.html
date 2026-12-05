@@ -1455,8 +1455,8 @@ function setLang(next){
  ["Dans quelles langues OPSIS sera-t-il disponible ?","Which languages will OPSIS be available in?","¿En qué idiomas estará disponible OPSIS?"]
  ];
  document.querySelectorAll("#faq details summary").forEach(function(el,i){
- if(!el.hasAttribute("data-original-question"))el.setAttribute("data-original-question",el.textContent);
- el.textContent=next==="en"?(faqQuestions[i]?faqQuestions[i][1]:el.getAttribute("data-original-question")):next==="es"?(faqQuestions[i]?faqQuestions[i][2]:el.getAttribute("data-original-question")):el.getAttribute("data-original-question");
+ if(faqQuestions[i])el.setAttribute("data-original-question",faqQuestions[i][0]);else if(!el.hasAttribute("data-original-question"))el.setAttribute("data-original-question",el.textContent);
+ el.textContent=next==="en"?(faqQuestions[i]?faqQuestions[i][1]:el.getAttribute("data-original-question")):next==="es"?(faqQuestions[i]?faqQuestions[i][2]:el.getAttribute("data-original-question")):faqQuestions[i]?faqQuestions[i][0]:el.getAttribute("data-original-question");
  });
  document.documentElement.lang=next;var ogLocale=document.querySelector('meta[property="og:locale"]');if(ogLocale)ogLocale.content=next==="en"?"en_US":next==="es"?"es_ES":"fr_FR";
  document.title=next==="en"?"OPSIS · True stories told like films":next==="es"?"OPSIS · Historias reales contadas como películas":"OPSIS · Histoires vraies racontées comme des films";
