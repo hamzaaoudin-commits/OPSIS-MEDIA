@@ -55,7 +55,7 @@
 #app .points>div{padding-block:14px;border-bottom:1px solid var(--line)}#manifeste .mtext p{max-width:42em}#manifeste .promise{max-width:48em}.join input:focus-visible,.pill:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--red-type);outline-offset:4px}
 @media(max-width:1000px){.ecosystem-grid{grid-template-columns:1fr}.eco-card{min-height:270px}.eco-index{margin-bottom:26px}}
 @media(max-width:640px){.top .wrap{gap:12px}.links{display:flex;flex:1;overflow-x:auto;white-space:nowrap;gap:18px;scrollbar-width:none;padding:8px 0}.links::-webkit-scrollbar{display:none}.links a{font-size:11px}.eco-card{padding:24px;min-height:260px}}
-@media(prefers-reduced-motion:reduce){.eco-card,#explorer .icols>div,.links a{transition:none}}
+@media(prefers-reduced-motion:reduce){.eco-card,#explorer .icols>div,.links a,.theme-card{transition:none}.theme-content{animation:none}}
 </style>
 <style>
   :root{
@@ -236,12 +236,37 @@
   .index{margin-top:90px;padding-top:50px;border-top:1px solid var(--line)}
   .index h3{font-size:clamp(34px,4.4vw,54px)}
   .index p.lead{margin-top:14px;color:var(--dim);font-size:16px}
-  .icols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 40px;margin-top:44px}
-  .icols h4{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--red-type);margin-bottom:14px;font-family:var(--ui)}
-  .icols li{list-style:none;display:flex;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:16px;color:#D5CEC1}
-  .icols li i{font-style:normal;font-family:var(--disp);font-weight:800;font-size:15px;letter-spacing:.06em;color:var(--faint);min-width:24px;padding-top:2px}
-  .icols li.has{color:var(--bone)}
-  .icols li.has::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--red-type);margin:9px 0 0 auto;flex:none}
+  .icols.theme-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+  .theme-card{min-width:0;border:1px solid rgba(237,230,218,.12);background:#111113;overflow:hidden;transition:border-color .3s,transform .3s,background .3s}
+  .theme-card:hover{border-color:rgba(210,35,44,.58);transform:translateY(-4px);background:#151416}
+  .theme-card summary{display:block;cursor:pointer;list-style:none;outline:none}
+  .theme-card summary::-webkit-details-marker{display:none}
+  .theme-card summary:focus-visible{outline:2px solid var(--red-type);outline-offset:-3px}
+  .theme-art{height:clamp(150px,18vw,225px);display:block;position:relative;overflow:hidden;background:radial-gradient(ellipse at 68% 32%,rgba(210,35,44,.55),transparent 36%),linear-gradient(145deg,#292321,#0c0c0e 72%);isolation:isolate}
+  .theme-art:before,.theme-art:after{content:"";position:absolute;pointer-events:none}
+  .theme-art:before{width:72%;aspect-ratio:1;border:1px solid rgba(237,230,218,.28);border-radius:50%;right:-12%;top:12%;box-shadow:0 0 0 18px rgba(237,230,218,.025),0 0 0 38px rgba(237,230,218,.025),0 0 70px rgba(210,35,44,.12);transform:rotate(-25deg)}
+  .theme-art:after{width:46%;height:130%;left:18%;top:-20%;border-left:1px solid rgba(237,230,218,.25);border-right:1px solid rgba(237,230,218,.12);transform:rotate(34deg);background:linear-gradient(90deg,transparent,rgba(237,230,218,.035),transparent)}
+  .theme-index{position:absolute;z-index:2;left:18px;top:16px;font:800 12px var(--ui);letter-spacing:.16em;color:rgba(237,230,218,.72)}
+  .theme-symbol{position:absolute;z-index:1;width:90px;height:90px;right:19%;top:24%;border:1px solid rgba(237,230,218,.55);transform:rotate(45deg);box-shadow:0 0 45px rgba(210,35,44,.18)}
+  .theme-card:nth-child(2n) .theme-art{background:radial-gradient(ellipse at 35% 45%,rgba(185,155,116,.38),transparent 36%),linear-gradient(145deg,#25201b,#0c0c0e 72%)}
+  .theme-card:nth-child(3n) .theme-art{background:radial-gradient(ellipse at 70% 38%,rgba(77,104,111,.5),transparent 38%),linear-gradient(145deg,#182124,#0c0c0e 72%)}
+  .theme-card:nth-child(4n) .theme-art{background:radial-gradient(ellipse at 38% 30%,rgba(139,42,45,.58),transparent 38%),linear-gradient(145deg,#291719,#0c0c0e 72%)}
+  .theme-card:nth-child(5n) .theme-art:before{width:54%;border-radius:0;transform:rotate(45deg);right:5%;top:5%}
+  .theme-card:nth-child(3n) .theme-symbol{border-radius:50%;transform:rotate(0);width:105px;height:105px}
+  .theme-card:nth-child(4n) .theme-symbol{width:60px;height:110px;transform:rotate(28deg);border-radius:50%}
+  .theme-card:nth-child(6n) .theme-symbol{width:120px;height:1px;border:0;background:rgba(237,230,218,.65);transform:rotate(-35deg);box-shadow:0 16px 0 rgba(237,230,218,.25),0 -16px 0 rgba(237,230,218,.25)}
+  .theme-card-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 18px 20px}
+  .theme-name{font:900 clamp(19px,2vw,27px)/.98 var(--disp);letter-spacing:.015em;text-transform:uppercase;color:var(--bone)}
+  .theme-open{flex:none;font:600 10px var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);transition:color .2s}
+  .theme-card:hover .theme-open,.theme-card[open] .theme-open{color:var(--red-type)}
+  .theme-card[open] .theme-open span{display:inline-block;transform:rotate(45deg)}
+  .theme-content{padding:0 18px 20px;border-top:1px solid var(--line);animation:theme-in .25s ease}
+  @keyframes theme-in{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:none}}
+  .theme-content .tdesc{font-size:14px;line-height:1.6;color:var(--dim);margin:15px 0 12px}
+  .theme-content ul{margin:0;padding:0}
+  .theme-content li{list-style:none;display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.35;color:var(--bone)}
+  .theme-content li:before{content:"—";color:var(--red-type);flex:none}
+  .theme-content li.has:after{content:none}
 
   /* radar */
 
@@ -302,7 +327,7 @@
     .today .textcol{justify-self:stretch}
     .appg{grid-template-columns:minmax(0,1fr)}
     .week{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:34px}
-    .icols{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .icols.theme-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
     .eplist{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
   @media (max-width:640px){
@@ -310,7 +335,13 @@
     .week{grid-template-columns:repeat(3,minmax(0,1fr))}
     .formats{grid-template-columns:1fr}
     .formats>div,.formats>div+div{padding:24px 0 0;border-left:0}
-    .icols{grid-template-columns:1fr}
+    .icols.theme-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .theme-art{height:clamp(112px,32vw,170px)}
+    .theme-card-foot{padding:13px 12px 14px;align-items:flex-start;flex-direction:column;gap:8px}
+    .theme-name{font-size:clamp(16px,4.2vw,21px)}
+    .theme-open{font-size:9px}
+    .theme-content{padding:0 12px 14px}
+    .theme-content li{font-size:13px}
     .fan .ep{margin-left:-7%}
     .header-cta{display:none}
     .arrows{display:none}
@@ -475,20 +506,20 @@
       <h2 class="big">Douze thèmes.<br>Aucune limite.</h2>
       <p class="sub">Douze portes d'entrée dans le réel. Choisissez un thème, laissez-vous attirer par un titre, puis entrez dans l'histoire. Chaque sujet peut devenir un récit OPSIS : un destin extraordinaire, un mystère, une rivalité ou un événement improbable.</p>
       <div class="index rv" style="margin-top:56px">
-        <div class="icols">
-<div><h4>Histoire</h4><p class="tdesc">L'Histoire vue de près, à hauteur de ceux qui l'ont vécue, souvent sans savoir qu'ils la faisaient.</p><ul><li class="has">Socrate : condamné à trente voix près</li><li class="has">Mata Hari : la danseuse et l'agent H-21</li><li class="has">Le tunnel 29, sous le Mur de Berlin</li><li class="has">Mincemeat : le mort qui a trompé Hitler</li></ul></div>
-<div><h4>Science</h4><p class="tdesc">La science telle qu'elle se fait : avec des doutes, de l'ego et des erreurs, jusqu'au jour où quelqu'un a raison.</p><ul><li class="has">Semmelweis et les mains des médecins</li><li class="has">Henrietta Lacks et les cellules immortelles</li><li class="has">Katalin Karikó : l'ARN que personne ne voulait</li><li class="has">1859 : l'orage solaire des télégraphes</li></ul></div>
-<div><h4>Marques</h4><p class="tdesc">Ce qui se passe derrière un nom que tout le monde connaît, et pourquoi certaines marques deviennent des légendes quand d'autres s'effondrent.</p><ul><li class="has">Nike : le logo payé 35 dollars</li><li class="has">Blockbuster refuse Netflix à 50 millions</li><li class="has">Dyson : 5 126 échecs avant l'aspirateur</li><li class="has">Post-it : la colle qui ne tenait pas</li></ul></div>
-<div><h4>Personnes</h4><p class="tdesc">Des gens dont on raconte la vie parce qu'elle dépasse ce qu'on oserait inventer, et qu'elle dit quelque chose de nous.</p><ul><li class="has">Charles Ponzi : 50 % en 45 jours</li><li class="has">George Psalmanazar, le faux Formosan</li><li class="has">Agatha Christie, onze jours sous un faux nom</li><li class="has">Caraboo, la princesse venue de nulle part</li></ul></div>
-<div><h4>Une vie</h4><p class="tdesc">Chaque portrait pose la même question : qu'aurait-on fait à leur place ?</p><ul><li class="has">Sly Stone</li><li class="has">Romy Schneider</li><li class="has">Michael Phelps</li><li class="has">Kurt Cobain</li></ul></div>
-<div><h4>Le jour qui a tout changé</h4><p class="tdesc">Ce qu'on fait quand tout bascule, et ce que ce jour a laissé derrière lui.</p><ul><li class="has">Lincoln : « Elle ne pensera rien »</li><li class="has">Beethoven : le vin arrivé trop tard</li><li class="has">Apollo 13 : quatre jours pour rentrer</li><li class="has">Challenger : un risque connu</li></ul></div>
-<div><h4>Une date, une histoire</h4><p class="tdesc">Des jours précis qui ont marqué le monde, racontés de l'intérieur : ce qui s'est joué, qui était là, et pourquoi on s'en souvient encore.</p><ul><li class="has">Marathon : la charge qui a sauvé Athènes</li><li class="has">Lindbergh : seul au-dessus de l'Atlantique</li><li class="has">Nuremberg : juger ceux qui ont tout décidé</li><li class="has">Lee Sedol contre la machine : le coup 78</li></ul></div>
-<div><h4>Arts</h4><p class="tdesc">Ce que l'art a coûté à ceux qui l'ont fait, et ce que certains ont fait passer pour de l'art.</p><ul><li class="has">Shining : 127 prises pour une seule scène</li><li class="has">Fitzcarraldo : un bateau sur la montagne</li><li class="has">Baudelaire : six poèmes condamnés</li><li class="has">Argo, un faux film pour six Américains</li></ul></div>
-<div><h4>Sport</h4><p class="tdesc">Le sport comme théâtre : ce qui se passe dans la tête d'un athlète quand tout se décide en quelques secondes.</p><ul><li class="has">Leicester : le titre à cinq mille contre un</li><li class="has">Fosbury : le saut que tout le monde a copié</li><li class="has">Bikila : le marathon pieds nus</li><li class="has">Kipchoge : 1 h 59 min 40 s à Vienne</li></ul></div>
-<div><h4>Aventure</h4><p class="tdesc">Ce que l'endurance a de plus extrême.</p><ul><li class="has">L'Endurance : vingt-huit hommes sur la glace</li><li class="has">Les 33 mineurs de San José</li><li class="has">Alcatraz : les têtes dans les lits</li><li class="has">Les Andes : soixante-douze jours dans la neige</li></ul></div>
-<div><h4>Crimes et mystères</h4><p class="tdesc">Ce que l'on sait, ce que l'on soupçonne, et ce que personne n'a jamais su, y compris quand l'enquête est close.</p><ul><li class="has">Mary Celeste : un seul canot</li><li class="has">Hatton Garden : les grands-pères du casse</li><li class="has">Anvers 2003 : dix protections et un sandwich</li><li class="has">Le pont des espions : Abel contre Powers</li></ul></div>
-<div><h4>Licences</h4><p class="tdesc">Qui possède un héros, qui l'a vraiment créé, et combien tout cela a coûté à ceux qu'on a oubliés.</p><ul><li class="has">Superman : 130 dollars pour un héros</li><li class="has">Marvel : la faillite avant l'empire</li><li class="has">Tetris : le jeu que personne ne possédait</li><li class="has">Sauron : le seigneur des dons</li></ul></div>
-        </div>
+        <div class="icols theme-gallery">
+<details class="theme-card"><summary><span class="theme-art" aria-hidden="true"><span class="theme-index">01</span><span class="theme-symbol"></span></span><span class="theme-card-foot"><span class="theme-name">Histoire</span><span class="theme-open">Explorer <span aria-hidden="true">↗</span></span></span></summary><div class="theme-content"><p class="tdesc">L'Histoire vue de près, à hauteur de ceux qui l'ont vécue, souvent sans savoir qu'ils la faisaient.</p><ul><li class="has">Socrate : condamné à trente voix près</li><li class="has">Mata Hari : la danseuse et l'agent H-21</li><li class="has">Le tunnel 29, sous le Mur de Berlin</li><li class="has">Mincemeat : le mort qui a trompé Hitler</li></ul></div></details>
+<details class="theme-card"><summary><span class="theme-art" aria-hidden="true"><span class="theme-index">02</span><span class="theme-symbol"></span></span><span class="theme-card-foot"><span class="theme-name">Science</span><span class="theme-open">Explorer <span aria-hidden="true">↗</span></span></span></summary><div class="theme-content"><p class="tdesc">La science telle qu'elle se fait : avec des doutes, de l'ego et des erreurs, jusqu'au jour où quelqu'un a raison.</p><ul><li class="has">Semmelweis et les mains des médecins</li><li class="has">Henrietta Lacks et les cellules immortelles</li><li class="has">Katalin Karikó : l'ARN que personne ne voulait</li><li class="has">1859 : l'orage solaire des télégraphes</li></ul></div></details>
+<details class="theme-card"><summary><span class="theme-art" aria-hidden="true"><span class="theme-index">03</span><span class="theme-symbol"></span></span><span class="theme-card-foot"><span class="theme-name">Marques</span><span class="theme-open">Explorer <span aria-hidden="true">↗</span></span></span></summary><div class="theme-content"><p class="tdesc">Ce qui se passe derrière un nom que tout le monde connaît, et pourquoi certaines marques deviennent des légendes quand d'autres s'effondrent.</p><ul><li class="has">Nike : le logo payé 35 dollars</li><li class="has">Blockbuster refuse Netflix à 50 millions</li><li class="has">Dyson : 5 126 échecs avant l'aspirateur</li><li class="has">Post-it : la colle qui ne tenait pas</li></ul></div></details>
+<details class="theme-card"><summary><span class="theme-art" aria-hidden="true"><span class="theme-index">04</span><span class="theme-symbol"></span></span><span class="theme-card-foot"><span class="theme-name">Personnes</span><span class="theme-open">Explorer <span aria-hidden="true">↗</span></span></span></summary><div class="theme-content"><p class="tdesc">Des gens dont on raconte la vie parce qu'elle dépasse ce qu'on oserait inventer, et qu'elle dit quelque chose de nous.</p><ul><li class="has">Charles Ponzi : 50 % en 45 jours</li><li class="has">George Psalmanazar, le faux Formosan</li><li class="has">Agatha Christie, onze jours sous un faux nom</li><li class="has">Caraboo, la princesse venue de nulle part</li></ul></div></details>
+<details class="theme-card"><summary><span class="theme-art" aria-hidden="true"><span class="theme-index">05</span><span class="theme-symbol"></span></span><span class="theme-card-foot"><span class="theme-name">Une vie</span><span class="theme-open">Explorer <span aria-hidden="true">↗</span></span></span></summary><div class="theme-content"><p class="tdesc">Chaque portrait pose la même question : qu'aurait-on fait à leur place ?</p><ul><li class="has">Sly Stone</li><li class="has">Romy Schneider</li><li class="has">Michael Phelps</li><li class="has">Kurt Cobain</li></ul></div></details>
+<details class="theme-card"><summary><span class="theme-art" aria-hidden="true"><span class="theme-index">06</span><span class="theme-symbol"></span></span><span class="theme-card-foot"><span class="theme-name">Le jour qui a tout changé</span><span class="theme-open">Explorer <span aria-hidden="true">↗</span></span></span></summary><div class="theme-content"><p class="tdesc">Ce qu'on fait quand tout bascule, et ce que ce jour a laissé derrière lui.</p><ul><li class="has">Lincoln : « Elle ne pensera rien »</li><li class="has">Beethoven : le vin arrivé trop tard</li><li class="has">Apollo 13 : quatre jours pour rentrer</li><li class="has">Challenger : un risque connu</li></ul></div></details>
+<details class="theme-card"><summary><span class="theme-art" aria-hidden="true"><span class="theme-index">07</span><span class="theme-symbol"></span></span><span class="theme-card-foot"><span class="theme-name">Une date, une histoire</span><span class="theme-open">Explorer <span aria-hidden="true">↗</span></span></span></summary><div class="theme-content"><p class="tdesc">Des jours précis qui ont marqué le monde, racontés de l'intérieur : ce qui s'est joué, qui était là, et pourquoi on s'en souvient encore.</p><ul><li class="has">Marathon : la charge qui a sauvé Athènes</li><li class="has">Lindbergh : seul au-dessus de l'Atlantique</li><li class="has">Nuremberg : juger ceux qui ont tout décidé</li><li class="has">Lee Sedol contre la machine : le coup 78</li></ul></div></details>
+<details class="theme-card"><summary><span class="theme-art" aria-hidden="true"><span class="theme-index">08</span><span class="theme-symbol"></span></span><span class="theme-card-foot"><span class="theme-name">Arts</span><span class="theme-open">Explorer <span aria-hidden="true">↗</span></span></span></summary><div class="theme-content"><p class="tdesc">Ce que l'art a coûté à ceux qui l'ont fait, et ce que certains ont fait passer pour de l'art.</p><ul><li class="has">Shining : 127 prises pour une seule scène</li><li class="has">Fitzcarraldo : un bateau sur la montagne</li><li class="has">Baudelaire : six poèmes condamnés</li><li class="has">Argo, un faux film pour six Américains</li></ul></div></details>
+<details class="theme-card"><summary><span class="theme-art" aria-hidden="true"><span class="theme-index">09</span><span class="theme-symbol"></span></span><span class="theme-card-foot"><span class="theme-name">Sport</span><span class="theme-open">Explorer <span aria-hidden="true">↗</span></span></span></summary><div class="theme-content"><p class="tdesc">Le sport comme théâtre : ce qui se passe dans la tête d'un athlète quand tout se décide en quelques secondes.</p><ul><li class="has">Leicester : le titre à cinq mille contre un</li><li class="has">Fosbury : le saut que tout le monde a copié</li><li class="has">Bikila : le marathon pieds nus</li><li class="has">Kipchoge : 1 h 59 min 40 s à Vienne</li></ul></div></details>
+<details class="theme-card"><summary><span class="theme-art" aria-hidden="true"><span class="theme-index">10</span><span class="theme-symbol"></span></span><span class="theme-card-foot"><span class="theme-name">Aventure</span><span class="theme-open">Explorer <span aria-hidden="true">↗</span></span></span></summary><div class="theme-content"><p class="tdesc">Ce que l'endurance a de plus extrême.</p><ul><li class="has">L'Endurance : vingt-huit hommes sur la glace</li><li class="has">Les 33 mineurs de San José</li><li class="has">Alcatraz : les têtes dans les lits</li><li class="has">Les Andes : soixante-douze jours dans la neige</li></ul></div></details>
+<details class="theme-card"><summary><span class="theme-art" aria-hidden="true"><span class="theme-index">11</span><span class="theme-symbol"></span></span><span class="theme-card-foot"><span class="theme-name">Crimes et mystères</span><span class="theme-open">Explorer <span aria-hidden="true">↗</span></span></span></summary><div class="theme-content"><p class="tdesc">Ce que l'on sait, ce que l'on soupçonne, et ce que personne n'a jamais su, y compris quand l'enquête est close.</p><ul><li class="has">Mary Celeste : un seul canot</li><li class="has">Hatton Garden : les grands-pères du casse</li><li class="has">Anvers 2003 : dix protections et un sandwich</li><li class="has">Le pont des espions : Abel contre Powers</li></ul></div></details>
+<details class="theme-card"><summary><span class="theme-art" aria-hidden="true"><span class="theme-index">12</span><span class="theme-symbol"></span></span><span class="theme-card-foot"><span class="theme-name">Licences</span><span class="theme-open">Explorer <span aria-hidden="true">↗</span></span></span></summary><div class="theme-content"><p class="tdesc">Qui possède un héros, qui l'a vraiment créé, et combien tout cela a coûté à ceux qu'on a oubliés.</p><ul><li class="has">Superman : 130 dollars pour un héros</li><li class="has">Marvel : la faillite avant l'empire</li><li class="has">Tetris : le jeu que personne ne possédait</li><li class="has">Sauron : le seigneur des dons</li></ul></div></details>
+        </div>        </div>
       </div>
     </div>
   </section>
