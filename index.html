@@ -57,22 +57,27 @@
 @media(max-width:640px){.top .wrap{gap:12px}.links{display:flex;flex:1;overflow-x:auto;white-space:nowrap;gap:18px;scrollbar-width:none;padding:8px 0}.links::-webkit-scrollbar{display:none}.links a{font-size:11px}.eco-card{padding:24px;min-height:260px}}
 @media(prefers-reduced-motion:reduce){.eco-card,#explorer .icols>div,.links a,.theme-card{transition:none}.theme-content{animation:none}}
 
-  /* ---------- FAQ ---------- */
-  #faq{padding:clamp(76px,10vw,130px) 0}
-  #faq .faq-layout{display:grid;grid-template-columns:minmax(230px,.8fr) minmax(0,1.2fr);gap:clamp(36px,8vw,110px);align-items:start}
-  #faq .faq-intro{position:sticky;top:110px}
-  #faq .faq-intro h2{font-family:var(--disp);font-size:clamp(54px,7vw,92px);font-weight:900;line-height:.88;letter-spacing:-.025em;text-transform:uppercase;margin:16px 0 22px}
-  #faq .faq-intro>p:last-child{max-width:330px;color:var(--dim);font-size:16px}
-  #faq .faq-group+.faq-group{margin-top:42px}
-  #faq .faq-group h3{font-family:var(--disp);font-size:20px;letter-spacing:.1em;text-transform:uppercase;color:var(--red-type);margin-bottom:10px}
+  /* ---------- FAQ : composition éditoriale ---------- */
+  #faq{padding:clamp(84px,10vw,140px) 0}
+  #faq .faq-head{display:grid;grid-template-columns:1fr minmax(260px,.72fr);gap:40px;align-items:end;margin-bottom:clamp(42px,6vw,76px);padding-bottom:30px;border-bottom:1px solid var(--line)}
+  #faq .faq-intro h2{font-family:var(--disp);font-size:clamp(62px,9vw,116px);font-weight:900;line-height:.78;letter-spacing:-.035em;text-transform:uppercase;margin:18px 0 0;max-width:760px}
+  #faq .faq-intro h2 span{color:var(--red-type)}
+  #faq .faq-intro>p:last-child{max-width:390px;justify-self:end;color:var(--dim);font-size:16px;line-height:1.8;padding-bottom:4px}
+  #faq .faq-content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(30px,6vw,82px);row-gap:clamp(42px,6vw,72px)}
+  #faq .faq-group{min-width:0;border-top:2px solid var(--bone);padding-top:17px}
+  #faq .faq-group h3{display:flex;align-items:baseline;gap:14px;font-family:var(--disp);font-size:clamp(22px,2.4vw,30px);font-weight:900;letter-spacing:.035em;text-transform:uppercase;margin-bottom:16px}
+  #faq .faq-group h3 span{font-family:var(--ui);font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--red-type)}
   #faq details{border-top:1px solid var(--line)}
   #faq details:last-child{border-bottom:1px solid var(--line)}
-  #faq summary{list-style:none;cursor:pointer;position:relative;padding:20px 42px 20px 0;font-size:17px;font-weight:600;line-height:1.4}
+  #faq summary{list-style:none;cursor:pointer;position:relative;padding:17px 42px 17px 0;font-size:15px;font-weight:650;line-height:1.5;transition:color .2s}
   #faq summary::-webkit-details-marker{display:none}
-  #faq summary:after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:25px;font-weight:300;color:var(--red-type);transition:transform .2s}
-  #faq details[open] summary:after{content:"−"}
-  #faq details p{max-width:650px;padding:0 36px 22px 0;color:var(--dim);font-size:15px;line-height:1.8}
-  @media(max-width:760px){#faq .faq-layout{grid-template-columns:1fr;gap:36px}#faq .faq-intro{position:static}#faq .faq-intro h2{font-size:clamp(58px,15vw,82px)}#faq .faq-group+.faq-group{margin-top:32px}}
+  #faq summary:hover{color:#fff}
+  #faq summary:after{content:"+";position:absolute;right:3px;top:13px;width:25px;height:25px;display:grid;place-items:center;border:1px solid rgba(237,230,218,.22);border-radius:50%;font-size:17px;font-weight:400;line-height:1;color:var(--red-type);transition:background .2s,border-color .2s,transform .2s}
+  #faq details[open] summary:after{content:"−";background:var(--red);border-color:var(--red);color:#fff}
+  #faq details p{max-width:540px;padding:0 30px 19px 0;color:var(--dim);font-size:14px;line-height:1.85}
+  #faq summary:focus-visible{outline:1px solid var(--red-type);outline-offset:4px}
+  @media(max-width:760px){#faq .faq-head{grid-template-columns:1fr;gap:22px;margin-bottom:40px;padding-bottom:24px}#faq .faq-intro h2{font-size:clamp(62px,16vw,88px)}#faq .faq-intro>p:last-child{justify-self:start;max-width:420px}#faq .faq-content{grid-template-columns:1fr;row-gap:38px}#faq .faq-group{padding-top:14px}}
+  @media(prefers-reduced-motion:reduce){#faq summary,#faq summary:after{transition:none}}
 
 </style>
 <style>
@@ -762,33 +767,35 @@
 
   <!-- FAQ -->
   <section class="sec" id="faq">
-    <div class="wrap faq-layout">
-      <div class="faq-intro rv">
-        <p class="chap">Questions fréquentes</p>
-        <h2>Des<br>questions&nbsp;?</h2>
-        <p>Tout ce qu’il faut savoir pour découvrir OPSIS, ses récits et celles et ceux qui les partagent.</p>
+    <div class="wrap">
+      <div class="faq-head">
+        <div class="faq-intro rv">
+          <p class="chap">Questions fréquentes</p>
+          <h2>Des réponses<span>.</span><br>Sans détour.</h2>
+        </div>
+        <p class="rv">Tout ce qu’il faut savoir pour découvrir OPSIS, ses récits et celles et ceux qui les partagent.</p>
       </div>
       <div class="faq-content rv">
         <div class="faq-group">
-          <h3>Comprendre OPSIS</h3>
+          <h3><span>01</span> Comprendre OPSIS</h3>
           <details><summary>Qu’est-ce qu’OPSIS&nbsp;?</summary><p>OPSIS est une plateforme dédiée aux histoires. Des récits vrais, racontés de manière immersive, pour découvrir des personnes, des événements et des expériences qui éclairent le monde autrement.</p></details>
           <details><summary>Les histoires publiées sont-elles vraies&nbsp;?</summary><p>Les OPSIS Originals s’appuient sur des faits réels et des sources. Lorsqu’une reconstitution est utilisée, elle est signalée. La narration peut être immersive&nbsp;: elle ne doit pas inventer les faits.</p></details>
           <details><summary>Quelle est la différence entre OPSIS Originals et Vos histoires&nbsp;?</summary><p>OPSIS Originals rassemble les récits conçus par la rédaction autour de faits et de personnages réels. Vos histoires donne la parole à celles et ceux qui souhaitent partager une expérience qu’ils ont vécue.</p></details>
         </div>
         <div class="faq-group">
-          <h3>Les récits</h3>
+          <h3><span>02</span> Les récits</h3>
           <details><summary>Quels sujets peut-on découvrir sur OPSIS&nbsp;?</summary><p>Les récits explorent douze grands thèmes et traversent les époques, les lieux et les domaines de la vie humaine. L’idée est de faire découvrir des histoires très différentes, toujours ancrées dans le réel.</p></details>
           <details><summary>De nouvelles histoires seront-elles publiées régulièrement&nbsp;?</summary><p>Oui. OPSIS a vocation à s’enrichir de nouveaux récits au fil du temps, pour offrir régulièrement de nouvelles découvertes.</p></details>
           <details><summary>Comment les informations sont-elles vérifiées&nbsp;?</summary><p>Les récits OPSIS Originals sont documentés à partir de sources. Les faits sont vérifiés et les sources sont accessibles depuis la lecture afin que chacun puisse approfondir le sujet.</p></details>
         </div>
         <div class="faq-group">
-          <h3>Vos histoires</h3>
+          <h3><span>03</span> Vos histoires</h3>
           <details><summary>Comment proposer mon histoire&nbsp;?</summary><p>Vos histoires est pensé pour permettre à chacun de partager un récit personnel. Les modalités de proposition seront précisées au lancement de la plateforme.</p></details>
           <details><summary>Mon histoire sera-t-elle publiée automatiquement&nbsp;?</summary><p>Non. Une proposition n’a pas vocation à être publiée automatiquement. Chaque récit devra pouvoir être étudié avant toute éventuelle publication.</p></details>
           <details><summary>Puis-je partager une histoire concernant une autre personne&nbsp;?</summary><p>Vous devez respecter la vie privée et les droits des personnes concernées. Évitez de transmettre des informations personnelles ou identifiantes sans leur accord.</p></details>
         </div>
         <div class="faq-group">
-          <h3>Accès et abonnement</h3>
+          <h3><span>04</span> Accès et abonnement</h3>
           <details><summary>Combien coûte OPSIS&nbsp;?</summary><p>L’abonnement est annoncé à 3,99&nbsp;€ par mois, sans engagement et résiliable à tout moment. Il donne accès à l’ensemble des histoires et des thèmes.</p></details>
           <details><summary>Quand OPSIS sera-t-il disponible&nbsp;?</summary><p>L’ouverture est prévue le lundi 4 janvier 2027. La plateforme sera accessible à partir de cette date.</p></details>
           <details><summary>Dans quelles langues OPSIS sera-t-il disponible&nbsp;?</summary><p>Le lancement est préparé en français. Des adaptations en anglais et en espagnol sont envisagées pour ouvrir progressivement les récits à davantage de lecteurs.</p></details>
