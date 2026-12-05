@@ -396,6 +396,10 @@
 }
 
 
+/* Quatrième de couverture — histoire du jour */
+#aujourdhui .back h3{font-size:clamp(34px,3.2vw,40px);line-height:.96;margin:14px 0 7px}
+#aujourdhui .back p.syn{font-size:15px;line-height:1.52}
+
 /* Centrer l'indication sous la couverture */
 #aujourdhui .cardcol>.hintf{display:block;width:100%;max-width:440px;margin:12px auto 0;text-align:center}
 @media(max-width:1000px){#aujourdhui .cardcol>.hintf{max-width:380px}}
@@ -920,7 +924,7 @@ function art(key){
   /* histoire du jour : se retourne quand elle entre à l'écran */
   var tc=document.getElementById('todaycard');
   tc.innerHTML=cardHTML({p:'eiffel',kind:'Histoire vraie · 5 min',kick:"L'histoire du jour",title:"L'homme qui a vendu la tour Eiffel",
-    syn:"Paris, 1925. Un homme réunit en secret quelques ferrailleurs dans un salon de l'hôtel de Crillon. Il leur annonce que l'État veut se débarrasser de la tour Eiffel et cherche un acheteur pour sa ferraille. Il n'a jamais travaillé pour l'État.",
+    syn:"Paris, 1925. Victor Lustig lit dans la presse que l’entretien de la tour Eiffel coûte une fortune. Il y voit une occasion : se faire passer pour un haut fonctionnaire, convoquer discrètement plusieurs ferrailleurs dans un salon de l’hôtel de Crillon et leur annoncer que l’État va démanteler le monument. Documents officiels, discours assuré, secret d’État… tout est calculé pour rendre l’histoire crédible. Un industriel, André Poisson, veut à tout prix décrocher le marché et lui remet une somme considérable — ainsi qu’un pot-de-vin. Lustig disparaît avec l’argent. Et lorsque la victime comprend qu’elle a été dupée, elle hésite à porter plainte, de peur de devenir la risée de Paris. Mais l’escroc ne compte pas s’arrêter là.",
     tag:"On croit plus facilement un secret qu'une annonce.",meta:'5 min · Personnes',seed:11})+'<p class="hintf">Touchez pour retourner</p>';
   var tcard=tc.querySelector('.flipcard');
   tcard.addEventListener('click',function(){tcard.classList.toggle('flip');});
