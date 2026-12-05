@@ -439,6 +439,11 @@
 .vos-footer>p:not(.chap){max-width:720px;margin-top:22px;font-size:17px;line-height:1.8;color:var(--dim)}
 .vos-footer>span{display:block;margin-top:24px;font-family:var(--serif);font-size:clamp(21px,2.4vw,28px);font-style:italic;color:var(--bone)}
 @media(max-width:700px){.originals-pillars{margin-top:38px}.originals-pillars>div,.vos-pillars>div{padding:24px 8px}.vos-feature{grid-template-columns:1fr;gap:26px;margin:46px 0 32px;padding:26px 22px}.vos-copy p{font-size:17px}.vos-footer{margin-top:42px}}
+
+/* Correction définitive du voile sur le mur de couvertures */
+.hero::after{content:none!important;display:none!important;background:none!important}
+.wall{opacity:1!important;animation:none!important}
+.wall img{filter:saturate(.9)!important}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"OPSIS","url":"https://opsis-media.vercel.app/","inLanguage":"fr","description":"Des histoires vraies racontées comme des films, à découvrir en quelques minutes."}</script>
 </head>
