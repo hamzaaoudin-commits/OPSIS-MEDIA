@@ -1418,7 +1418,7 @@ var T={
 };
 var originals=new WeakMap(),lang="fr";
 function walk(n,en){
- if(n.nodeType===3){if(!originals.has(n))originals.set(n,n.nodeValue);var o=originals.get(n),k=o.trim().replace(/\\s+/g," ");if(en&&T[k]){var lead=o.match(/^\\s*/)[0],tail=o.match(/\\s*$/)[0];n.nodeValue=lead+T[k]+tail;}else if(!en)n.nodeValue=o;return;}
+ if(n.nodeType===3){if(!originals.has(n))originals.set(n,n.nodeValue);var o=originals.get(n),k=o.trim().replace(/\s+/g," ");if(en&&T[k]){var lead=o.match(/^\s*/)[0],tail=o.match(/\s*$/)[0];n.nodeValue=lead+T[k]+tail;}else if(!en)n.nodeValue=o;return;}
  if(n.nodeType!==1||/^(SCRIPT|STYLE|SVG|PATH|CIRCLE|RECT|LINE|POLYGON|DEFS|STOP|RADIALGRADIENT|ELLIPSE|G|FILTER)$/.test(n.tagName))return;
  Array.prototype.forEach.call(n.childNodes,function(c){walk(c,en);});
  ["aria-label","placeholder","title"].forEach(function(a){if(!n.hasAttribute(a))return;var key="data-original-"+a;if(!n.hasAttribute(key))n.setAttribute(key,n.getAttribute(a));var v=n.getAttribute(key);if(en&&T[v])n.setAttribute(a,T[v]);else if(!en)n.setAttribute(a,v);});
