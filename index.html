@@ -1275,7 +1275,7 @@ var T={
 "01 / LE RÉEL":"01 / THE REAL","Le monde":"The world","est plein":"is full","d’histoires.":"of stories.","À découvrir ↗":"Discover ↗",
 "02 / LES RÉCITS":"02 / THE STORIES","Entrer":"Step into","dans une":"a","histoire.":"story.","À ressentir ↗":"Feel it ↗",
 "03 / OPSIS":"03 / OPSIS","Voir":"See","autrement.":"differently.","À suivre ↗":"Follow ↗",
-"UN REGARD SUR LE MONDE":"A DIFFERENT VIEW OF THE WORLD","RETROUVEZ-NOUS":"FIND US",
+"UN REGARD SUR LE MONDE":"A DIFFERENT VIEW OF THE WORLD","RETROUVEZ-NOUS":"FIND US","Une vie":"A life","Le jour qui a tout changé":"The day that changed everything","Une date, une histoire":"A date, a story","Crimes et mystères":"Crime & mysteries","Licences":"Franchises","Série de la semaine":"Series of the week","Le réel,":"The real world,","raconté comme un film.":"told like a film.",
 "Questions fréquentes":"Frequently asked questions","Tout ce qu’il faut savoir pour découvrir OPSIS, ses récits et celles et ceux qui les partagent.":"Everything you need to know about OPSIS, its stories and the people who share them.",
 "Comprendre OPSIS":"Understanding OPSIS","Qu’est-ce qu’OPSIS ?":"What is OPSIS?","OPSIS est une plateforme dédiée aux histoires. Des récits vrais, racontés de manière immersive, pour découvrir des personnes, des événements et des expériences qui éclairent le monde autrement.":"OPSIS is a platform dedicated to stories. True accounts, told immersively, that introduce you to people, events and experiences that offer a different perspective on the world.",
 "Les histoires publiées sont-elles vraies ?":"Are the published stories true?","Les OPSIS Originals s’appuient sur des faits réels et des sources. Lorsqu’une reconstitution est utilisée, elle est signalée. La narration peut être immersive : elle ne doit pas inventer les faits.":"OPSIS Originals are based on real events and sources. Any reconstruction is clearly identified. The storytelling may be immersive, but facts are never invented.",
@@ -1421,7 +1421,7 @@ function walk(n,en){
  if(n.nodeType===3){if(!originals.has(n))originals.set(n,n.nodeValue);var o=originals.get(n),k=o.trim().replace(/\s+/g," ");if(en&&T[k]){var lead=o.match(/^\s*/)[0],tail=o.match(/\s*$/)[0];n.nodeValue=lead+T[k]+tail;}else if(!en)n.nodeValue=o;return;}
  if(n.nodeType!==1||/^(SCRIPT|STYLE|SVG|PATH|CIRCLE|RECT|LINE|POLYGON|DEFS|STOP|RADIALGRADIENT|ELLIPSE|G|FILTER)$/.test(n.tagName))return;
  Array.prototype.forEach.call(n.childNodes,function(c){walk(c,en);});
- ["aria-label","placeholder","title"].forEach(function(a){if(!n.hasAttribute(a))return;var key="data-original-"+a;if(!n.hasAttribute(key))n.setAttribute(key,n.getAttribute(a));var v=n.getAttribute(key);if(en&&T[v])n.setAttribute(a,T[v]);else if(!en)n.setAttribute(a,v);});
+ ["aria-label","placeholder","title","alt"].forEach(function(a){if(!n.hasAttribute(a))return;var key="data-original-"+a;if(!n.hasAttribute(key))n.setAttribute(key,n.getAttribute(a));var v=n.getAttribute(key);if(en&&T[v])n.setAttribute(a,T[v]);else if(!en)n.setAttribute(a,v);});
 }
 function setLang(next){
  lang=next;walk(document.body,next==="en");document.documentElement.lang=next;var ogLocale=document.querySelector('meta[property="og:locale"]');if(ogLocale)ogLocale.content=next==="en"?"en_US":"fr_FR";
