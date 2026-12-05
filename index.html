@@ -429,6 +429,16 @@
 /* Deux grandes sections éditoriales : Originals et Vos histoires */
 .world-lead{max-width:780px;margin:24px 0 0;padding-left:22px;border-left:2px solid var(--red);font-family:var(--serif);font-size:clamp(19px,2vw,24px);line-height:1.55;color:var(--bone)}
 .originals-pillars{margin-top:64px}
+.originals-pillars{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:0;margin-top:64px}
+.originals-pillars>div{min-width:0;position:relative;padding:26px clamp(18px,2.4vw,34px) 30px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(155deg,rgba(255,255,255,.035),rgba(255,255,255,.006) 58%,transparent);transition:background .3s,border-color .3s}
+.originals-pillars>div+div{padding-left:clamp(18px,2.4vw,34px);border-left:1px solid var(--line)}
+.originals-pillars>div:hover{background:linear-gradient(155deg,rgba(210,35,44,.09),rgba(255,255,255,.008) 65%,transparent);border-top-color:rgba(240,74,80,.55)}
+.originals-pillars .pillar-top{display:flex;align-items:flex-start;justify-content:space-between;min-height:94px;margin-bottom:24px}
+.originals-pillars .pillar-no{display:grid;place-items:center;width:34px;height:34px;margin:0;border:1px solid rgba(240,74,80,.42);border-radius:50%;font:700 11px var(--ui);letter-spacing:.12em;color:var(--red-type)}
+.originals-pillars .pillar-icon{width:76px;height:76px;color:var(--red-type);opacity:.9;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 15px rgba(210,35,44,.12))}
+.originals-pillars h3{max-width:12ch;min-height:2em;margin-bottom:14px;font-size:clamp(25px,2.5vw,36px);line-height:.98}
+.originals-pillars p{max-width:38ch;font-size:14px;line-height:1.75;color:#B5AFA6}
+@media(max-width:760px){.originals-pillars{grid-template-columns:1fr;margin-top:42px}.originals-pillars>div,.originals-pillars>div+div{padding:22px 18px 26px;border-left:0}.originals-pillars .pillar-top{min-height:66px;margin-bottom:16px}.originals-pillars .pillar-icon{width:58px;height:58px}.originals-pillars h3{min-height:0;max-width:16ch;font-size:32px}.originals-pillars p{max-width:58ch}}
 .originals-pillars>div,.vos-pillars>div{position:relative;padding:28px 24px 30px;border-top:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.025),transparent 70%)}
 .pillar-no{display:block;margin-bottom:26px;font-family:var(--disp);font-size:13px;letter-spacing:.16em;color:var(--red-type)}
 .originals-pillars h3,.vos-pillars h3{max-width:14ch;font-size:clamp(27px,3vw,38px);line-height:.98;margin-bottom:16px}
@@ -561,9 +571,18 @@
         <p class="world-lead">Pas une succession de faits. Un véritable récit, construit pour vous faire entrer dans l'histoire, comprendre ce qui s'y joue et en ressortir avec un regard nouveau sur le monde.</p>
       </div>
       <div class="formats rv originals-pillars">
-        <div class="s"><span class="pillar-no">01</span><h3>Entrer dans le réel</h3><p>Des lieux, des époques, des personnages et des situations concrètes. Chaque récit vous place au cœur des événements, au plus près de celles et ceux qui les ont vécus.</p></div>
-        <div><span class="pillar-no">02</span><h3>Se laisser emporter</h3><p>Une véritable construction narrative : une accroche forte, des enjeux clairs, une tension qui progresse, des révélations maîtrisées et une conclusion qui donne du sens à l'ensemble.</p></div>
-        <div><span class="pillar-no">03</span><h3>Voir le monde autrement</h3><p>Au-delà du plaisir de lire, chaque histoire apporte quelque chose : une connaissance, une émotion, une idée ou une perspective que vous n'aviez pas auparavant.</p></div>
+        <div class="s">
+          <div class="pillar-top"><span class="pillar-no">01</span><svg class="pillar-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="23" stroke="currentColor" stroke-width="1.5"/><path d="M9 32h46M32 9c7 7 11 15 11 23S39 48 32 55M32 9c-7 7-11 15-11 23s4 16 11 23M14 18h36M14 46h36" stroke="currentColor" stroke-width="1.5"/><circle cx="32" cy="32" r="4" fill="currentColor"/></svg></div>
+          <h3>Entrer dans le réel</h3><p>Des lieux, des époques, des personnages et des situations concrètes. Chaque récit vous place au cœur des événements, au plus près de celles et ceux qui les ont vécus.</p>
+        </div>
+        <div>
+          <div class="pillar-top"><span class="pillar-no">02</span><svg class="pillar-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M9 48V16l15 19 8-11 8 11 15-19v32" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 48h46M18 48c4-8 8-8 14 0s10 8 14 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="m28 10 4-5 4 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Se laisser emporter</h3><p>Une véritable construction narrative : une accroche forte, des enjeux clairs, une tension qui progresse, des révélations maîtrisées et une conclusion qui donne du sens à l'ensemble.</p>
+        </div>
+        <div>
+          <div class="pillar-top"><span class="pillar-no">03</span><svg class="pillar-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M32 5 38 25 59 32 38 39 32 59 25 39 5 32 25 25 32 5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="32" cy="32" r="5" stroke="currentColor" stroke-width="1.5"/><path d="m50 7 2 6 6 2-6 2-2 6-2-6-6-2 6-2 2-6Z" fill="currentColor"/></svg></div>
+          <h3>Voir le monde autrement</h3><p>Au-delà du plaisir de lire, chaque histoire apporte quelque chose : une connaissance, une émotion, une idée ou une perspective que vous n'aviez pas auparavant.</p>
+        </div>
       </div>
       <p class="originals-signature rv">Des faits réels. Une exigence documentaire. Une expérience de lecture pensée comme un film.</p>
       <div class="durees rv">
