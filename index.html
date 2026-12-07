@@ -57,6 +57,24 @@
 @media(max-width:640px){.top .wrap{gap:12px}.links{display:flex;flex:1;overflow-x:auto;white-space:nowrap;gap:18px;scrollbar-width:none;padding:8px 0}.links::-webkit-scrollbar{display:none}.links a{font-size:11px}.eco-card{padding:24px;min-height:260px}}
 @media(prefers-reduced-motion:reduce){.eco-card,#explorer .icols>div,.links a,.theme-card{transition:none}.theme-content{animation:none}}
 
+  /* Manifeste — trois séquences éditoriales autonomes, à la suite */
+  #manifeste .manifesto-pages{margin-top:clamp(64px,9vw,124px)}
+  #manifeste .manifesto-page{min-height:72vh;display:flex;align-items:center;padding:clamp(76px,10vw,144px) 0;border-top:1px solid var(--line);position:relative;overflow:hidden}
+  #manifeste .manifesto-page:nth-child(2){background:linear-gradient(110deg,rgba(255,255,255,.025),transparent 65%)}
+  #manifeste .manifesto-page:nth-child(3){background:radial-gradient(ellipse 55% 90% at 90% 50%,rgba(210,35,44,.10),transparent 72%)}
+  #manifeste .manifesto-page-inner{display:grid;grid-template-columns:minmax(180px,.65fr) minmax(0,1.7fr);column-gap:clamp(32px,8vw,120px);align-items:start}
+  #manifeste .manifesto-page .chap{grid-column:1/-1;margin-bottom:clamp(24px,4vw,54px)}
+  #manifeste .manifesto-page h3{font-family:var(--display);font-size:clamp(48px,8vw,112px);line-height:.92;letter-spacing:-.035em;text-transform:uppercase;max-width:8ch;margin:0}
+  #manifeste .manifesto-page-copy{font-size:clamp(19px,2.1vw,28px);line-height:1.55;color:var(--dim);max-width:27em;margin:0;padding-top:8px}
+  #manifeste .manifesto-mission h3{color:var(--red-type)}
+  @media(max-width:700px){
+    #manifeste .manifesto-page{min-height:0;padding:76px 0}
+    #manifeste .manifesto-page-inner{grid-template-columns:1fr;row-gap:24px}
+    #manifeste .manifesto-page .chap{margin-bottom:4px}
+    #manifeste .manifesto-page h3{font-size:clamp(48px,14vw,76px);max-width:10ch}
+    #manifeste .manifesto-page-copy{font-size:19px}
+  }
+
   /* ---------- FAQ : composition éditoriale ---------- */
   #faq{padding:clamp(84px,10vw,140px) 0}
   #faq .faq-head{display:grid;grid-template-columns:1fr minmax(260px,.72fr);gap:40px;align-items:end;margin-bottom:clamp(42px,6vw,76px);padding-bottom:30px;border-bottom:1px solid var(--line)}
@@ -894,12 +912,30 @@
         <p>Nous ne voulons pas simplement ajouter du contenu au bruit ambiant. Nous voulons créer un lieu où les histoires circulent, où les expériences se rencontrent et où la curiosité nous rapproche.</p>
       </div>
     </div>
+    <div class="manifesto-pages">
+      <article class="manifesto-page manifesto-why rv">
+        <div class="wrap manifesto-page-inner">
+          <p class="chap">01 — Le point de départ</p>
+          <h3>Pourquoi nous existons</h3>
+          <p class="manifesto-page-copy">Les histoires sont l'un des meilleurs moyens de découvrir le monde, mais elles sont dispersées entre supports, formats et plateformes. Nous voulons les rendre plus accessibles et plus agréables à explorer, en quelques minutes.</p>
+        </div>
+      </article>
+      <article class="manifesto-page manifesto-mission rv">
+        <div class="wrap manifesto-page-inner">
+          <p class="chap">02 — Notre rôle</p>
+          <h3>Notre mission</h3>
+          <p class="manifesto-page-copy">Rendre les histoires vraies accessibles, captivantes et universelles, et faire de leur découverte une expérience à part entière : immersive et internationale.</p>
+        </div>
+      </article>
+      <article class="manifesto-page manifesto-vision rv">
+        <div class="wrap manifesto-page-inner">
+          <p class="chap">03 — Notre ambition</p>
+          <h3>Notre vision</h3>
+          <p class="manifesto-page-copy">Devenir la destination de référence pour découvrir et lire des histoires, comme d'autres le sont pour les films et les séries, et réunir des millions de lecteurs autour d'une même passion.</p>
+        </div>
+      </article>
+    </div>
     <div class="wrap">
-      <div class="formats rv">
-        <div><h3>Pourquoi nous existons</h3><p>Les histoires sont l'un des meilleurs moyens de découvrir le monde, mais elles sont dispersées entre supports, formats et plateformes. Nous voulons les rendre plus accessibles et plus agréables à explorer, en quelques minutes.</p></div>
-        <div><h3>Notre mission</h3><p>Rendre les histoires vraies accessibles, captivantes et universelles, et faire de leur découverte une expérience à part entière : immersive et internationale.</p></div>
-        <div class="s"><h3>Notre vision</h3><p>Devenir la destination de référence pour découvrir et lire des histoires, comme d'autres le sont pour les films et les séries, et réunir des millions de lecteurs autour d'une même passion.</p></div>
-      </div>
       <div class="vals rv">
         <div><b>Curiosité</b><span>Chaque histoire est une occasion de découvrir quelque chose de nouveau.</span></div>
         <div><b>Créativité</b><span>De nouvelles manières de raconter, de présenter et de faire vivre les histoires.</span></div>
