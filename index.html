@@ -996,15 +996,19 @@ P.dernier=function(){
   '<text x="100" y="262" text-anchor="middle" font-family="Big Shoulders Display,Impact" font-weight="900" font-size="30" fill="#0E0E0E">23:59</text>';
 };
 P.faussaires=function(){
-  return '<defs><linearGradient id="franchiseNight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111B36"/><stop offset=".55" stop-color="#34204C"/><stop offset="1" stop-color="#090D19"/></linearGradient><radialGradient id="franchiseGlow"><stop stop-color="#F6D58A" stop-opacity=".95"/><stop offset="1" stop-color="#F6D58A" stop-opacity="0"/></radialGradient></defs>'+
-  '<rect width="200" height="300" fill="url(#franchiseNight)"/>'+
-  '<circle cx="102" cy="126" r="95" fill="url(#franchiseGlow)" opacity=".55"/>'+
-  '<path d="M0 210 L38 168 L62 188 L91 143 L119 181 L148 150 L200 207 V300 H0Z" fill="#101321"/>'+
-  '<path d="M100 48 L109 91 L150 101 L112 116 L100 157 L88 116 L50 101 L91 91Z" fill="#F4D58B"/>'+
-  '<path d="M34 238 L166 238 L154 260 L46 260Z" fill="#D2232C"/>'+
-  '<path d="M100 178 L116 207 L100 198 L84 207Z" fill="#EDE6DA"/>'+
-  '<path d="M28 66 L48 86 M152 62 L170 82 M28 132 L43 132 M157 136 L174 136" stroke="#EDE6DA" stroke-width="2" opacity=".65"/>'+
-  '<text x="100" y="284" text-anchor="middle" font-family="Big Shoulders Display,Impact" font-weight="900" font-size="13" letter-spacing="3" fill="#EDE6DA">WORLDS &amp; LEGENDS</text>';
+  return '<defs><linearGradient id="gF1" x1="0" y1="0" x2="0.15" y2="1"><stop stop-color="#080D1A"/><stop offset=".55" stop-color="#18243A"/><stop offset="1" stop-color="#070A11"/></linearGradient><radialGradient id="gF2"><stop stop-color="#FFE7B0" stop-opacity=".95"/><stop offset=".32" stop-color="#D99B62" stop-opacity=".42"/><stop offset="1" stop-color="#D99B62" stop-opacity="0"/></radialGradient><linearGradient id="gF3" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#E9C58E" stop-opacity=".8"/><stop offset="1" stop-color="#E9C58E" stop-opacity="0"/></linearGradient></defs>'+
+  '<rect width="200" height="300" fill="url(#gF1)"/>'+
+  '<circle cx="112" cy="116" r="105" fill="url(#gF2)"/>'+
+  '<path d="M0 150 Q34 122 58 142 T112 132 T200 145 V210 H0Z" fill="#263047" opacity=".7"/>'+
+  '<path d="M0 204 L22 190 L22 165 L34 165 L34 181 L48 181 L48 151 L60 151 L60 173 L72 173 L72 137 L82 137 L82 177 L96 177 L96 156 L108 156 L108 181 L124 181 L124 145 L136 145 L136 171 L150 171 L150 157 L162 157 L162 185 L180 185 L180 168 L190 168 L200 183 V300 H0Z" fill="#0B101B"/>'+
+  '<path d="M74 194 L74 159 L84 159 L84 139 L91 139 L91 120 L100 105 L109 120 L109 139 L117 139 L117 159 L127 159 L127 194Z" fill="#111827"/>'+
+  '<path d="M94 105 L100 91 L106 105 M100 91 V72" fill="none" stroke="#D8B88C" stroke-width="2" opacity=".8"/>'+
+  '<path d="M100 118 L100 218" stroke="url(#gF3)" stroke-width="20" opacity=".45"/>'+
+  '<path d="M0 225 Q48 207 100 224 T200 218 V300 H0Z" fill="#080C14"/>'+
+  '<path d="M91 300 Q88 270 94 247 Q100 235 106 247 Q112 270 109 300Z" fill="#03060B"/>'+
+  '<path d="M100 243 L85 270 L91 300 H109 L115 270Z" fill="#111827"/>'+
+  '<path d="M18 45 L19 58 M12 51 H25 M166 72 L167 82 M162 77 H172 M143 35 L144 42" stroke="#F0D8B5" stroke-width="1.2" opacity=".75"/>'+
+  '<path d="M0 0 H200 V300 H0Z" fill="none" stroke="#D8B88C" stroke-opacity=".18" stroke-width="1"/>';
 };
 P.duel=function(){
   return '<rect width="200" height="300" fill="#101010"/>'+
