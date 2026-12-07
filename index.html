@@ -633,25 +633,22 @@
 }
 .vos-feature:before{display:none;content:none}
 .vos-statement{display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-.vos-statement .vos-kicker{
- display:flex;align-items:center;gap:12px;max-width:36ch;margin:0 0 20px;padding:0;
- border:0;font-family:var(--sans);font-size:10px;font-weight:700;
- letter-spacing:.19em;line-height:1.7;color:#AFA99E;
-}
-.vos-statement .vos-kicker:before{content:"";display:block;width:22px;height:1px;flex:0 0 22px;background:#AFA99E}
 .vos-statement h3{
  position:relative;margin:0;max-width:22ch;font-family:var(--disp);
  font-size:clamp(30px,3.2vw,44px);line-height:1.06;letter-spacing:-.025em;font-weight:700;
- text-wrap:balance;color:var(--bone);
+ text-wrap:balance;color:var(--bone);text-transform:uppercase;
+}
+.vos-statement .vos-subtitle{
+ max-width:42ch;margin:18px 0 0;font-family:var(--serif);
+ font-size:clamp(17px,1.35vw,20px);line-height:1.55;color:#AAA69E;
 }
 .vos-copy{display:flex;flex-direction:column;justify-content:center;gap:22px;padding:4px 0 4px clamp(20px,2.4vw,36px);border-left:1px solid rgba(237,230,218,.18)}
 .vos-copy p{max-width:52ch;margin:0;font-family:var(--serif);font-size:clamp(17px,1.35vw,20px);line-height:1.68;color:#D8D1C5}
 .vos-copy p+p{max-width:50ch;margin:0;padding:18px 0 0;border-top:1px solid rgba(237,230,218,.13);color:#AAA69E;font-size:clamp(15px,1.15vw,17px);line-height:1.68}
 @media(max-width:700px){
  .vos-feature{grid-template-columns:1fr;gap:22px;margin:48px 0 40px;padding:22px 0 0}
- .vos-statement .vos-kicker{margin-bottom:16px;font-size:9px;letter-spacing:.16em}
- .vos-statement .vos-kicker:before{width:16px;flex-basis:16px}
  .vos-statement h3{max-width:24ch;font-size:clamp(28px,7.2vw,36px);line-height:1.06}
+ .vos-statement .vos-subtitle{margin-top:14px;font-size:17px;line-height:1.55}
  .vos-copy{padding:20px 0 0;border-left:0;border-top:1px solid rgba(237,230,218,.16);gap:18px}
  .vos-copy p{font-size:17px;line-height:1.65}
  .vos-copy p+p{padding-top:16px;font-size:15px}
@@ -774,7 +771,7 @@
         <p class="world-lead">Vos histoires est l'espace où les expériences réellement vécues peuvent être transmises. Pas pour s'exposer, accumuler des réactions ou faire défiler des publications. Pour raconter quelque chose qui mérite d'être entendu.</p>
       </div>
       <div class="vos-feature rv">
-        <div class="vos-statement"><span class="vos-kicker">UNE HISTOIRE PERSONNELLE PEUT DEVENIR UN RÉCIT UNIVERSEL</span><h3>Ce que vous avez vécu peut résonner chez quelqu'un que vous ne rencontrerez jamais.</h3></div>
+        <div class="vos-statement"><h3>Une histoire personnelle peut devenir un récit universel.</h3><p class="vos-subtitle">Ce que vous avez vécu peut résonner chez quelqu'un que vous ne rencontrerez jamais.</p></div>
         <div class="vos-copy"><p>Peut-être avez-vous traversé une situation qui a changé votre manière de voir les choses. Vécu une rencontre improbable. Pris une décision difficile. Gardé un secret, surmonté une peur, fait une erreur ou découvert quelque chose sur vous-même.</p><p>Ce sont ces expériences singulières qui nous intéressent : des récits sincères, avec leurs détails, leurs contradictions, leurs émotions et ce qu'ils nous apprennent sur la vie.</p></div>
       </div>
       <div class="formats rv vos-pillars">
