@@ -52,7 +52,8 @@
 #aujourdhui .textcol{max-width:620px}#aujourdhui .excerpt{font-size:clamp(17px,1.35vw,20px);line-height:1.72}#aujourdhui .fade-end{font-weight:600;color:var(--bone)}
 
 .ecosystem-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:54px}.eco-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;min-height:340px;padding:30px;background:#111113;border:1px solid rgba(237,230,218,.13);overflow:hidden}.eco-card:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 100% 0,rgba(210,35,44,.2),transparent 55%)}.eco-community:before{background:radial-gradient(ellipse at 100% 0,rgba(178,150,108,.2),transparent 55%)}.eco-fiction:before{background:radial-gradient(ellipse at 100% 0,rgba(88,95,160,.25),transparent 55%)}.eco-card>*{position:relative}.eco-index{font-family:var(--disp);font-size:12px;letter-spacing:.16em;color:var(--dim);margin-bottom:38px}.eco-card h3{font-family:var(--disp);font-size:clamp(29px,3vw,42px);line-height:.98;text-transform:uppercase;margin:8px 0 16px;max-width:12ch}.eco-card>p:not(.chap){font-size:15px;line-height:1.65;color:var(--dim)}.eco-card .chap{margin:0;color:var(--red-type)}.text-link{margin-top:auto;padding-top:24px;color:var(--bone);font-size:14px;font-weight:700;text-decoration:none}.eco-note{margin-top:auto;padding-top:24px;font-family:var(--serif);font-style:italic;color:var(--bone);font-size:17px}
-#app .points>div{padding-block:14px;border-bottom:1px solid var(--line)}#manifeste .mtext p{max-width:42em}#manifeste .promise{max-width:48em}.join input:focus-visible,.pill:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--red-type);outline-offset:4px}
+#app .points>div{padding-block:14px;border-bottom:1px solid var(--line)}#manifeste .mtext p{max-width:42em}#manifeste .promise{max-width:48em}
+#manifeste .promise-final{display:block;margin-top:clamp(22px,3vw,38px)}.join input:focus-visible,.pill:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--red-type);outline-offset:4px}
 @media(max-width:1000px){.ecosystem-grid{grid-template-columns:1fr}.eco-card{min-height:270px}.eco-index{margin-bottom:26px}}
 @media(max-width:640px){.top .wrap{gap:12px}.links{display:flex;flex:1;overflow-x:auto;white-space:nowrap;gap:18px;scrollbar-width:none;padding:8px 0}.links::-webkit-scrollbar{display:none}.links a{font-size:11px}.eco-card{padding:24px;min-height:260px}}
 @media(prefers-reduced-motion:reduce){.eco-card,#explorer .icols>div,.links a,.theme-card{transition:none}.theme-content{animation:none}}
@@ -948,7 +949,7 @@
         <div><b>Immersion</b><span>Chaque histoire est une expérience qui captive, émeut et donne envie de continuer.</span></div>
         <div><b>Accessibilité</b><span>Des formats adaptés, une expérience simple, une plateforme ouverte à tous.</span></div>
       </div>
-      <p class="promise rv">À la fin d'une histoire OPSIS, on a passé un bon moment, compris quelque chose qu'on ignorait, et retenu au moins une idée, un fait ou une émotion. On vient pour découvrir une histoire. On repart avec une nouvelle perspective.</p>
+      <p class="promise rv">À la fin d'une histoire OPSIS, on a passé un bon moment, compris quelque chose qu'on ignorait, et retenu au moins une idée, un fait ou une émotion.<span class="promise-final">On vient pour découvrir une histoire. On repart avec une nouvelle perspective.</span></p>
     </div>
   </section>
 
