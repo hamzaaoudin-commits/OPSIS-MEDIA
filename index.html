@@ -367,13 +367,12 @@
   .points div{padding:18px 0;border-top:1px solid var(--line)}
   .points div:last-child{border-bottom:1px solid var(--line)}
   .points b{display:block;font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:26px;letter-spacing:.03em;line-height:1}
-  /* Accent rouge animé sur les trois points de l'app */
-  .points>div b{position:relative;width:max-content;max-width:100%;padding-bottom:7px}
-  .points>div b:after{content:"";position:absolute;left:0;bottom:0;width:100%;height:2px;background:#D52B35;transform:scaleX(0);transform-origin:left;opacity:0;animation:app-point-accent 9s ease-in-out infinite}
-  .points>div:nth-child(2) b:after{animation-delay:-6s}
-  .points>div:nth-child(3) b:after{animation-delay:-3s}
-  @keyframes app-point-accent{0%,4%{transform:scaleX(0);opacity:0}9%,23%{transform:scaleX(1);opacity:1}29%,100%{transform:scaleX(0);opacity:0}}
-  @media(prefers-reduced-motion:reduce){.points>div b:after{animation:none;transform:scaleX(1);opacity:.65}}
+  /* Accent rouge séquentiel sur les titres des points de l'app */
+  .points>div b{animation:app-point-title 9s ease-in-out infinite}
+  .points>div:nth-child(2) b{animation-delay:-6s}
+  .points>div:nth-child(3) b{animation-delay:-3s}
+  @keyframes app-point-title{0%,4%,29%,100%{color:inherit}9%,23%{color:#D52B35}}
+  @media(prefers-reduced-motion:reduce){.points>div b{animation:none}}
 
   .points span{font-size:15px;color:var(--dim)}
   .devwrap{display:flex;flex-direction:column;align-items:center;gap:14px;min-width:0}
