@@ -671,6 +671,22 @@
  .vos-pillars h3{grid-column:2;min-height:0;max-width:none;margin:0 0 9px;font-size:29px}
  .vos-pillars p{grid-column:2;max-width:58ch;font-size:14px;line-height:1.75}
 }
+
+/* Vos histoires — séquence en trois mouvements */
+.vos-pillars{display:block;margin:clamp(42px,6vw,78px) 0 0;border:0;border-top:1px solid rgba(197,167,121,.32)}
+.vos-pillars>div,.vos-pillars>div+div{display:grid;grid-template-columns:clamp(82px,12vw,160px) minmax(210px,.82fr) minmax(280px,1.18fr);align-items:center;column-gap:clamp(22px,4vw,58px);min-height:174px;padding:27px 0;border:0;border-bottom:1px solid rgba(197,167,121,.2);background:none}
+.vos-pillars .pillar-no{grid-column:1;grid-row:1;margin:0;font-family:var(--disp);font-size:clamp(58px,8vw,104px);font-weight:900;line-height:.78;letter-spacing:-.07em;color:rgba(197,167,121,.24)}
+.vos-pillars h3{grid-column:2;grid-row:1;max-width:11ch;min-height:0;margin:0;font-family:var(--disp);font-size:clamp(29px,3.3vw,44px);line-height:.9;letter-spacing:-.025em;color:var(--bone)}
+.vos-pillars p{grid-column:3;grid-row:1;max-width:52ch;margin:0;font-size:15px;line-height:1.8;color:#BDB6AC}
+.vos-pillars>div:after{content:"";grid-column:1;grid-row:1;justify-self:start;align-self:end;width:28px;height:2px;margin-bottom:-14px;background:#C5A779;opacity:.8}
+@media(max-width:760px){
+ .vos-pillars{margin-top:38px}
+ .vos-pillars>div,.vos-pillars>div+div{grid-template-columns:54px minmax(0,1fr);column-gap:17px;row-gap:12px;min-height:0;padding:23px 0 25px}
+ .vos-pillars .pillar-no{grid-column:1;grid-row:1;font-size:39px;align-self:start;margin-top:1px}
+ .vos-pillars h3{grid-column:2;grid-row:1;max-width:none;font-size:29px;line-height:.94}
+ .vos-pillars p{grid-column:2;grid-row:2;max-width:58ch;font-size:14px;line-height:1.75}
+ .vos-pillars>div:after{display:none}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"OPSIS","url":"https://opsis-media.vercel.app/","inLanguage":"fr","description":"Des histoires vraies racontées comme des films, à découvrir en quelques minutes."}</script>
 </head>
