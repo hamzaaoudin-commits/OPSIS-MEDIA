@@ -624,32 +624,36 @@
  .vos-intro .world-lead{padding-left:22px;padding-right:0;border-right:0;border-left:2px solid #C5A779}
 }
 
-/* Vos histoires — composition éditoriale ouverte, sans encadrement */
+/* Vos histoires — manifeste éditorial */
 .vos-feature{
- position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
- gap:clamp(34px,6vw,88px);align-items:stretch;
- margin:92px 0 64px;padding:0;
- border:0;background:none;isolation:auto;
+ position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);
+ column-gap:clamp(42px,8vw,116px);row-gap:30px;align-items:center;
+ margin:104px 0 76px;padding:34px 0 0;
+ border:0;border-top:1px solid rgba(237,230,218,.2);background:none;
 }
 .vos-feature:before{display:none;content:none}
 .vos-statement{display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 .vos-statement .vos-kicker{
- display:inline-block;max-width:34ch;margin:0 0 30px;padding:0 0 13px;
- border:0;font-size:10px;letter-spacing:.2em;line-height:1.8;color:#B7A58A;
+ display:flex;align-items:center;gap:12px;max-width:36ch;margin:0 0 28px;padding:0;
+ border:0;font-family:var(--sans);font-size:10px;font-weight:700;
+ letter-spacing:.19em;line-height:1.7;color:#AFA99E;
 }
+.vos-statement .vos-kicker:before{content:"";display:block;width:22px;height:1px;flex:0 0 22px;background:#AFA99E}
 .vos-statement h3{
- position:relative;margin:0;max-width:14ch;font-family:var(--disp);
- font-size:clamp(38px,5vw,68px);line-height:.98;letter-spacing:-.025em;font-weight:700;
+ position:relative;margin:0;max-width:12ch;font-family:var(--disp);
+ font-size:clamp(44px,5.5vw,76px);line-height:.96;letter-spacing:-.035em;font-weight:700;
+ text-wrap:balance;color:var(--bone);
 }
-.vos-copy{display:flex;flex-direction:column;justify-content:center;gap:26px;padding:8px 0 8px clamp(22px,3vw,42px);border-left:1px solid rgba(237,230,218,.16)}
-.vos-copy p{margin:0;font-family:var(--serif);font-size:clamp(17px,1.45vw,20px);line-height:1.75;color:#D8D1C5}
-.vos-copy p+p{margin:0;padding-top:24px;border-top:1px solid rgba(237,230,218,.12);color:#AFA99E;font-size:clamp(16px,1.3vw,18px)}
+.vos-copy{display:flex;flex-direction:column;justify-content:center;gap:30px;padding:4px 0 4px clamp(24px,3.2vw,48px);border-left:1px solid rgba(237,230,218,.18)}
+.vos-copy p{max-width:48ch;margin:0;font-family:var(--serif);font-size:clamp(18px,1.5vw,21px);line-height:1.78;color:#D8D1C5}
+.vos-copy p+p{max-width:46ch;margin:0;padding:24px 0 0;border-top:1px solid rgba(237,230,218,.13);color:#AAA69E;font-size:clamp(16px,1.3vw,18px);line-height:1.75}
 @media(max-width:700px){
- .vos-feature{grid-template-columns:1fr;gap:28px;margin:52px 0 38px;padding:0}
- .vos-statement .vos-kicker{margin-bottom:22px;font-size:9px}
- .vos-statement h3{max-width:17ch;font-size:clamp(36px,10vw,48px)}
+ .vos-feature{grid-template-columns:1fr;gap:28px;margin:58px 0 44px;padding:26px 0 0}
+ .vos-statement .vos-kicker{margin-bottom:22px;font-size:9px;letter-spacing:.16em}
+ .vos-statement .vos-kicker:before{width:16px;flex-basis:16px}
+ .vos-statement h3{max-width:13ch;font-size:clamp(42px,11vw,54px)}
  .vos-copy{padding:24px 0 0;border-left:0;border-top:1px solid rgba(237,230,218,.16);gap:20px}
- .vos-copy p{font-size:17px}
+ .vos-copy p{font-size:18px;line-height:1.7}
  .vos-copy p+p{padding-top:19px;font-size:16px}
 }
 
