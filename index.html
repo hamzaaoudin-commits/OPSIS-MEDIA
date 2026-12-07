@@ -362,6 +362,7 @@
   .appsec::before{content:"";position:absolute;left:68%;top:50%;width:900px;height:900px;margin:-450px 0 0 -450px;background:radial-gradient(closest-side,rgba(210,35,44,.22),rgba(210,35,44,0));pointer-events:none}
   .appg{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(30px,6vw,90px);align-items:center}
   .appg h2{font-size:clamp(46px,6.6vw,96px);margin:20px 0 0}
+  .appg h2 .app-nowrap{display:inline-block;white-space:nowrap;font-size:clamp(30px,6.6vw,96px)}
   .points{margin-top:36px;display:grid;gap:0;max-width:30em}
   .points div{padding:18px 0;border-top:1px solid var(--line)}
   .points div:last-child{border-bottom:1px solid var(--line)}
@@ -832,7 +833,7 @@
     <div class="wrap appg">
       <div class="rv">
         <p class="chap">L'app</p>
-        <h2>Bien plus que des histoires.<br>Des expériences.</h2>
+        <h2>Bien plus que des histoires.<br><span class="app-nowrap">Des expériences.</span></h2>
         <p class="sub">Une application faite pour lire, comme on entre dans un film : une couverture, une histoire, et rien d'autre à l'écran.</p>
         <div class="points">
           <div><b>Un seul abonnement</b><span>3,99 € par mois, sans engagement, résiliable à tout moment. Toutes les histoires, tous les thèmes.</span></div>
