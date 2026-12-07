@@ -189,9 +189,9 @@
   /* ---------- ouverture ---------- */
   .hero{position:relative;height:100vh;height:100svh;min-height:640px;max-height:1100px;display:flex;align-items:center;justify-content:center;overflow:hidden;text-align:center}
   .wall{position:absolute;left:-20%;right:-20%;top:-18%;bottom:-18%;display:flex;flex-direction:column;justify-content:center;gap:16px;transform:rotate(-9deg);opacity:0;animation:fadein 2.4s ease .2s forwards}
-  .wall .row{display:flex;gap:16px;width:max-content;animation:drift 150s linear infinite}
+  .wall .row{display:flex;gap:16px;width:max-content;animation:drift 150s linear infinite;transform:translate3d(0,0,0);will-change:transform;-webkit-backface-visibility:hidden;backface-visibility:hidden}
   .wall .row:nth-child(even){animation-direction:reverse;animation-duration:180s}
-  .wall img{width:clamp(110px,12vw,170px);aspect-ratio:2/3;object-fit:cover;border-radius:8px;flex:none;filter:saturate(.9) brightness(.8)}
+  .wall img{display:block;width:clamp(110px,12vw,170px);aspect-ratio:2/3;object-fit:cover;border-radius:8px;flex:none;filter:saturate(.9) brightness(.8);transform:translateZ(0);-webkit-backface-visibility:hidden;backface-visibility:hidden}
   @keyframes drift{to{transform:translateX(-50%)}}
   @keyframes fadein{to{opacity:.62}}
   .hero::before{content:none}
