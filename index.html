@@ -691,14 +691,14 @@
 /* Accent rouge séquentiel au passage dans le viewport */
 .vos-pillars>div{position:relative;isolation:isolate;overflow:hidden}
 .vos-pillars>div:before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(190,30,38,0),rgba(190,30,38,.16) 48%,rgba(190,30,38,0));opacity:0;transform:translateX(-105%)}
-.vos-pillars.in>div:before{animation:vos-red-sweep 2.4s cubic-bezier(.2,.65,.25,1) both}
+.vos-pillars.in>div:before{animation:vos-red-sweep 7.5s cubic-bezier(.2,.65,.25,1) infinite}
 .vos-pillars.in>div:nth-child(2):before{animation-delay:2.5s}
 .vos-pillars.in>div:nth-child(3):before{animation-delay:5s}
-.vos-pillars.in .pillar-no,.vos-pillars.in h3{animation:vos-red-accent 1.8s ease both}
+.vos-pillars.in .pillar-no,.vos-pillars.in h3{animation:vos-red-accent 7.5s ease infinite}
 .vos-pillars.in>div:nth-child(2) .pillar-no,.vos-pillars.in>div:nth-child(2) h3{animation-delay:2.5s}
 .vos-pillars.in>div:nth-child(3) .pillar-no,.vos-pillars.in>div:nth-child(3) h3{animation-delay:5s}
-@keyframes vos-red-sweep{0%{opacity:0;transform:translateX(-105%)}16%{opacity:1}78%{opacity:1}100%{opacity:0;transform:translateX(105%)}}
-@keyframes vos-red-accent{0%,100%{color:inherit}25%,78%{color:#D52B35}}
+@keyframes vos-red-sweep{0%,32%{opacity:0;transform:translateX(-105%)}4%,27%{opacity:1}32%{opacity:0;transform:translateX(105%)}100%{opacity:0;transform:translateX(105%)}}
+@keyframes vos-red-accent{0%,3%,32%,100%{color:inherit}8%,27%{color:#D52B35}}
 @media(prefers-reduced-motion:reduce){.vos-pillars.in>div:before,.vos-pillars.in .pillar-no,.vos-pillars.in h3{animation:none}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"OPSIS","url":"https://opsis-media.vercel.app/","inLanguage":"fr","description":"Des histoires vraies racontées comme des films, à découvrir en quelques minutes."}</script>
