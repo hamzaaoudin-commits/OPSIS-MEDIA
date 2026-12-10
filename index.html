@@ -522,7 +522,17 @@
   .rv.in{opacity:1;transform:none}
   .no-js .rv{opacity:1;transform:none}
 
+  .mobile-menu{display:none;align-items:center;justify-content:center;flex-direction:column;gap:5px;width:40px;height:40px;border:1px solid rgba(237,230,218,.25);border-radius:50%;background:rgba(9,9,10,.45);cursor:pointer;flex:none}
+  .mobile-menu span{display:block;width:16px;height:1.5px;background:var(--bone);transition:transform .2s,opacity .2s}
+  .mobile-menu[aria-expanded="true"] span:first-child{transform:translateY(3.25px) rotate(45deg)}
+  .mobile-menu[aria-expanded="true"] span:last-child{transform:translateY(-3.25px) rotate(-45deg)}
   @media (max-width:1000px){
+    header.top .wrap{position:relative}
+    .mobile-menu{display:flex}
+    header.top nav.links,header.top.nav-visible nav.links{position:absolute;top:calc(100% + 8px);left:20px;right:20px;z-index:65;display:flex;flex-direction:column;gap:0;margin:0;padding:8px 16px;border:1px solid rgba(237,230,218,.14);border-radius:14px;background:rgba(12,12,14,.97);box-shadow:0 18px 48px rgba(0,0,0,.45);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-7px);transition:opacity .2s ease,visibility .2s ease,transform .2s ease}
+    header.top nav.links.mobile-open{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0)}
+    header.top nav.links a{display:block;padding:13px 2px;border-bottom:1px solid rgba(237,230,218,.08);font-size:15px;color:var(--bone)}
+    header.top nav.links a:last-child{border-bottom:0}
     nav.links{display:none}
     .today{grid-template-columns:minmax(0,1fr);justify-items:center}
     .today .cardcol{width:min(380px,100%)}
@@ -823,7 +833,8 @@
 <header class="top" id="top">
   <div class="wrap">
     <a class="mark" href="#" aria-label="OPSIS, accueil"><svg viewBox="-106 -106 212 212" aria-hidden="true"><defs><radialGradient id="blH" cx="0" cy="0" r="86" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3C3B43"/><stop offset=".55" stop-color="#202027"/><stop offset="1" stop-color="#0E0E12"/></radialGradient><radialGradient id="puH" cx=".42" cy=".4" r=".7"><stop offset="0" stop-color="#FF6A70"/><stop offset=".5" stop-color="#D2232C"/><stop offset="1" stop-color="#6E0A10"/></radialGradient></defs><circle r="86" fill="#08080A"/><circle r="59.8" fill="#D2232C" opacity=".2"/><circle r="35.2" fill="url(#puH)"/><ellipse cx="-12.0" cy="-13.4" rx="9.1" ry="6.0" fill="#FFE1E2" opacity=".75" transform="rotate(-35 -12.0 -13.4)"/><path d="M17.13 -35.12 L76.51 -39.28 L80.19 -31.06 L83.00 -22.51 L84.90 -13.71 L85.87 -4.76 L85.90 4.24 L84.98 13.19 L83.14 22.00 L80.38 30.57 L76.75 38.81 L72.27 46.62 L38.98 -2.73Z" fill="url(#blH)" stroke="#060608" stroke-width="1.4" stroke-linejoin="round"/><path d="M17.13 -35.12 L76.51 -39.28" stroke="#9A97A0" stroke-width="1.3" stroke-opacity=".75" stroke-linecap="round"/><path d="M38.98 -2.73 L72.27 46.62 L67.00 53.92 L61.00 60.63 L54.33 66.67 L47.06 71.98 L39.28 76.51 L31.06 80.19 L22.51 83.00 L13.71 84.90 L4.76 85.87 L-4.24 85.90 L21.85 32.40Z" fill="url(#blH)" stroke="#060608" stroke-width="1.4" stroke-linejoin="round"/><path d="M38.98 -2.73 L72.27 46.62 L67.00 53.92 L61.00 60.63 L54.33 66.67 L47.06 71.98 L39.28 76.51 L31.06 80.19 L22.51 83.00 L13.71 84.90 L4.76 85.87 L-4.24 85.90 L21.85 32.40Z" fill="#FFFFFF" opacity=".035"/><path d="M38.98 -2.73 L72.27 46.62" stroke="#9A97A0" stroke-width="1.3" stroke-opacity=".75" stroke-linecap="round"/><path d="M21.85 32.40 L-4.24 85.90 L-13.19 84.98 L-22.00 83.14 L-30.57 80.38 L-38.81 76.75 L-46.62 72.27 L-53.92 67.00 L-60.63 61.00 L-66.67 54.33 L-71.98 47.06 L-76.51 39.28 L-17.13 35.12Z" fill="url(#blH)" stroke="#060608" stroke-width="1.4" stroke-linejoin="round"/><path d="M21.85 32.40 L-4.24 85.90" stroke="#9A97A0" stroke-width="1.3" stroke-opacity=".75" stroke-linecap="round"/><path d="M-17.13 35.12 L-76.51 39.28 L-80.19 31.06 L-83.00 22.51 L-84.90 13.71 L-85.87 4.76 L-85.90 -4.24 L-84.98 -13.19 L-83.14 -22.00 L-80.38 -30.57 L-76.75 -38.81 L-72.27 -46.62 L-38.98 2.73Z" fill="url(#blH)" stroke="#060608" stroke-width="1.4" stroke-linejoin="round"/><path d="M-17.13 35.12 L-76.51 39.28 L-80.19 31.06 L-83.00 22.51 L-84.90 13.71 L-85.87 4.76 L-85.90 -4.24 L-84.98 -13.19 L-83.14 -22.00 L-80.38 -30.57 L-76.75 -38.81 L-72.27 -46.62 L-38.98 2.73Z" fill="#FFFFFF" opacity=".035"/><path d="M-17.13 35.12 L-76.51 39.28" stroke="#9A97A0" stroke-width="1.3" stroke-opacity=".75" stroke-linecap="round"/><path d="M-38.98 2.73 L-72.27 -46.62 L-67.00 -53.92 L-61.00 -60.63 L-54.33 -66.67 L-47.06 -71.98 L-39.28 -76.51 L-31.06 -80.19 L-22.51 -83.00 L-13.71 -84.90 L-4.76 -85.87 L4.24 -85.90 L-21.85 -32.40Z" fill="url(#blH)" stroke="#060608" stroke-width="1.4" stroke-linejoin="round"/><path d="M-38.98 2.73 L-72.27 -46.62" stroke="#9A97A0" stroke-width="1.3" stroke-opacity=".75" stroke-linecap="round"/><path d="M-21.85 -32.40 L4.24 -85.90 L13.19 -84.98 L22.00 -83.14 L30.57 -80.38 L38.81 -76.75 L46.62 -72.27 L53.92 -67.00 L60.63 -61.00 L66.67 -54.33 L71.98 -47.06 L76.51 -39.28 L17.13 -35.12Z" fill="url(#blH)" stroke="#060608" stroke-width="1.4" stroke-linejoin="round"/><path d="M-21.85 -32.40 L4.24 -85.90 L13.19 -84.98 L22.00 -83.14 L30.57 -80.38 L38.81 -76.75 L46.62 -72.27 L53.92 -67.00 L60.63 -61.00 L66.67 -54.33 L71.98 -47.06 L76.51 -39.28 L17.13 -35.12Z" fill="#FFFFFF" opacity=".035"/><path d="M-21.85 -32.40 L4.24 -85.90" stroke="#9A97A0" stroke-width="1.3" stroke-opacity=".75" stroke-linecap="round"/><path d="M-58 -58 A82 82 0 0 1 30 -77" stroke="#FFFFFF" stroke-opacity=".1" stroke-width="7" fill="none" stroke-linecap="round"/><circle r="94.5" fill="none" stroke="#EDE6DA" stroke-width="18"/></svg><span class="wordmark" aria-hidden="true">PSIS</span></a>
-    <nav class="links" aria-label="Sections">
+    <button class="mobile-menu" id="mobileMenu" type="button" aria-label="Ouvrir le menu" aria-controls="siteNavigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="links" id="siteNavigation" aria-label="Sections">
       <a href="#aujourdhui">Découvrir</a>
       <a href="#univers-opsis">Les univers</a>
       <a href="#vos-histoires">Vos histoires</a>
@@ -1461,6 +1472,14 @@ function art(key){
   /* ---------- barre ---------- */
   var topbar=document.getElementById('top'),hero=document.querySelector('.hero');
   function onScroll(){ topbar.classList.toggle('scrolled',window.scrollY>hero.offsetHeight*.55); topbar.classList.toggle('nav-visible',window.scrollY>=hero.offsetHeight); }
+  var mobileMenu=document.getElementById('mobileMenu'),siteNavigation=document.getElementById('siteNavigation');
+  function closeMobileMenu(){if(!mobileMenu||!siteNavigation)return;mobileMenu.setAttribute('aria-expanded','false');mobileMenu.setAttribute('aria-label','Ouvrir le menu');siteNavigation.classList.remove('mobile-open');}
+  if(mobileMenu&&siteNavigation){
+    mobileMenu.addEventListener('click',function(){var open=mobileMenu.getAttribute('aria-expanded')!=='true';mobileMenu.setAttribute('aria-expanded',open?'true':'false');mobileMenu.setAttribute('aria-label',open?'Fermer le menu':'Ouvrir le menu');siteNavigation.classList.toggle('mobile-open',open);});
+    siteNavigation.querySelectorAll('a').forEach(function(link){link.addEventListener('click',closeMobileMenu);});
+    document.addEventListener('keydown',function(event){if(event.key==='Escape')closeMobileMenu();});
+    window.addEventListener('resize',function(){if(window.innerWidth>1000)closeMobileMenu();});
+  }
   window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
 
   /* ---------- mur de couvertures ---------- */
