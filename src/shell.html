@@ -2826,7 +2826,7 @@ function offRefresh(){
 }
 function offSave(){
   var bt=document.getElementById('offbtn');if(bt)bt.disabled=true;toast('Téléchargement en cours…');
-  Promise.all(['data/content.json','data/covers.json'].map(function(u){return fetch(u,{cache:'reload'}).then(function(r){if(!r.ok)throw 0;return r.arrayBuffer();});}))
+  Promise.all(['data/content.json','data/covers.json','data/brand_stories_extra_a.json','data/brand_stories_extra_b.json','data/brand_stories_extra_c.json','data/brand_story_sources.json','data/adventure_stories_15m.json','data/crime_mystery_15m.json','data/personnes_finance_15m.json','data/personnes_identites_15m.json'].map(function(u){return fetch(u,{cache:'reload'}).then(function(r){if(!r.ok)throw 0;return r.arrayBuffer();});}))
     .then(function(){toast('Disponible hors ligne');if(bt)bt.disabled=false;offRefresh();})
     .catch(function(){toast('Téléchargement impossible, vérifiez votre connexion');if(bt)bt.disabled=false;});
 }
