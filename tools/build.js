@@ -51,6 +51,12 @@ const c=JSON.parse(content);c.COVERS=JSON.parse(covers);
   people(fin);people(ident);
   if(hist){Object.keys(hist.stories||{}).forEach(id=>find(id,s=>{if(Array.isArray(s.body))s.body=s.body.concat(hist.stories[id]||[]);}));c.FMT=Object.assign(c.FMT||{},hist.FMT||{});}
   if(lives&&lives.stories){Object.keys(lives.stories).forEach(id=>{const life=(c.LIVES||{})[id];if(!life||!Array.isArray(life.eps))return;(lives.stories[id]||[]).forEach(ep=>{if(!life.eps.some(e=>e.t===ep.t))life.eps.push(ep);});});}
+  /* flux de publication (data/feed.json) : mêmes règles que applyRows, appliqué après les extensions */
+  try{const rows=(JSON.parse(rd('data/feed.json')).rows||[]).filter(r=>r&&r.id&&r.data&&r.series&&(!r.published_at||r.published_at<=new Date().toISOString()));
+    const pos={};
+    rows.forEach(r=>{const n=r.series.toUpperCase()+'D',arr=c.D[n];if(!arr)return;const ps=pos[n]||(pos[n]=arr.map((_,i)=>i));let i=arr.findIndex(x=>x.id===r.id);
+      if(i>=0){arr[i]=r.data;ps[i]=r.pos;}else if(arr.length<30){let j=0;while(j<ps.length&&ps[j]<=r.pos)j++;arr.splice(j,0,r.data);ps.splice(j,0,r.pos);}
+      if(r.duration){c.FMT=c.FMT||{};c.FMT[r.id]=r.duration;}});}catch(e){}
 })(c);
 wr('app.html',page(JSON.stringify(c),{serviceWorker:false}));
 /* 2) déployable */
