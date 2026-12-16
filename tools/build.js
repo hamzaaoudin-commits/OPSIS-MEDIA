@@ -17,7 +17,7 @@ let content=rd('data/content.json');const covers=rd('data/covers.json');
 /* « Une vie en épisodes » : data/lives.json (id du portrait -> épisodes) est fusionné dans le contenu */
 try{const lv=JSON.parse(rd('data/lives.json')),cj=JSON.parse(content);cj.LIVES=lv;content=JSON.stringify(cj);}catch(e){}
 /* extensions « 15 minutes » : fichiers data/*.json fusionnés à l'exécution par le site (voir loadSnapshot) et ici, à la fabrication, pour l'app autonome */
-const OVL=['brand_stories_extra_a.json','brand_stories_extra_b.json','brand_stories_extra_c.json','brand_story_sources.json','adventure_stories_15m.json','crime_mystery_15m.json','personnes_finance_15m.json','personnes_identites_15m.json'];
+const OVL=['adventure_stories_15m.json','crime_mystery_15m.json','personnes_finance_15m.json','personnes_identites_15m.json','histoire_15m_extension.json','lives_15m.json'];
 const ovl=OVL.map(n=>{try{return JSON.parse(rd('data/'+n));}catch(e){return null;}});
 const ver=crypto.createHash('sha1').update(shell+runtime+content.length+covers.length+JSON.stringify(cfg)+JSON.stringify(ovl)).digest('hex').slice(0,10);
 const safe=j=>j.replace(/<\//g,'<\\/').replace(/<!--/g,'<\\!--');
@@ -42,15 +42,15 @@ function page(inlineData,extra){
 /* 1) autonome */
 const c=JSON.parse(content);c.COVERS=JSON.parse(covers);
 (function applyOverlays(c){
-  const files=ovl;
-  files.slice(0,3).forEach(pack=>{if(!pack||!c.LIVES)return;Object.keys(pack).forEach(id=>{if(!Array.isArray(pack[id]))return;pack[id].slice().sort((a,b)=>a.index-b.index).forEach(e=>{c.LIVES[id].eps.splice(Math.min(e.index,c.LIVES[id].eps.length),0,{t:e.t,sub:e.sub,body:e.body});});});});
-  if(files[3]){c.BSRC=c.BSRC||{};Object.keys(files[3]).forEach(k=>{c.BSRC[k]=files[3][k];});}
+  /* même ordre et mêmes règles que loadSnapshot (src/runtime/10_content.js) */
   const find=(id,fn)=>{for(const k of Object.keys(c.D||{})){const a=c.D[k]||[];for(let i=0;i<a.length;i++)if(a[i]&&a[i].id===id){fn(a[i]);return true;}}return false;};
-  if(files[4]){const long=files[4],en=long.stories||{};Object.keys(en).forEach(id=>find(id,s=>{s.body=en[id].body;if(en[id].src)s.src=en[id].src;}));c.FMT=Object.assign(c.FMT||{},long.FMT||{});}
-  if(files[5]){const cr=files[5],ce=cr.stories||{};Object.keys(ce).forEach(id=>find(id,s=>{if(ce[id].append)s.body=(s.body||[]).concat(ce[id].append);if(ce[id].body)s.body=ce[id].body;}));c.FMT=Object.assign(c.FMT||{},cr.FMT||{});}
-  const people=pack=>{if(!pack)return;Object.keys(pack.stories||{}).forEach(id=>{const item=pack.stories[id];const found=find(id,s=>{if(item.append)s.body=(s.body||[]).concat(item.append);if(item.body)s.body=item.body;if(item.src)s.src=item.src;});if(!found&&item.data&&item.series){c.D[item.series]=c.D[item.series]||[];c.D[item.series].push(item.data);}});c.FMT=Object.assign(c.FMT||{},pack.FMT||{});Object.keys(pack.FIN||{}).forEach(id=>{c.FIN=c.FIN||{};c.FIN[id]=Object.assign(c.FIN[id]||{},pack.FIN[id]);});};
-  people(files[6]);people(files[7]);
-  ['pt19','pt33','pt34','pt35','pt36','pt37','pt38','pt39','pt40','pt41','pt42'].forEach(id=>{c.FMT=c.FMT||{};c.FMT[id]=15;const p=c.BOOK&&c.BOOK.portraits&&c.BOOK.portraits.filter(x=>x.id===id)[0];const life=c.LIVES&&c.LIVES[id];if(p&&life&&life.eps){const body=[];life.eps.forEach(e=>{body.push('#'+e.t);Array.prototype.push.apply(body,e.body);});p.body=body;p.words=body.join(' ').split(/\s+/).filter(Boolean).length;}});
+  const [adv,crime,fin,ident,hist,lives]=ovl;
+  if(adv){Object.keys(adv.stories||{}).forEach(id=>find(id,s=>{s.body=adv.stories[id].body;if(adv.stories[id].src)s.src=adv.stories[id].src;}));c.FMT=Object.assign(c.FMT||{},adv.FMT||{});}
+  if(crime){Object.keys(crime.stories||{}).forEach(id=>{const it=crime.stories[id];find(id,s=>{if(it.append)s.body=(s.body||[]).concat(it.append);if(it.body)s.body=it.body;});});c.FMT=Object.assign(c.FMT||{},crime.FMT||{});}
+  const people=pack=>{if(!pack)return;Object.keys(pack.stories||{}).forEach(id=>{const it=pack.stories[id];const ok=find(id,s=>{if(it.append)s.body=(s.body||[]).concat(it.append);if(it.body)s.body=it.body;if(it.src)s.src=it.src;});if(!ok&&it.data&&it.series){c.D[it.series]=c.D[it.series]||[];c.D[it.series].push(it.data);}});c.FMT=Object.assign(c.FMT||{},pack.FMT||{});Object.keys(pack.FIN||{}).forEach(id=>{c.FIN=c.FIN||{};c.FIN[id]=Object.assign(c.FIN[id]||{},pack.FIN[id]);});};
+  people(fin);people(ident);
+  if(hist){Object.keys(hist.stories||{}).forEach(id=>find(id,s=>{if(Array.isArray(s.body))s.body=s.body.concat(hist.stories[id]||[]);}));c.FMT=Object.assign(c.FMT||{},hist.FMT||{});}
+  if(lives&&lives.stories){Object.keys(lives.stories).forEach(id=>{const life=(c.LIVES||{})[id];if(!life||!Array.isArray(life.eps))return;(lives.stories[id]||[]).forEach(ep=>{if(!life.eps.some(e=>e.t===ep.t))life.eps.push(ep);});});}
 })(c);
 wr('app.html',page(JSON.stringify(c),{serviceWorker:false}));
 /* 2) déployable */

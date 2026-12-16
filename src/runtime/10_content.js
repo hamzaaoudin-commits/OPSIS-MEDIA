@@ -24,48 +24,78 @@ function loadSnapshot(){
     return Promise.all([r[0].json(),r[1].json()]).then(function(a){a[0].COVERS=a[1];return a[0];});
   });
   return core.then(function(c){
-    return Promise.all(['brand_stories_extra_a.json','brand_stories_extra_b.json','brand_stories_extra_c.json','brand_story_sources.json','adventure_stories_15m.json','crime_mystery_15m.json','personnes_finance_15m.json','personnes_identites_15m.json'].map(function(n){
-      return fetch(base+n).then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return null;});
-    })).then(function(files){
-      var extras=files.slice(0,3);
-      extras.forEach(function(pack){
-        if(!pack||!c.LIVES)return;
-        Object.keys(pack).forEach(function(id){
-          if(!Array.isArray(pack[id]))return;
-          var list=pack[id].slice().sort(function(a,b){return a.index-b.index;});
-          list.forEach(function(e){var copy={t:e.t,sub:e.sub,body:e.body};c.LIVES[id].eps.splice(Math.min(e.index,c.LIVES[id].eps.length),0,copy);});
-        });
-      });
-      if(files[3]){c.BSRC=c.BSRC||{};Object.keys(files[3]).forEach(function(k){c.BSRC[k]=files[3][k];});}
-      if(files[4]){var long=files[4],entries=long.stories||{};Object.keys(entries).forEach(function(id){Object.keys(c.D||{}).forEach(function(k){var a=c.D[k]||[];for(var i=0;i<a.length;i++){if(a[i]&&a[i].id===id){a[i].body=entries[id].body;if(entries[id].src)a[i].src=entries[id].src;break;}}});});c.FMT=Object.assign(c.FMT||{},long.FMT||{});}
-      if(files[5]){var crime=files[5],ce=crime.stories||{};Object.keys(ce).forEach(function(id){Object.keys(c.D||{}).forEach(function(k){var a=c.D[k]||[];for(var i=0;i<a.length;i++){if(a[i]&&a[i].id===id){if(ce[id].append)a[i].body=(a[i].body||[]).concat(ce[id].append);if(ce[id].body)a[i].body=ce[id].body;break;}}});});c.FMT=Object.assign(c.FMT||{},crime.FMT||{});}
-      function mergePeoplePack(pack){
-        if(!pack)return;
-        Object.keys(pack.stories||{}).forEach(function(id){
-          var item=pack.stories[id],found=false;
+    return fetch(base+'adventure_stories_15m.json').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return null;}).then(function(long){
+      if(long){
+        var entries=long.stories||{};
+        Object.keys(entries).forEach(function(id){
           Object.keys(c.D||{}).forEach(function(k){
             var a=c.D[k]||[];
-            for(var i=0;i<a.length;i++)if(a[i]&&a[i].id===id){
-              if(item.append)a[i].body=(a[i].body||[]).concat(item.append);
-              if(item.body)a[i].body=item.body;
-              if(item.src)a[i].src=item.src;
-              found=true;break;
+            for(var i=0;i<a.length;i++){
+              if(a[i]&&a[i].id===id){
+                a[i].body=entries[id].body;
+                if(entries[id].src)a[i].src=entries[id].src;
+                break;
+              }
             }
           });
-          if(!found&&item.data&&item.series){c.D[item.series]=c.D[item.series]||[];c.D[item.series].push(item.data);}
         });
-        c.FMT=Object.assign(c.FMT||{},pack.FMT||{});
-          Object.keys(pack.FIN||{}).forEach(function(id){c.FIN=c.FIN||{};c.FIN[id]=Object.assign(c.FIN[id]||{},pack.FIN[id]);});
+        c.FMT=Object.assign(c.FMT||{},long.FMT||{});
       }
-      mergePeoplePack(files[6]);mergePeoplePack(files[7]);
-      var ids=['pt19','pt33','pt34','pt35','pt36','pt37','pt38','pt39','pt40','pt41','pt42'];
-      ids.forEach(function(id){
-        c.FMT=c.FMT||{};c.FMT[id]=15;
-        var p=c.BOOK&&c.BOOK.portraits&&c.BOOK.portraits.filter(function(x){return x.id===id;})[0];
-        var life=c.LIVES&&c.LIVES[id];
-        if(p&&life&&life.eps){var body=[];life.eps.forEach(function(e){body.push('#'+e.t);Array.prototype.push.apply(body,e.body);});p.body=body;p.words=body.join(' ').split(/\s+/).filter(Boolean).length;}
+      return fetch(base+'crime_mystery_15m.json').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return null;}).then(function(crime){
+        if(crime){
+          Object.keys(crime.stories||{}).forEach(function(id){
+            var item=crime.stories[id];
+            Object.keys(c.D||{}).forEach(function(k){
+              var a=c.D[k]||[];
+              for(var i=0;i<a.length;i++)if(a[i]&&a[i].id===id){
+                if(item.append)a[i].body=(a[i].body||[]).concat(item.append);
+                if(item.body)a[i].body=item.body;
+                break;
+              }
+            });
+          });
+          c.FMT=Object.assign(c.FMT||{},crime.FMT||{});
+        }
+        function mergePeoplePack(pack){
+          if(!pack)return;
+          Object.keys(pack.stories||{}).forEach(function(id){
+            var item=pack.stories[id],found=false;
+            Object.keys(c.D||{}).forEach(function(k){
+              var a=c.D[k]||[];
+              for(var i=0;i<a.length;i++)if(a[i]&&a[i].id===id){
+                if(item.append)a[i].body=(a[i].body||[]).concat(item.append);
+                if(item.body)a[i].body=item.body;
+                if(item.src)a[i].src=item.src;
+                found=true;break;
+              }
+            });
+            if(!found&&item.data&&item.series){c.D[item.series]=c.D[item.series]||[];c.D[item.series].push(item.data);}
+          });
+          c.FMT=Object.assign(c.FMT||{},pack.FMT||{});
+          Object.keys(pack.FIN||{}).forEach(function(id){c.FIN=c.FIN||{};c.FIN[id]=Object.assign(c.FIN[id]||{},pack.FIN[id]);});
+        }
+        return fetch(base+'personnes_finance_15m.json').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return null;}).then(function(finance){
+          mergePeoplePack(finance);
+          return fetch(base+'personnes_identites_15m.json').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return null;}).then(function(identites){
+            mergePeoplePack(identites);
+            return fetch(base+'histoire_15m_extension.json').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return null;}).then(function(pack){
+              if(pack&&pack.stories){Object.keys(pack.stories).forEach(function(id){Object.keys(c.D||{}).some(function(k){var a=c.D[k];if(!Array.isArray(a))return false;var st=a.find(function(x){return x&&x.id===id;});if(st&&Array.isArray(st.body)){st.body=st.body.concat(pack.stories[id]||[]);return true;}return false;});});}
+              c.FMT=Object.assign(c.FMT||{},pack&&pack.FMT||{});
+              return fetch(base+'lives_15m.json').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return null;}).then(function(lifePack){
+                if(lifePack&&lifePack.stories){Object.keys(lifePack.stories).forEach(function(id){
+                  var life=(c.LIVES||{})[id];
+                  if(!life||!Array.isArray(life.eps))return;
+                  (lifePack.stories[id]||[]).forEach(function(ep){
+                    if(!life.eps.some(function(existing){return existing.t===ep.t;}))life.eps.push(ep);
+                  });
+                });}
+                return c;
+              });
+            });
+          });
+        });
       });
-      return c;
+
     });
   });
 }
