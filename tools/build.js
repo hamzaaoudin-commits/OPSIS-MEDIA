@@ -17,7 +17,7 @@ let content=rd('data/content.json');const covers=rd('data/covers.json');
 /* « Une vie en épisodes » : data/lives.json (id du portrait -> épisodes) est fusionné dans le contenu */
 try{const lv=JSON.parse(rd('data/lives.json')),cj=JSON.parse(content);cj.LIVES=lv;content=JSON.stringify(cj);}catch(e){}
 /* extensions « 15 minutes » : fichiers data/*.json fusionnés à l'exécution par le site (voir loadSnapshot) et ici, à la fabrication, pour l'app autonome */
-const OVL=['adventure_stories_15m.json','crime_mystery_15m.json','personnes_finance_15m.json','personnes_identites_15m.json','histoire_15m_extension.json','lives_15m.json'];
+const OVL=['adventure_stories_15m.json','crime_mystery_15m.json','personnes_finance_15m.json','personnes_identites_15m.json','histoire_15m_extension.json','lives_15m.json','15m_three_stories.json'];
 const ovl=OVL.map(n=>{try{return JSON.parse(rd('data/'+n));}catch(e){return null;}});
 const ver=crypto.createHash('sha1').update(shell+runtime+content.length+covers.length+JSON.stringify(cfg)+JSON.stringify(ovl)).digest('hex').slice(0,10);
 const safe=j=>j.replace(/<\//g,'<\\/').replace(/<!--/g,'<\\!--');
@@ -44,13 +44,23 @@ const c=JSON.parse(content);c.COVERS=JSON.parse(covers);
 (function applyOverlays(c){
   /* même ordre et mêmes règles que loadSnapshot (src/runtime/10_content.js) */
   const find=(id,fn)=>{for(const k of Object.keys(c.D||{})){const a=c.D[k]||[];for(let i=0;i<a.length;i++)if(a[i]&&a[i].id===id){fn(a[i]);return true;}}return false;};
-  const [adv,crime,fin,ident,hist,lives]=ovl;
+  const [adv,crime,fin,ident,hist,lives,three]=ovl;
   if(adv){Object.keys(adv.stories||{}).forEach(id=>find(id,s=>{s.body=adv.stories[id].body;if(adv.stories[id].src)s.src=adv.stories[id].src;}));c.FMT=Object.assign(c.FMT||{},adv.FMT||{});}
   if(crime){Object.keys(crime.stories||{}).forEach(id=>{const it=crime.stories[id];find(id,s=>{if(it.append)s.body=(s.body||[]).concat(it.append);if(it.body)s.body=it.body;});});c.FMT=Object.assign(c.FMT||{},crime.FMT||{});}
   const people=pack=>{if(!pack)return;Object.keys(pack.stories||{}).forEach(id=>{const it=pack.stories[id];const ok=find(id,s=>{if(it.append)s.body=(s.body||[]).concat(it.append);if(it.body)s.body=it.body;if(it.src)s.src=it.src;});if(!ok&&it.data&&it.series){c.D[it.series]=c.D[it.series]||[];c.D[it.series].push(it.data);}});c.FMT=Object.assign(c.FMT||{},pack.FMT||{});Object.keys(pack.FIN||{}).forEach(id=>{c.FIN=c.FIN||{};c.FIN[id]=Object.assign(c.FIN[id]||{},pack.FIN[id]);});};
   people(fin);people(ident);
   if(hist){Object.keys(hist.stories||{}).forEach(id=>find(id,s=>{if(Array.isArray(s.body))s.body=s.body.concat(hist.stories[id]||[]);}));c.FMT=Object.assign(c.FMT||{},hist.FMT||{});}
   if(lives&&lives.stories){Object.keys(lives.stories).forEach(id=>{const life=(c.LIVES||{})[id];if(!life||!Array.isArray(life.eps))return;(lives.stories[id]||[]).forEach(ep=>{if(!life.eps.some(e=>e.t===ep.t))life.eps.push(ep);});});}
+  if(three){const ent=three.stories||{};Object.keys(ent).forEach(id=>{const it=ent[id];let tg=null;
+      if(id==='pe01')find(id,s=>{tg=s;});else if(id==='pt00')tg=c.BOOK&&c.BOOK.prologue;else if(id==='pt53')tg=c.BOOK&&c.BOOK.kanye;
+      if(tg&&Array.isArray(tg.body)){
+        if(it.before&&Array.isArray(it.append)){const bi=tg.body.indexOf(it.before);if(bi>=0)tg.body.splice(bi,0,...it.append);else tg.body=tg.body.concat(it.append);}
+        if(it.replaceFrom&&Array.isArray(it.tail)){const ri=tg.body.indexOf(it.replaceFrom);if(ri>=0)tg.body.splice(ri,tg.body.length-ri,...it.tail);}
+        if(it.src&&id==='pe01')tg.src=it.src;
+        if(it.src&&id==='pt00'&&c.BSRC)c.BSRC.pro=it.src;
+        if(it.src&&id==='pt53'&&c.BSRC)c.BSRC['Kanye West']=it.src;
+        if(id==='pt00'||id==='pt53')tg.words=tg.body.join(' ').split(/\s+/).filter(Boolean).length;}});
+    c.FMT=Object.assign(c.FMT||{},three.FMT||{});}
   /* flux de publication (data/feed.json) : mêmes règles que applyRows, appliqué après les extensions */
   try{const rows=(JSON.parse(rd('data/feed.json')).rows||[]).filter(r=>r&&r.id&&r.data&&r.series&&(!r.published_at||r.published_at<=new Date().toISOString()));
     const pos={};

@@ -89,7 +89,44 @@ function loadSnapshot(){
                     if(!life.eps.some(function(existing){return existing.t===ep.t;}))life.eps.push(ep);
                   });
                 });}
-                return c;
+                return fetch(base+'15m_three_stories.json').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return null;}).then(function(longPack){
+                  if(longPack){
+                    function insertAt(target,item){
+                      if(!target||!Array.isArray(target.body))return;
+                      if(item.before&&Array.isArray(item.append)){
+                        var bi=target.body.indexOf(item.before);
+                        if(bi>=0)target.body.splice.apply(target.body,[bi,0].concat(item.append));
+                        else target.body=target.body.concat(item.append);
+                      }
+                      if(item.replaceFrom&&Array.isArray(item.tail)){
+                        var ri=target.body.indexOf(item.replaceFrom);
+                        if(ri>=0)target.body.splice.apply(target.body,[ri,target.body.length-ri].concat(item.tail));
+                      }
+                    }
+                    var entries=longPack.stories||{};
+                    Object.keys(entries).forEach(function(id){
+                      var item=entries[id],target=null;
+                      if(id==='pe01'){
+                        Object.keys(c.D||{}).some(function(k){
+                          var a=c.D[k]||[];
+                          for(var i=0;i<a.length;i++)if(a[i]&&a[i].id===id){target=a[i];return true;}
+                          return false;
+                        });
+                      }else if(id==='pt00')target=c.BOOK&&c.BOOK.prologue;
+                      else if(id==='pt53')target=c.BOOK&&c.BOOK.kanye;
+                      if(target){
+                        insertAt(target,item);
+                        if(item.src&&id==='pe01')target.src=item.src;
+                        if(item.src&&id==='pt00'&&c.BSRC)c.BSRC.pro=item.src;
+                        if(item.src&&id==='pt53'&&c.BSRC)c.BSRC['Kanye West']=item.src;
+                        if(id==='pt00'&&target.body)target.words=target.body.join(' ').split(/\s+/).filter(Boolean).length;
+                        if(id==='pt53'&&target.body)target.words=target.body.join(' ').split(/\s+/).filter(Boolean).length;
+                      }
+                    });
+                    c.FMT=Object.assign(c.FMT||{},longPack.FMT||{});
+                  }
+                  return c;
+                });
               });
             });
           });
