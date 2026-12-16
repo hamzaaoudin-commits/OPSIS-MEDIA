@@ -125,7 +125,20 @@ function loadSnapshot(){
                     });
                     c.FMT=Object.assign(c.FMT||{},longPack.FMT||{});
                   }
-                  return c;
+                  return fetch(base+'long15.json').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return null;}).then(function(L){
+                    if(L&&L.stories){
+                      Object.keys(L.stories).forEach(function(id){
+                        var it=L.stories[id],tg=null,por=null;
+                        Object.keys(c.D||{}).some(function(k){var a=c.D[k]||[];for(var i=0;i<a.length;i++)if(a[i]&&a[i].id===id){tg=a[i];return true;}return false;});
+                        if(!tg&&c.BOOK&&c.BOOK.portraits)for(var j=0;j<c.BOOK.portraits.length;j++)if(c.BOOK.portraits[j].id===id){tg=por=c.BOOK.portraits[j];break;}
+                        if(!tg)return;
+                        if(Array.isArray(it.body)){tg.body=it.body;if(por||tg.words!=null)tg.words=it.body.join(' ').split(/\s+/).filter(Boolean).length;}
+                        if(it.src){if(por&&c.BSRC)c.BSRC[por.name]=it.src;else tg.src=it.src;}
+                      });
+                      c.FMT=Object.assign(c.FMT||{},L.FMT||{});
+                    }
+                    return c;
+                  });
                 });
               });
             });

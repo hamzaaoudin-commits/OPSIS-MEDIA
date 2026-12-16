@@ -17,7 +17,7 @@ let content=rd('data/content.json');const covers=rd('data/covers.json');
 /* « Une vie en épisodes » : data/lives.json (id du portrait -> épisodes) est fusionné dans le contenu */
 try{const lv=JSON.parse(rd('data/lives.json')),cj=JSON.parse(content);cj.LIVES=lv;content=JSON.stringify(cj);}catch(e){}
 /* extensions « 15 minutes » : fichiers data/*.json fusionnés à l'exécution par le site (voir loadSnapshot) et ici, à la fabrication, pour l'app autonome */
-const OVL=['adventure_stories_15m.json','crime_mystery_15m.json','personnes_finance_15m.json','personnes_identites_15m.json','histoire_15m_extension.json','lives_15m.json','15m_three_stories.json'];
+const OVL=['adventure_stories_15m.json','crime_mystery_15m.json','personnes_finance_15m.json','personnes_identites_15m.json','histoire_15m_extension.json','lives_15m.json','15m_three_stories.json','long15.json'];
 const ovl=OVL.map(n=>{try{return JSON.parse(rd('data/'+n));}catch(e){return null;}});
 const ver=crypto.createHash('sha1').update(shell+runtime+content.length+covers.length+JSON.stringify(cfg)+JSON.stringify(ovl)).digest('hex').slice(0,10);
 const safe=j=>j.replace(/<\//g,'<\\/').replace(/<!--/g,'<\\!--');
@@ -44,7 +44,7 @@ const c=JSON.parse(content);c.COVERS=JSON.parse(covers);
 (function applyOverlays(c){
   /* même ordre et mêmes règles que loadSnapshot (src/runtime/10_content.js) */
   const find=(id,fn)=>{for(const k of Object.keys(c.D||{})){const a=c.D[k]||[];for(let i=0;i<a.length;i++)if(a[i]&&a[i].id===id){fn(a[i]);return true;}}return false;};
-  const [adv,crime,fin,ident,hist,lives,three]=ovl;
+  const [adv,crime,fin,ident,hist,lives,three,long15]=ovl;
   if(adv){Object.keys(adv.stories||{}).forEach(id=>find(id,s=>{s.body=adv.stories[id].body;if(adv.stories[id].src)s.src=adv.stories[id].src;}));c.FMT=Object.assign(c.FMT||{},adv.FMT||{});}
   if(crime){Object.keys(crime.stories||{}).forEach(id=>{const it=crime.stories[id];find(id,s=>{if(it.append)s.body=(s.body||[]).concat(it.append);if(it.body)s.body=it.body;});});c.FMT=Object.assign(c.FMT||{},crime.FMT||{});}
   const people=pack=>{if(!pack)return;Object.keys(pack.stories||{}).forEach(id=>{const it=pack.stories[id];const ok=find(id,s=>{if(it.append)s.body=(s.body||[]).concat(it.append);if(it.body)s.body=it.body;if(it.src)s.src=it.src;});if(!ok&&it.data&&it.series){c.D[it.series]=c.D[it.series]||[];c.D[it.series].push(it.data);}});c.FMT=Object.assign(c.FMT||{},pack.FMT||{});Object.keys(pack.FIN||{}).forEach(id=>{c.FIN=c.FIN||{};c.FIN[id]=Object.assign(c.FIN[id]||{},pack.FIN[id]);});};
@@ -61,6 +61,13 @@ const c=JSON.parse(content);c.COVERS=JSON.parse(covers);
         if(it.src&&id==='pt53'&&c.BSRC)c.BSRC['Kanye West']=it.src;
         if(id==='pt00'||id==='pt53')tg.words=tg.body.join(' ').split(/\s+/).filter(Boolean).length;}});
     c.FMT=Object.assign(c.FMT||{},three.FMT||{});}
+  if(long15&&long15.stories){Object.keys(long15.stories).forEach(id=>{const it=long15.stories[id];let tg=null,por=null;
+      find(id,s=>{tg=s;});
+      if(!tg&&c.BOOK&&c.BOOK.portraits){por=c.BOOK.portraits.find(x=>x.id===id)||null;tg=por;}
+      if(!tg)return;
+      if(Array.isArray(it.body)){tg.body=it.body;if(por||tg.words!=null)tg.words=it.body.join(' ').split(/\s+/).filter(Boolean).length;}
+      if(it.src){if(por&&c.BSRC)c.BSRC[por.name]=it.src;else tg.src=it.src;}});
+    c.FMT=Object.assign(c.FMT||{},long15.FMT||{});}
   /* flux de publication (data/feed.json) : mêmes règles que applyRows, appliqué après les extensions */
   try{const rows=(JSON.parse(rd('data/feed.json')).rows||[]).filter(r=>r&&r.id&&r.data&&r.series&&(!r.published_at||r.published_at<=new Date().toISOString()));
     const pos={};
