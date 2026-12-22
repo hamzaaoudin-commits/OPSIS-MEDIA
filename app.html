@@ -4380,12 +4380,12 @@ function quizHTML(id){
   var q=qs[n];
   return '<div class="quiz"><h4>Question '+(n+1)+' sur '+qs.length+'</h4><p class="qzq">'+esc(q.q)+'</p>'+q.o.map(function(o,i){return '<button class="qzo" data-quizans="'+i+'" data-id="'+id+'">'+esc(o)+'</button>';}).join('')+'</div>';
 }
-function storyURL(id){if(/^https?:/.test(location.protocol)&&!/app\.html$/.test(location.pathname)){var dir=location.pathname.replace(/[^\/]*$/,'');return location.origin+dir+'s/'+encodeURIComponent(id)+'/';}var base=/^https?:/.test(location.protocol)?location.origin+location.pathname:'https://opsis-media.vercel.app/app.html';return base+'#h='+encodeURIComponent(id);}
+function storyURL(id){if(/^https?:/.test(location.protocol)&&!/app\.html$/.test(location.pathname)){var dir=location.pathname.replace(/[^\/]*$/,'');return location.origin+dir+'s/'+encodeURIComponent(id)+'/';}if(!/^https?:/.test(location.protocol)||/^https?:\/\/localhost/.test(location.origin))return ((window.OPSIS_CONFIG&&window.OPSIS_CONFIG.siteUrl)||'https://opsis-alpha.vercel.app')+'/s/'+encodeURIComponent(id)+'/';var base=location.origin+location.pathname;return base+'#h='+encodeURIComponent(id);}
 /* partage d'un parcours ou d'une collection : page publique avec aperçu, qui ouvre le parcours dans l'app */
 function listItem(kind,k){return (kind==='p'?PATHS:COLLS).filter(function(x){return x.k===k;})[0];}
 function listURL(kind,k){var pre=(kind==='p'?'p-':'c-')+k;
   if(/^https?:/.test(location.protocol)&&!/app\.html$/.test(location.pathname)){var dir=location.pathname.replace(/[^\/]*$/,'');return location.origin+dir+'s/'+pre+'/';}
-  var base=/^https?:/.test(location.protocol)?location.origin+location.pathname:'https://opsis-media.vercel.app/app.html';return base+'#'+kind+'='+encodeURIComponent(k);}
+  var base=/^https?:/.test(location.protocol)&&!/^https?:\/\/localhost/.test(location.origin)?location.origin+location.pathname:((window.OPSIS_CONFIG&&window.OPSIS_CONFIG.siteUrl)||'https://opsis-alpha.vercel.app')+'/';return base+'#'+kind+'='+encodeURIComponent(k);}
 function shareBtn(kind,k){return '<div style="padding:14px 20px 0"><button class="btn glass" data-sharelist="'+kind+':'+k+'" style="width:100%">'+IC.share+(kind==='p'?'Partager ce parcours':'Partager cette collection')+'</button></div>';}
 function shareList(spec){
   var a=String(spec).split(':'),kind=a[0],k=a[1],it=listItem(kind,k);if(!it)return;
