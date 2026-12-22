@@ -41,6 +41,7 @@ function page(inlineData,extra){
 }
 /* 1) autonome */
 const c=JSON.parse(content);c.COVERS=JSON.parse(covers);
+c.TH=c.TH||{}; Object.assign(c.TH,{pn28:'science',ce06:'science',sv29:'science',es21:'histoire',di23:'histoire',sv16:'histoire',sv30:'histoire',es11:'histoire',es13:'histoire',es14:'histoire',es15:'histoire',es16:'histoire',es17:'histoire',es18:'histoire',es29:'histoire',es30:'histoire',pr22:'crimes',lc02:'marques',lc03:'marques',lc05:'marques',lc06:'marques',lc07:'marques',lc14:'marques',lc16:'marques'});
 (function applyOverlays(c){
   /* même ordre et mêmes règles que loadSnapshot (src/runtime/10_content.js) */
   const find=(id,fn)=>{for(const k of Object.keys(c.D||{})){const a=c.D[k]||[];for(let i=0;i<a.length;i++)if(a[i]&&a[i].id===id){fn(a[i]);return true;}}return false;};
@@ -49,7 +50,8 @@ const c=JSON.parse(content);c.COVERS=JSON.parse(covers);
   if(crime){Object.keys(crime.stories||{}).forEach(id=>{const it=crime.stories[id];find(id,s=>{if(it.append)s.body=(s.body||[]).concat(it.append);if(it.body)s.body=it.body;});});c.FMT=Object.assign(c.FMT||{},crime.FMT||{});}
   const people=pack=>{if(!pack)return;Object.keys(pack.stories||{}).forEach(id=>{const it=pack.stories[id];const ok=find(id,s=>{if(it.append)s.body=(s.body||[]).concat(it.append);if(it.body)s.body=it.body;if(it.src)s.src=it.src;});if(!ok&&it.data&&it.series){c.D[it.series]=c.D[it.series]||[];c.D[it.series].push(it.data);}});c.FMT=Object.assign(c.FMT||{},pack.FMT||{});Object.keys(pack.FIN||{}).forEach(id=>{c.FIN=c.FIN||{};c.FIN[id]=Object.assign(c.FIN[id]||{},pack.FIN[id]);});};
   people(fin);people(ident);
-  if(hist){Object.keys(hist.stories||{}).forEach(id=>find(id,s=>{if(Array.isArray(s.body))s.body=s.body.concat(hist.stories[id]||[]);}));c.FMT=Object.assign(c.FMT||{},hist.FMT||{});}
+  if(hist){Object.keys(hist.stories||{}).forEach(id=>find(id,s=>{if(Array.isArray(s.body))s.body=s.body.concat(hist.stories[id]||[]);}));c.FMT=Object.assign(c.FMT||{},hist.FMT||{});
+    if(hist.rewrites){Object.keys(hist.rewrites).forEach(id=>find(id,s=>{const rw=hist.rewrites[id],wc=b=>(b||[]).join(' ').split(/\s+/).length;if(Array.isArray(rw.body)&&wc(rw.body)<wc(s.body))return;if(rw.name)s.name=rw.name;if(rw.sub)s.sub=rw.sub;if(Array.isArray(rw.body))s.body=rw.body;if(rw.src)s.src=rw.src;}));}}
   if(lives&&lives.stories){Object.keys(lives.stories).forEach(id=>{const life=(c.LIVES||{})[id];if(!life||!Array.isArray(life.eps))return;(lives.stories[id]||[]).forEach(ep=>{if(!life.eps.some(e=>e.t===ep.t))life.eps.push(ep);});});}
   if(three){const ent=three.stories||{};Object.keys(ent).forEach(id=>{const it=ent[id];let tg=null;
       if(id==='pe01')find(id,s=>{tg=s;});else if(id==='pt00')tg=c.BOOK&&c.BOOK.prologue;else if(id==='pt53')tg=c.BOOK&&c.BOOK.kanye;

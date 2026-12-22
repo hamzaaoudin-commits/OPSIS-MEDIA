@@ -24,6 +24,7 @@ function loadSnapshot(){
     return Promise.all([r[0].json(),r[1].json()]).then(function(a){a[0].COVERS=a[1];return a[0];});
   });
   return core.then(function(c){
+    c.TH=c.TH||{}; Object.assign(c.TH,{pn28:'science',ce06:'science',sv29:'science',es21:'histoire',di23:'histoire',sv16:'histoire',sv30:'histoire',es11:'histoire',es13:'histoire',es14:'histoire',es15:'histoire',es16:'histoire',es17:'histoire',es18:'histoire',es29:'histoire',es30:'histoire',pr22:'crimes',lc02:'marques',lc03:'marques',lc05:'marques',lc06:'marques',lc07:'marques',lc14:'marques',lc16:'marques'});
     return fetch(base+'adventure_stories_15m.json').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return null;}).then(function(long){
       if(long){
         var entries=long.stories||{};
@@ -81,6 +82,7 @@ function loadSnapshot(){
             return fetch(base+'histoire_15m_extension.json').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return null;}).then(function(pack){
               if(pack&&pack.stories){Object.keys(pack.stories).forEach(function(id){Object.keys(c.D||{}).some(function(k){var a=c.D[k];if(!Array.isArray(a))return false;var st=a.find(function(x){return x&&x.id===id;});if(st&&Array.isArray(st.body)){st.body=st.body.concat(pack.stories[id]||[]);return true;}return false;});});}
               c.FMT=Object.assign(c.FMT||{},pack&&pack.FMT||{});
+              if(pack&&pack.rewrites){Object.keys(pack.rewrites).forEach(function(id){Object.keys(c.D||{}).some(function(k){var a=c.D[k];if(!Array.isArray(a))return false;var st=a.find(function(x){return x&&x.id===id;});if(st){var rw=pack.rewrites[id],wc=function(b){return (b||[]).join(' ').split(/\s+/).length;};if(Array.isArray(rw.body)&&wc(rw.body)<wc(st.body))return true;if(rw.name)st.name=rw.name;if(rw.sub)st.sub=rw.sub;if(Array.isArray(rw.body))st.body=rw.body;if(rw.src)st.src=rw.src;return true;}return false;});});}
               return fetch(base+'lives_15m.json').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return null;}).then(function(lifePack){
                 if(lifePack&&lifePack.stories){Object.keys(lifePack.stories).forEach(function(id){
                   var life=(c.LIVES||{})[id];
