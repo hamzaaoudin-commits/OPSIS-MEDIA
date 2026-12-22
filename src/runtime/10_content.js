@@ -185,7 +185,8 @@ function fetchDelta(cursor){
    Une histoire du jour n'apparaît qu'à sa date (published_at). Copie locale gardée pour lire hors connexion. */
 function loadFeed(DATA){
   var url=CFG.feedUrl||'data/feed.json';
-  return OPSIS.timeout(fetch(url,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('feed');return r.json();}),CFG.contentTimeoutMs||2500).then(function(j){
+  var get=function(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('feed');return r.json();});};
+  return OPSIS.timeout(get(url).catch(function(e){if(url==='data/feed.json')throw e;return get('data/feed.json');}),CFG.contentTimeoutMs||2500).then(function(j){
     var rows=(j&&j.rows)||[];OPSIS.idb.set('feed',{builtAt:DATA.builtAt,rows:rows});return rows;
   },function(){return OPSIS.idb.get('feed').then(function(c){return c&&c.builtAt===DATA.builtAt?c.rows:[];}).catch(function(){return [];});}).then(function(rows){
     var t=new Date(OPSIS.now()).toISOString();
