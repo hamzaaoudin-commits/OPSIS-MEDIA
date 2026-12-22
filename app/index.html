@@ -5241,6 +5241,13 @@ function onbShow(step){
 }
 /* « Explorer le catalogue » ramène à la page principale, même si le parcours a été relancé depuis les réglages ou une histoire */
 function onbHome(){try{closeSheet();}catch(e){}S.stack=[];S.tab='home';CEL=null;try{if(AU.on)auStop();}catch(e){}lv.classList.remove('focus','peek');layer.classList.remove('in');renderMain();main.scrollTop=0;}
+/* accueil : pas de zoom à deux doigts */
+(function(){function onHome(){try{return S.tab==='home'&&!(layer&&layer.classList.contains('in'));}catch(e){return false;}}
+function blk(e){if(onHome()&&(!e.touches||e.touches.length>1)){e.preventDefault();}}
+document.addEventListener('touchstart',function(e){if(e.touches&&e.touches.length>1&&onHome())e.preventDefault();},{passive:false});
+document.addEventListener('touchmove',blk,{passive:false});
+['gesturestart','gesturechange','gestureend'].forEach(function(n){document.addEventListener(n,function(e){if(onHome())e.preventDefault();},{passive:false});});
+document.addEventListener('wheel',function(e){if(e.ctrlKey&&onHome())e.preventDefault();},{passive:false});})();
 function onbClose(){var el=ONB.el;if(!el)return;S.x.onb=1;el.classList.add('off');setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el);},550);ONB={step:0,el:null};}
 function onbN(){return GUIDE.length+2;}
 function onbSet(g){
