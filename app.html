@@ -5555,9 +5555,14 @@ function fetchDelta(cursor){
 function loadFeed(DATA){
   var url=CFG.feedUrl||'data/feed.json';
   var get=function(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('feed');return r.json();});};
-  return OPSIS.timeout(get(url).catch(function(e){if(url==='data/feed.json')throw e;return get('data/feed.json');}),CFG.contentTimeoutMs||2500).then(function(j){
+  /* 1) flux en ligne (copie gardée sur l'appareil) ; 2) sinon dernière copie gardée ; 3) sinon copie embarquée dans l'app, sans écraser la précédente */
+  return OPSIS.timeout(get(url),CFG.contentTimeoutMs||2500).then(function(j){
     var rows=(j&&j.rows)||[];OPSIS.idb.set('feed',{builtAt:DATA.builtAt,rows:rows});return rows;
-  },function(){return OPSIS.idb.get('feed').then(function(c){return c&&c.builtAt===DATA.builtAt?c.rows:[];}).catch(function(){return [];});}).then(function(rows){
+  },function(){return OPSIS.idb.get('feed').then(function(c){return c&&c.builtAt===DATA.builtAt?c.rows:null;}).catch(function(){return null;}).then(function(rows){
+    if(rows)return rows;
+    if(url==='data/feed.json')return [];
+    return get('data/feed.json').then(function(j){return (j&&j.rows)||[];}).catch(function(){return [];});
+  });}).then(function(rows){
     var t=new Date(OPSIS.now()).toISOString();
     rows=rows.filter(function(r){return r&&r.id&&r.data&&r.series&&(!r.published_at||r.published_at<=t);});
     if(rows.length){applyRows(DATA,rows);DATA.source='feed';DATA.fresh=rows.length;}
