@@ -4,7 +4,7 @@
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),crypto=require('crypto');
 const root=path.join(__dirname,'..'),out=path.join(root,'app/widget'),NB=1100;
 /* fond du widget large : même couleur que la couverture, assombrie si besoin pour que le texte clair reste lisible (contraste ≥ 4,5) */
-function fond(h){var v=[1,3,5].map(function(i){return parseInt(h.substr(i,2),16);}),x=function(i){return ('0'+Math.round(i).toString(16)).slice(-2);},l=function(a){a=a.map(function(c){c/=255;return c<=.03928?c/12.92:Math.pow((c+.055)/1.055,2.4);});return .2126*a[0]+.7152*a[1]+.0722*a[2];};while(l(v)>.13)v=v.map(function(c){return c*.97;});return '#'+v.map(x).join('');}
+function fond(h){var v=[1,3,5].map(function(i){return parseInt(h.substr(i,2),16);}),x=function(i){return ('0'+Math.round(i).toString(16)).slice(-2);},l=function(a){a=a.map(function(c){c/=255;return c<=.03928?c/12.92:Math.pow((c+.055)/1.055,2.4);});return .2126*a[0]+.7152*a[1]+.0722*a[2];};if(l(v)<=.13)return h;while(l(v)>.13)v=v.map(function(c){return c*.97;});return '#'+v.map(x).join('');}
 (async()=>{
   fs.mkdirSync(out,{recursive:true});
   const b=await chromium.launch(),p=await b.newPage({viewport:{width:400,height:600}});
