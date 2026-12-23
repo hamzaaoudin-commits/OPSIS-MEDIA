@@ -6,7 +6,7 @@ const src=cands.find(p=>fs.existsSync(path.join(p,'index.html')))||cands[0];
 const dst=path.join(__dirname,'..','www');
 if(!fs.existsSync(path.join(src,'index.html'))){console.error('index.html introuvable dans',src);process.exit(1);}
 fs.rmSync(dst,{recursive:true,force:true});
-fs.cpSync(src,dst,{recursive:true,filter:p=>!/^s([\\/]|$)/.test(path.relative(src,p))&&!/sw\.js$/.test(p)&&!/data[\\/]pack\.json$/.test(p)});   /* pas de pages de partage ni de service worker dans l'app native */
+fs.cpSync(src,dst,{recursive:true,filter:p=>!/^s([\\/]|$)/.test(path.relative(src,p))&&!/sw\.js$/.test(p)&&!/data[\\/]pack\.json$/.test(p)&&!/widget[\\/].*\.jpg$/.test(p)});   /* pas de pages de partage ni de service worker dans l'app native */
 /* configuration publique de la version native (clés RevenueCat / Supabase / Google : publiques par conception) */
 const cfg=JSON.parse(fs.readFileSync(path.join(__dirname,'..','native.config.json'),'utf8'));
 const idx=path.join(dst,'index.html');let html=fs.readFileSync(idx,'utf8');

@@ -14,6 +14,18 @@
     var F=OPSIS.plugin('Filesystem');if(!F)return go();
     return toB64(f).then(function(b){return F.writeFile({path:'share/'+Date.now()+'-'+safe(f.name),data:b,directory:'CACHE',recursive:true});}).then(function(r){return go(r.uri);});
   };
+  /* widget : opsis://histoire/ID ou opsis://jour ouvre l'histoire, que l'app soit ouverte, en arrière-plan ou fermée */
+  (function(){
+    var A=OPSIS.plugin('App'),last='',at=0;if(!A)return;
+    function go(u){u=String(u||'');if(u.indexOf('opsis://')!==0)return;
+      var now=Date.now();if(u===last&&now-at<4000)return;last=u;at=now;   /* le même toucher peut être annoncé deux fois au lancement */
+      var m=/^opsis:\/\/histoire\/([\w-]+)/.exec(u),run=function(){try{OPSIS.ui.openStory(m?m[1]:null);}catch(e){}};
+      if(OPSIS.data&&OPSIS.ui)run();else OPSIS.on('ready',run);}
+    if(A.addListener)A.addListener('appUrlOpen',function(e){go(e&&e.url);});
+    /* une seule fois par lancement : un simple rechargement de la page ne doit pas rouvrir l'histoire */
+    var done=false;try{done=!!sessionStorage.getItem('opsis.launchurl');sessionStorage.setItem('opsis.launchurl','1');}catch(e){}
+    if(!done&&A.getLaunchUrl)A.getLaunchUrl().then(function(r){go(r&&r.url);}).catch(function(){});
+  })();
   /* liens externes et mailto */
   var wo=window.open;
   window.open=function(u){u=String(u||'');

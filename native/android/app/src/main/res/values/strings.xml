@@ -4,4 +4,6 @@
     <string name="title_activity_main">OPSIS</string>
     <string name="package_name">com.strawberryproduction.opsis</string>
     <string name="custom_url_scheme">com.strawberryproduction.opsis</string>
+    <string name="widget_nom">Histoire du jour</string>
+    <string name="widget_description">L\'histoire vraie du jour. Touchez pour la lire.</string>
 </resources>

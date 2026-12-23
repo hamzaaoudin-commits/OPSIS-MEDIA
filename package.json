@@ -5,7 +5,7 @@
   "description": "OPSIS — The world is made of stories",
   "scripts": {
     "build": "node tools/build.js",
-    "pack": "node tools/pack.js",
+    "pack": "node tools/pack.js && node tools/widget.js",
     "dev": "node tools/build.js && node tools/dev-server.js",
     "test": "node tools/build.js && node tests/e2e.js",
     "seed": "node tools/seed.js"
