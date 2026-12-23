@@ -42,6 +42,7 @@ function page(inlineData,extra){
 /* 1) autonome */
 const c=JSON.parse(content);c.COVERS=JSON.parse(covers);
 c.TH=c.TH||{}; Object.assign(c.TH,{pn28:'science',ce06:'science',sv29:'science',es21:'histoire',di23:'histoire',sv16:'histoire',sv30:'histoire',es11:'histoire',es13:'histoire',es14:'histoire',es15:'histoire',es16:'histoire',es17:'histoire',es18:'histoire',es29:'histoire',es30:'histoire',pr22:'crimes',lc02:'marques',lc03:'marques',lc05:'marques',lc06:'marques',lc07:'marques',lc14:'marques',lc16:'marques'});
+let packData='';
 (function applyOverlays(c){
   /* même ordre et mêmes règles que loadSnapshot (src/runtime/10_content.js) */
   const find=(id,fn)=>{for(const k of Object.keys(c.D||{})){const a=c.D[k]||[];for(let i=0;i<a.length;i++)if(a[i]&&a[i].id===id){fn(a[i]);return true;}}return false;};
@@ -70,6 +71,7 @@ c.TH=c.TH||{}; Object.assign(c.TH,{pn28:'science',ce06:'science',sv29:'science',
       if(Array.isArray(it.body)){tg.body=it.body;if(por||tg.words!=null)tg.words=it.body.join(' ').split(/\s+/).filter(Boolean).length;}
       if(it.src){if(por&&c.BSRC)c.BSRC[por.name]=it.src;else tg.src=it.src;}});
     c.FMT=Object.assign(c.FMT||{},long15.FMT||{});}
+  packData=JSON.stringify(c);   /* paquet de textes pour l'app native : tout sauf le flux, lu à part */
   /* flux de publication (data/feed.json) : mêmes règles que applyRows, appliqué après les extensions */
   try{const rows=(JSON.parse(rd('data/feed.json')).rows||[]).filter(r=>r&&r.id&&r.data&&r.series&&(!r.published_at||r.published_at<=new Date().toISOString()));
     const pos={};
@@ -84,6 +86,17 @@ fs.mkdirSync(path.join(root,'app/fonts'),{recursive:true});fs.readdirSync(path.j
 wr('app/data/content.json',content);
 wr('app/data/covers.json',covers);
 OVL.forEach((n,i)=>{if(ovl[i])wr('app/data/'+n,JSON.stringify(ovl[i]));});
+/* mise à jour des textes dans l'app native : pack.json + version.json (t ne change que si le contenu change) */
+(function(){
+  const p=JSON.parse(packData);delete p.COVERS;
+  try{const x=JSON.parse(rd('data/pack_txt.json'));p.TXT=x.TXT;p.SYN=x.SYN;}catch(e){}
+  const h=x=>crypto.createHash('sha1').update(x).digest('hex').slice(0,12);
+  const v=h(JSON.stringify(p)+covers),cv=h(covers);
+  let n=0;Object.keys(p.D).forEach(k=>{n+=(p.D[k]||[]).filter(s=>s&&s.id&&Array.isArray(s.body)&&s.body.length).length;});n+=(p.BOOK.portraits||[]).length;
+  let old={};try{old=JSON.parse(rd('data/version.json'));}catch(e){}
+  const m={schema:1,t:old.v===v?old.t:Math.max(Date.now(),(old.t||0)+1),v,covers:cv,n};p.v=v;
+  wr('data/version.json',JSON.stringify(m));wr('app/data/version.json',JSON.stringify(m));wr('app/data/pack.json',JSON.stringify(p));
+})();
 let feed='{"rows":[]}';try{feed=rd('data/feed.json');JSON.parse(feed);}catch(e){feed='{"rows":[]}';}
 wr('app/data/feed.json',feed);   /* histoires publiées après l'instantané : voir tools/publish.js */
 wr('app/manifest.webmanifest',JSON.stringify({name:'OPSIS',short_name:'OPSIS',description:'The world is made of stories.',start_url:'./',scope:'./',display:'standalone',orientation:'portrait',background_color:'#09090A',theme_color:'#09090A',lang:'fr',shortcuts:[{name:"L'histoire du jour",short_name:'Du jour',url:'./?go=jour'},{name:'Une histoire au hasard',short_name:'Au hasard',url:'./?go=hasard'}],icons:[{src:'icons/icon-192.png',sizes:'192x192',type:'image/png',purpose:'any maskable'},{src:'icons/icon-512.png',sizes:'512x512',type:'image/png',purpose:'any maskable'}]},null,2));

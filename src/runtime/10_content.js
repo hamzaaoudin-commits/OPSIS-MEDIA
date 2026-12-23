@@ -15,8 +15,58 @@ OPSIS.api=function(path,opts){
   });
 };
 
+/* ---------- mise à jour des textes sans mise à jour de l'app (version native) ----------
+   Le site publie data/version.json {schema,t,v,covers,n} et data/pack.json (toutes les histoires, déjà fusionnées).
+   À l'ouverture : dernier paquet reçu s'il est plus récent que celui de l'app, sinon contenu embarqué. Jamais d'attente réseau.
+   En arrière-plan : si la version du site est plus récente, on la télécharge, on la vérifie et on la garde pour l'ouverture suivante. */
+var PACK={schema:1,active:null,t:0,covers:'',ready:false,last:0,hiddenAt:0};
+OPSIS.pack=PACK;
+function jget(u,o){return fetch(u,o).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status+' '+u);return r.json();});}
+function packCount(d){var n=0;Object.keys(d&&d.D||{}).forEach(function(k){n+=(d.D[k]||[]).filter(function(s){return s&&s.id&&Array.isArray(s.body)&&s.body.length;}).length;});return n+((d&&d.BOOK&&d.BOOK.portraits)||[]).length;}
+function packOpen(){
+  if(!CFG.packUrl||document.getElementById('opsis-data'))return Promise.resolve();
+  /* garde-fou : un paquet qui a empêché l'app de démarrer n'est pas réessayé */
+  var tried=OPSIS.kv.get('opsis.packtry');
+  if(tried){OPSIS.kv.set('opsis.packbad',tried);OPSIS.kv.del('opsis.packtry');}
+  return jget((CFG.dataUrl||'data/')+'version.json').catch(function(){return {t:0,covers:''};}).then(function(emb){
+    PACK.emb=PACK.t=emb.t||0;PACK.v=emb.v||'';PACK.covers=emb.covers||'';
+    return OPSIS.idb.get('pack').then(function(p){
+      if(!p||p.schema!==PACK.schema||!(p.t>PACK.t)||!p.data||!p.data.COVERS||OPSIS.kv.get('opsis.packbad')===p.v)return;
+      OPSIS.kv.set('opsis.packtry',p.v);
+      PACK.active=p.data;PACK.t=p.t;PACK.v=p.v;PACK.covers=p.covers;
+    });
+  }).catch(function(){});
+}
+function packCheck(){
+  if(!CFG.packUrl||PACK.busy||PACK.ready||!OPSIS.data)return Promise.resolve(false);
+  PACK.busy=true;PACK.last=OPSIS.now();
+  var base=CFG.packUrl;
+  return jget(base+'version.json',{cache:'no-store'}).then(function(m){
+    if(!m||m.schema!==PACK.schema||!(m.t>PACK.t)||m.v===PACK.v||OPSIS.kv.get('opsis.packbad')===m.v)return false;
+    return Promise.all([jget(base+'pack.json?v='+m.v),m.covers===PACK.covers?OPSIS.data.COVERS:jget(base+'covers.json?v='+m.covers)]).then(function(r){
+      var d=r[0];
+      if(!d||d.v!==m.v||packCount(d)!==m.n||!r[1]||!Object.keys(r[1]).length)throw new Error('paquet incomplet');
+      d.COVERS=r[1];
+      return OPSIS.idb.set('pack',{schema:m.schema,t:m.t,v:m.v,covers:m.covers,data:d}).then(function(ok){PACK.ready=!!ok;return PACK.ready;});
+    });
+  }).catch(function(){return false;}).then(function(x){PACK.busy=false;return x;});
+}
+PACK.check=packCheck;
+if(CFG.packUrl){
+  OPSIS.on('ready',function(){OPSIS.kv.del('opsis.packtry');setTimeout(packCheck,3000);});
+  /* l'app reste souvent ouverte en arrière-plan : au retour, on revérifie, et on recharge si l'accueil est affiché */
+  document.addEventListener('visibilitychange',function(){
+    var now=OPSIS.now();
+    if(document.hidden){PACK.hiddenAt=now;return;}
+    var away=PACK.hiddenAt?now-PACK.hiddenAt:0,newDay=PACK.hiddenAt&&OPSIS.day(PACK.hiddenAt)!==OPSIS.day(now);
+    if((newDay||(PACK.ready&&away>600000))&&OPSIS.idle&&OPSIS.idle()){location.reload();return;}
+    if(now-PACK.last>3600000)packCheck();
+  });
+}
+
 /* instantané embarqué : balise JSON (app autonome) ou fichiers data/*.json */
 function loadSnapshot(){
+  if(PACK.active)return Promise.resolve(PACK.active);
   var el=document.getElementById('opsis-data');
   var base=(CFG.dataUrl||'data/');
   var core=el?Promise.resolve(JSON.parse(el.textContent)):Promise.all([fetch(base+'content.json'),fetch(base+'covers.json')]).then(function(r){
@@ -187,9 +237,8 @@ function loadFeed(DATA){
   var url=CFG.feedUrl||'data/feed.json';
   var get=function(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('feed');return r.json();});};
   /* 1) flux en ligne (copie gardée sur l'appareil) ; 2) sinon dernière copie gardée ; 3) sinon copie embarquée dans l'app, sans écraser la précédente */
-  return OPSIS.timeout(get(url),CFG.contentTimeoutMs||2500).then(function(j){
-    var rows=(j&&j.rows)||[];OPSIS.idb.set('feed',{builtAt:DATA.builtAt,rows:rows});return rows;
-  },function(){return OPSIS.idb.get('feed').then(function(c){return c&&c.builtAt===DATA.builtAt?c.rows:null;}).catch(function(){return null;}).then(function(rows){
+  /* la copie est gardée même si la réponse arrive après le délai ; dans l'app native elle reste valable tant qu'elle est plus récente que l'app installée */
+  return OPSIS.timeout(get(url).then(function(j){var rows=(j&&j.rows)||[];OPSIS.idb.set('feed',{builtAt:DATA.builtAt,at:OPSIS.now(),rows:rows});return rows;}),CFG.contentTimeoutMs||2500).then(function(rows){return rows;},function(){return OPSIS.idb.get('feed').then(function(c){return c&&(CFG.packUrl?c.at>(PACK.emb||0):c.builtAt===DATA.builtAt)?c.rows:null;}).catch(function(){return null;}).then(function(rows){
     if(rows)return rows;
     if(url==='data/feed.json')return [];
     return get('data/feed.json').then(function(j){return (j&&j.rows)||[];}).catch(function(){return [];});
@@ -201,7 +250,7 @@ function loadFeed(DATA){
   });
 }
 OPSIS.loadContent=function(){
-  return loadSnapshot().then(function(DATA){
+  return packOpen().then(loadSnapshot).then(function(DATA){
     DATA._pos={};DATA.builtAt=DATA.builtAt||'2000-01-01T00:00:00Z';DATA.meta=DATA.meta||{};
     DATA.source='snapshot';
     return loadFeed(DATA);

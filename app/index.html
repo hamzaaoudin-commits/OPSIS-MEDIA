@@ -1178,6 +1178,7 @@ Object.assign(SYNOPSIS_OVERRIDES,{"ld21":"Le 3 avril 1968, Martin Luther King ar
 /* Ajustements de longueur — plafond 70 mots */
 Object.assign(SYNOPSIS_OVERRIDES,{"es13":"Lorsque l'Union soviétique réussit son premier essai atomique, les États-Unis cherchent ceux qui ont pu livrer leurs secrets. Julius et Ethel Rosenberg sont arrêtés dans un climat de peur et de guerre froide. Le témoignage décisif vient du frère d'Ethel, qui coopère avec la justice. Leur procès divise le pays : espionnage, politique et peine capitale s'entremêlent.","es18":"Robert Hanssen travaille au FBI et connaît les méthodes utilisées pour traquer les espions. Pendant plus de vingt ans, il transmet des secrets américains à Moscou par des dépôts clandestins. Quand l'enquête commence, une première piste mène vers un innocent. Pour le démasquer, les autorités doivent comprendre comment un homme chargé de protéger les secrets a pu vivre si longtemps au cœur du système.","es30":"Igor Gouzenko quitte l'ambassade soviétique d'Ottawa avec des documents cachés sous ses vêtements. Il veut révéler un réseau d'espionnage que le Canada ignore encore. Mais les autorités ne savent pas quoi faire de ce jeune chiffreur, ni s'il dit vrai. Son geste, en septembre 1945, va contribuer à faire basculer l'alliance de guerre dans la méfiance de la guerre froide.","ex17":"Trois explorateurs australiens reviennent épuisés à Cooper Creek après des mois dans l'intérieur du continent. Ils comptent retrouver leurs compagnons et des provisions sous un arbre marqué d'un message. Mais ils arrivent quelques heures trop tard : le camp vient d'être abandonné. La nourriture est proche, mais ceux qui auraient pu les sauver ont déjà repris la route.","di21":"Deux garçons disparaissent de la Tour de Londres en 1483. L'aîné est le roi Édouard V ; le cadet est son frère Richard. On les voit d'abord dans les jardins, puis plus du tout. Leur disparition permet à leur oncle de prendre la couronne, mais aucun document ne révèle avec certitude leur sort. Cinq siècles plus tard, l'énigme demeure.","tm07":"Werner Herzog veut filmer un rêve impossible : faire franchir une colline amazonienne à un véritable bateau à vapeur. Pour Fitzcarraldo, il refuse le modèle réduit et entreprend de déplacer un navire au milieu de la forêt. Le tournage devient une aventure démesurée, avec des tensions et des récits parfois contradictoires. Derrière l'image mythique, il y a aussi les hommes qui l'ont rendue possible.","lc06":"Universal estime que Donkey Kong ressemble trop à King Kong et réclame une part des revenus de Nintendo. L'affaire semble perdue face à un grand studio hollywoodien. Mais un avocat de la côte Est découvre un précédent juridique que le studio préférerait oublier. En défendant un jeu encore jeune, il va contribuer à définir les frontières du droit d'auteur.","sc03":"Alfred Wegener affirme que les continents se déplacent, à une époque où la plupart des géologues jugent cette idée absurde. Il rassemble des indices géologiques et fossiles, mais ne parvient pas à convaincre ses pairs. En 1930, il repart au Groenland pour une nouvelle expédition. Il ne verra pas sa théorie devenir l'un des fondements de la géologie moderne.","sc12":"Lise Meitner fuit l'Allemagne nazie en 1938, mais suit les recherches de ses anciens collègues à Berlin. Quand Otto Hahn lui annonce des résultats incompréhensibles sur l'uranium, elle comprend avec Otto Frisch qu'un noyau atomique peut se scinder. Cette interprétation donnera son nom à la fission nucléaire. Le Nobel ira pourtant à Hahn seul.","sc13":"Fritz Haber contribue à produire de l'ammoniac à partir de l'azote de l'air, permettant la fabrication d'engrais à grande échelle. Quelques années plus tard, il met son expertise au service de l'armée allemande et joue un rôle central dans le développement des armes chimiques. Son parcours concentre une contradiction : une découverte qui nourrit des millions de personnes, puis une technologie qui en menace d'autres.","pe01":"Charles Ponzi promet aux habitants de Boston un rendement irrésistible : 50 % en quarante-cinq jours. Il affirme profiter d'une différence de prix sur des coupons postaux. Les premiers investisseurs sont payés, les rumeurs circulent et des milliers de personnes lui confient leurs économies. Mais l'argent dépend des nouveaux arrivants, pas d'un commerce rentable. La mécanique ne peut pas durer.","sp09":"Jim Thorpe domine les Jeux olympiques de Stockholm en 1912 et remporte le pentathlon et le décathlon. Quelques mois plus tard, on découvre qu'il a joué au baseball rémunéré. Le Comité olympique lui retire ses médailles au nom de l'amateurisme. Il faudra des décennies pour réhabiliter son nom. L'un des plus grands athlètes de son époque aura longtemps dû réclamer ce qu'il avait gagné.","vh01":"Au large d'Hawaï, un jeune homme fait du paddle avec son père lorsqu'un choc secoue sa planche. Il croit d'abord à un animal inoffensif. C'est une attaque de requin : il perd une jambe et doit réapprendre à vivre avec un corps transformé. Un an plus tard, il retourne dans la même eau. Son histoire raconte autant la reconstruction que l'accident."});
 
+if(DATA.SYN)Object.assign(SYNOPSIS_OVERRIDES,DATA.SYN);/* résumés reçus avec le paquet de textes */
 Object.keys(SYNOPSIS_OVERRIDES).forEach(function(id){Object.keys(DATA.D||{}).forEach(function(k){var a=DATA.D[k]||[];for(var i=0;i<a.length;i++){if(a[i]&&a[i].id===id){a[i].sub=SYNOPSIS_OVERRIDES[id];return;}}});});
 (function(){var L=DATA.DLEN||{};Object.keys(L).forEach(function(k){var a=DATA.D[k],o=[],i;if(!a)return;a.forEach(function(e){o[e._i]=e;});for(i=0;i<L[k];i++)if(!o[i])o[i]={id:'_x',name:'',sub:'',body:[]};DATA.D[k]=o;});})();
 function vn(D,k){var c=0;for(var j=0;j<=k;j++)if(!GONE[D[j].id])c++;return c;}
@@ -2258,7 +2259,7 @@ function finNote(id){var f=FIN[id];if(!f||!f.n)return '';
   var h='';
   order.forEach(function(lab,k){var li=by[lab];
     h+='<div class="nts"><button class="ntb" data-nt aria-expanded="false"><span>'+esc(lab)+'</span><em>'+li.length+'</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><ul>'+li.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul></div>';});
-  return h?'<div class="srcn"><h4>Note éditoriale</h4><div class="srcc nte">'+h+'</div></div>':'';}/* durée affichée = durée réelle du texte (230 mots/min), pour chaque histoire */Object.keys(STORIES).forEach(function(k){var s=STORIES[k];if(!s||!Array.isArray(s.body)||s.eps)return;var w=0;s.body.forEach(function(x){if(x&&x[0]!=='#'&&x[0]!=='@'&&x[0]!=='!')w+=x.split(/\s+/).filter(Boolean).length;});FMT[k]=Math.max(1,Math.round(w/230));});Object.keys(FMT).forEach(function(k){if(STORIES[k]){STORIES[k].min=FMT[k];STORIES[k].fmt=FMT[k];}});
+  return h?'<div class="srcn"><h4>Note éditoriale</h4><div class="srcc nte">'+h+'</div></div>':'';}/* textes reçus avec le paquet : ils priment sur ceux écrits dans le code */if(DATA.TXT)Object.keys(DATA.TXT).forEach(function(k){var s=STORIES[k],x=DATA.TXT[k];if(!s||!x)return;if(Array.isArray(x.b))s.body=x.b;if(x.t)s.title=x.t;});/* durée affichée = durée réelle du texte (230 mots/min), pour chaque histoire */Object.keys(STORIES).forEach(function(k){var s=STORIES[k];if(!s||!Array.isArray(s.body)||s.eps)return;var w=0;s.body.forEach(function(x){if(x&&x[0]!=='#'&&x[0]!=='@'&&x[0]!=='!')w+=x.split(/\s+/).filter(Boolean).length;});FMT[k]=Math.max(1,Math.round(w/230));});Object.keys(FMT).forEach(function(k){if(STORIES[k]){STORIES[k].min=FMT[k];STORIES[k].fmt=FMT[k];}});
 function minOf(id,arr){return FMT[id]||lenMin(arr);}
 /* ---- Histoires du jour : publiées depuis la base, sans mise à jour de l'application ---- */
 var DJIDS=[];
@@ -2277,7 +2278,7 @@ var DJIDS=[];
    ÉTAT (en mémoire)
    ===================================================================== */
 var S={len:3,mode:'scroll',bpage:{},tab:'home',read:{},saved:{},follow:{},minutes:0,fs:19,notif:true,hour:'7 h',filter:-1,stack:[],rate:{},prog:{},x:{},theme:'dark',font:'serif',lh:'n',mg:'n',al:'l',cw:'m',auto:false,warm:0,hideRead:false,lang:'fr',focus:false,speed:1,nNew:true,nResume:false,stats:true};
-OPSIS.hydrate(S);S.x=S.x||{};S.focus=true;/* mode sans distraction : seul mode de lecture */if(S.x.prefs&&(S.x.thv||0)<3){var np=[],v0=S.x.thv||0;S.x.prefs.forEach(function(i){var j=i;if(v0<2)j=j>4?j-1:j===4?3:j;/* « Une vie » fusionné dans Personnes */if(j===4||j===5)return;/* « Le jour qui a tout changé » et « Une date, une histoire » deviennent des collections */j=j>5?j-2:j;if(np.indexOf(j)<0)np.push(j);});S.x.prefs=np;}S.x.thv=3;if(!S.x.focusDef){S.x.focusDef=1;S.focus=true;}OPSIS.stories=function(){return STORIES;};OPSIS.art=art;OPSIS.ui={lists:function(){var f=function(a){return a.map(function(x){return {k:x.k,n:x.n,d:x.d||'',ids:x.ids.slice()};});};return {paths:f(PATHS),cols:f(COLLS)};},amb:function(){return {AMB:AMB,start:ambStart,stop:ambStop};},badgeCelebrate:function(i){badgeCelebrate(BADGES[i]);},vis:vis,openSettings:openSettings,renderSettings:renderSettings,toast:toast,renderMain:renderMain,rec:function(){try{return recs(1).ids[0]||null;}catch(e){return null;}},openStory:function(id){if(!id||!vis(id))id=this.daily();var t=S.stack[S.stack.length-1];if(t&&t.type==='read'&&t.id===id)return;push({type:'read',id:id});}};
+OPSIS.idle=function(){return !S.stack.length;};OPSIS.hydrate(S);S.x=S.x||{};S.focus=true;/* mode sans distraction : seul mode de lecture */if(S.x.prefs&&(S.x.thv||0)<3){var np=[],v0=S.x.thv||0;S.x.prefs.forEach(function(i){var j=i;if(v0<2)j=j>4?j-1:j===4?3:j;/* « Une vie » fusionné dans Personnes */if(j===4||j===5)return;/* « Le jour qui a tout changé » et « Une date, une histoire » deviennent des collections */j=j>5?j-2:j;if(np.indexOf(j)<0)np.push(j);});S.x.prefs=np;}S.x.thv=3;if(!S.x.focusDef){S.x.focusDef=1;S.focus=true;}OPSIS.stories=function(){return STORIES;};OPSIS.art=art;OPSIS.ui={lists:function(){var f=function(a){return a.map(function(x){return {k:x.k,n:x.n,d:x.d||'',ids:x.ids.slice()};});};return {paths:f(PATHS),cols:f(COLLS)};},amb:function(){return {AMB:AMB,start:ambStart,stop:ambStop};},badgeCelebrate:function(i){badgeCelebrate(BADGES[i]);},vis:vis,openSettings:openSettings,renderSettings:renderSettings,toast:toast,renderMain:renderMain,rec:function(){try{return recs(1).ids[0]||null;}catch(e){return null;}},openStory:function(id){if(!id||!vis(id))id=this.daily();var t=S.stack[S.stack.length-1];if(t&&t.type==='read'&&t.id===id)return;push({type:'read',id:id});}};
 var main=document.getElementById('main'),layer=document.getElementById('layer'),lv=document.getElementById('layerview');
 /* ---------- le logo : un diaphragme à six lamelles, une pupille rouge, et c'est le O d'OPSIS ----------
    open : 0 = fermé, 1 = ouvert (au-delà, les lamelles s'effacent) ; pupil : taille de la pupille ;
@@ -5405,8 +5406,58 @@ OPSIS.api=function(path,opts){
   });
 };
 
+/* ---------- mise à jour des textes sans mise à jour de l'app (version native) ----------
+   Le site publie data/version.json {schema,t,v,covers,n} et data/pack.json (toutes les histoires, déjà fusionnées).
+   À l'ouverture : dernier paquet reçu s'il est plus récent que celui de l'app, sinon contenu embarqué. Jamais d'attente réseau.
+   En arrière-plan : si la version du site est plus récente, on la télécharge, on la vérifie et on la garde pour l'ouverture suivante. */
+var PACK={schema:1,active:null,t:0,covers:'',ready:false,last:0,hiddenAt:0};
+OPSIS.pack=PACK;
+function jget(u,o){return fetch(u,o).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status+' '+u);return r.json();});}
+function packCount(d){var n=0;Object.keys(d&&d.D||{}).forEach(function(k){n+=(d.D[k]||[]).filter(function(s){return s&&s.id&&Array.isArray(s.body)&&s.body.length;}).length;});return n+((d&&d.BOOK&&d.BOOK.portraits)||[]).length;}
+function packOpen(){
+  if(!CFG.packUrl||document.getElementById('opsis-data'))return Promise.resolve();
+  /* garde-fou : un paquet qui a empêché l'app de démarrer n'est pas réessayé */
+  var tried=OPSIS.kv.get('opsis.packtry');
+  if(tried){OPSIS.kv.set('opsis.packbad',tried);OPSIS.kv.del('opsis.packtry');}
+  return jget((CFG.dataUrl||'data/')+'version.json').catch(function(){return {t:0,covers:''};}).then(function(emb){
+    PACK.emb=PACK.t=emb.t||0;PACK.v=emb.v||'';PACK.covers=emb.covers||'';
+    return OPSIS.idb.get('pack').then(function(p){
+      if(!p||p.schema!==PACK.schema||!(p.t>PACK.t)||!p.data||!p.data.COVERS||OPSIS.kv.get('opsis.packbad')===p.v)return;
+      OPSIS.kv.set('opsis.packtry',p.v);
+      PACK.active=p.data;PACK.t=p.t;PACK.v=p.v;PACK.covers=p.covers;
+    });
+  }).catch(function(){});
+}
+function packCheck(){
+  if(!CFG.packUrl||PACK.busy||PACK.ready||!OPSIS.data)return Promise.resolve(false);
+  PACK.busy=true;PACK.last=OPSIS.now();
+  var base=CFG.packUrl;
+  return jget(base+'version.json',{cache:'no-store'}).then(function(m){
+    if(!m||m.schema!==PACK.schema||!(m.t>PACK.t)||m.v===PACK.v||OPSIS.kv.get('opsis.packbad')===m.v)return false;
+    return Promise.all([jget(base+'pack.json?v='+m.v),m.covers===PACK.covers?OPSIS.data.COVERS:jget(base+'covers.json?v='+m.covers)]).then(function(r){
+      var d=r[0];
+      if(!d||d.v!==m.v||packCount(d)!==m.n||!r[1]||!Object.keys(r[1]).length)throw new Error('paquet incomplet');
+      d.COVERS=r[1];
+      return OPSIS.idb.set('pack',{schema:m.schema,t:m.t,v:m.v,covers:m.covers,data:d}).then(function(ok){PACK.ready=!!ok;return PACK.ready;});
+    });
+  }).catch(function(){return false;}).then(function(x){PACK.busy=false;return x;});
+}
+PACK.check=packCheck;
+if(CFG.packUrl){
+  OPSIS.on('ready',function(){OPSIS.kv.del('opsis.packtry');setTimeout(packCheck,3000);});
+  /* l'app reste souvent ouverte en arrière-plan : au retour, on revérifie, et on recharge si l'accueil est affiché */
+  document.addEventListener('visibilitychange',function(){
+    var now=OPSIS.now();
+    if(document.hidden){PACK.hiddenAt=now;return;}
+    var away=PACK.hiddenAt?now-PACK.hiddenAt:0,newDay=PACK.hiddenAt&&OPSIS.day(PACK.hiddenAt)!==OPSIS.day(now);
+    if((newDay||(PACK.ready&&away>600000))&&OPSIS.idle&&OPSIS.idle()){location.reload();return;}
+    if(now-PACK.last>3600000)packCheck();
+  });
+}
+
 /* instantané embarqué : balise JSON (app autonome) ou fichiers data/*.json */
 function loadSnapshot(){
+  if(PACK.active)return Promise.resolve(PACK.active);
   var el=document.getElementById('opsis-data');
   var base=(CFG.dataUrl||'data/');
   var core=el?Promise.resolve(JSON.parse(el.textContent)):Promise.all([fetch(base+'content.json'),fetch(base+'covers.json')]).then(function(r){
@@ -5577,9 +5628,8 @@ function loadFeed(DATA){
   var url=CFG.feedUrl||'data/feed.json';
   var get=function(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('feed');return r.json();});};
   /* 1) flux en ligne (copie gardée sur l'appareil) ; 2) sinon dernière copie gardée ; 3) sinon copie embarquée dans l'app, sans écraser la précédente */
-  return OPSIS.timeout(get(url),CFG.contentTimeoutMs||2500).then(function(j){
-    var rows=(j&&j.rows)||[];OPSIS.idb.set('feed',{builtAt:DATA.builtAt,rows:rows});return rows;
-  },function(){return OPSIS.idb.get('feed').then(function(c){return c&&c.builtAt===DATA.builtAt?c.rows:null;}).catch(function(){return null;}).then(function(rows){
+  /* la copie est gardée même si la réponse arrive après le délai ; dans l'app native elle reste valable tant qu'elle est plus récente que l'app installée */
+  return OPSIS.timeout(get(url).then(function(j){var rows=(j&&j.rows)||[];OPSIS.idb.set('feed',{builtAt:DATA.builtAt,at:OPSIS.now(),rows:rows});return rows;}),CFG.contentTimeoutMs||2500).then(function(rows){return rows;},function(){return OPSIS.idb.get('feed').then(function(c){return c&&(CFG.packUrl?c.at>(PACK.emb||0):c.builtAt===DATA.builtAt)?c.rows:null;}).catch(function(){return null;}).then(function(rows){
     if(rows)return rows;
     if(url==='data/feed.json')return [];
     return get('data/feed.json').then(function(j){return (j&&j.rows)||[];}).catch(function(){return [];});
@@ -5591,7 +5641,7 @@ function loadFeed(DATA){
   });
 }
 OPSIS.loadContent=function(){
-  return loadSnapshot().then(function(DATA){
+  return packOpen().then(loadSnapshot).then(function(DATA){
     DATA._pos={};DATA.builtAt=DATA.builtAt||'2000-01-01T00:00:00Z';DATA.meta=DATA.meta||{};
     DATA.source='snapshot';
     return loadFeed(DATA);
