@@ -41,6 +41,21 @@ notif.plan=function(S,DATA,STORIES,nowMs){
   }
   return out;
 };
+/* récap du mois : le 1er, une seule notification, seulement s'il y a eu des lectures le mois précédent et que le récap n'a pas déjà été ouvert.
+   À 18 h, ou à midi si l'histoire du jour est réglée l'après-midi : jamais deux notifications en même temps. */
+var MOIS=['de janvier','de février','de mars','d\'avril','de mai','de juin','de juillet','d\'août','de septembre','d\'octobre','de novembre','de décembre'];
+notif.recap=function(S,nowMs){
+  if(!S.notif||S.nRecap===false||!OPSIS.ui||!OPSIS.ui.recapReads)return [];
+  var now=nowMs==null?OPSIS.now():nowMs,d=new Date(now),h=notif.hourOf(S)>=15?12:18,out=[];
+  for(var i=0;i<2;i++){   /* i=0 : le 1er de ce mois-ci s'il n'est pas passé ; i=1 : le 1er du mois prochain */
+    var at=new Date(d.getFullYear(),d.getMonth()+i,1,h,0,0),day=OPSIS.day(at.getTime());
+    if(at.getTime()<=now||day<notif.launch())continue;
+    var ym=OPSIS.dayAdd(day,-1).slice(0,7);
+    if((S.x||{}).wrSeen===ym||!OPSIS.ui.recapReads(ym))continue;
+    out.push({id:BASE_ID+20+i,at:at,day:day,title:'Votre récap '+MOIS[+ym.slice(5)-1]+' est prêt',body:'Vos histoires, vos thèmes et votre top du mois.',sid:null,recap:ym});
+  }
+  return out;
+};
 notif.permission=function(){
   var p=notif.plugin();
   if(p)return p.checkPermissions().then(function(r){return r.display==='granted'?true:p.requestPermissions().then(function(q){return q.display==='granted';});}).catch(function(){return false;});
@@ -52,20 +67,20 @@ notif.permission=function(){
 notif.reschedule=function(){
   var S=OPSIS.store.S,DATA=OPSIS.data,STORIES=OPSIS.stories&&OPSIS.stories();
   if(!S||!DATA||!STORIES)return Promise.resolve([]);
-  var p=notif.plugin(),plan=notif.plan(S,DATA,STORIES);
+  var p=notif.plugin(),plan=notif.plan(S,DATA,STORIES).concat(notif.recap(S)).sort(function(a,b){return a.at-b.at;});
   notif.last=plan;
   clearTimeout(notif.timer);
   if(p){
     var cancel=[];for(var i=0;i<30;i++)cancel.push({id:BASE_ID+i});
     return p.cancel({notifications:cancel}).catch(function(){}).then(function(){
       if(!plan.length)return plan;
-      return p.schedule({notifications:plan.map(function(n){return {id:n.id,title:n.title,body:n.body,schedule:{at:n.at,allowWhileIdle:true},extra:{day:n.day,sid:n.sid||''}};})}).then(function(){return plan;});
+      return p.schedule({notifications:plan.map(function(n){return {id:n.id,title:n.title,body:n.body,schedule:{at:n.at,allowWhileIdle:true},extra:{day:n.day,sid:n.sid||'',recap:n.recap||''}};})}).then(function(){return plan;});
     }).catch(function(){return plan;});
   }
   /* web : rappel tant que la page est ouverte */
   if(plan.length&&typeof Notification!=='undefined'&&Notification.permission==='granted'){
     var wait=plan[0].at.getTime()-OPSIS.now();
-    if(wait>0&&wait<2147483000)notif.timer=setTimeout(function(){try{var nt=new Notification(plan[0].title,{body:plan[0].body,icon:'favicon-192.png'});if(plan[0].sid)nt.onclick=function(){try{window.focus();OPSIS.ui.openStory(plan[0].sid);}catch(e){}};}catch(e){}notif.reschedule();},wait);
+    if(wait>0&&wait<2147483000)notif.timer=setTimeout(function(){try{var nt=new Notification(plan[0].title,{body:plan[0].body,icon:'favicon-192.png'});if(plan[0].recap)nt.onclick=function(){try{window.focus();OPSIS.ui.openRecap(plan[0].recap);}catch(e){}};else if(plan[0].sid)nt.onclick=function(){try{window.focus();OPSIS.ui.openStory(plan[0].sid);}catch(e){}};}catch(e){}notif.reschedule();},wait);
   }
   return Promise.resolve(plan);
 };
@@ -84,8 +99,11 @@ OPSIS.on('changed',function(f){
 });
 OPSIS.on('hydrated',function(S){lastOn=!!S.notif;lastRead=Object.keys(S.read||{}).length;setTimeout(notif.reschedule,1500);});
 OPSIS.on('merged',function(){notif.reschedule();});
-/* toucher la notification (natif) ouvre directement l'histoire */
-(function(){var p=notif.plugin();if(p&&p.addListener)p.addListener('localNotificationActionPerformed',function(a){try{var x=a&&a.notification&&a.notification.extra;OPSIS.ui.openStory(x&&x.sid||null);}catch(e){}});})();
+/* toucher la notification (natif) ouvre directement l'histoire, ou le récap */
+(function(){var p=notif.plugin();if(p&&p.addListener)p.addListener('localNotificationActionPerformed',function(a){
+  var x=a&&a.notification&&a.notification.extra||{},go=function(){try{if(x.recap)OPSIS.ui.openRecap(x.recap);else OPSIS.ui.openStory(x.sid||null);}catch(e){}};
+  if(OPSIS.data&&OPSIS.ui)go();else OPSIS.on('ready',go);   /* app fermée : attendre que le contenu soit chargé */
+});})();
 /* chaque ouverture renouvelle la fenêtre (7 jours + une relance) */
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')notif.reschedule();});
 })();
