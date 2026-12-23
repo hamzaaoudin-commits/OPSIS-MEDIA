@@ -351,7 +351,7 @@ public class OpsisWidget extends AppWidgetProvider {
             k.drawText(TextUtils.ellipsize("HISTOIRE DU JOUR", p, lt, TextUtils.TruncateAt.END).toString(), x, y - p.ascent() * 0.8f, p);
             y += p.getTextSize() * 1.45f;
             String texte = h == null ? "Votre histoire du jour" : h.synopsis.isEmpty() ? h.titre : h.synopsis;
-            StaticLayout s = resume(texte, police(c, R.font.opsis_lecture), encre, 15.5f * d, 9.5f * d, lt, ht - y - (bas ? 7 : 11) * d);
+            StaticLayout s = resume(texte, police(c, R.font.opsis_lecture), encre, 18 * d, 9.5f * d, lt, ht - y - (bas ? 7 : 11) * d);
             k.save();
             k.translate(x, y);
             s.draw(k);

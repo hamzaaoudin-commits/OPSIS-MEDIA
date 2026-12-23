@@ -290,8 +290,8 @@ struct VueWidget: View {
                     .shadow(color: .black.opacity(0.35), radius: 5, y: 2)
                 VStack(alignment: .leading, spacing: 4) {
                     Text("HISTOIRE DU JOUR").font(texte(9.5)).kerning(0.6).foregroundColor(encreTexte.opacity(0.75)).lineLimit(1)
-                    Text(e.histoire?.synopsis ?? e.histoire?.titre ?? "Votre histoire du jour").font(lecture(14)).lineSpacing(0.5).foregroundColor(encreTexte)
-                        .minimumScaleFactor(0.62)
+                    Text(e.histoire?.synopsis ?? e.histoire?.titre ?? "Votre histoire du jour").font(lecture(17)).lineSpacing(1.5).foregroundColor(encreTexte)
+                        .minimumScaleFactor(0.5)
                         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
                 }
                 .padding(.vertical, 5)
@@ -311,7 +311,7 @@ struct VueWidget: View {
 }
 
 private extension View {
-    @ViewBuilder func fondOpsis<F: View>(_ c: F) -> some View {
+    @ViewBuilder func fondOpsis<F: ShapeStyle & View>(_ c: F) -> some View {
         if #available(iOS 17.0, *) {
             containerBackground(c, for: .widget)
         } else {
