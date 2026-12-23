@@ -11,6 +11,6 @@ const root=path.join(__dirname,'..'),build=()=>cp.execSync('node tools/build.js'
   const TXT={},SYN={};
   Object.keys(f.o).forEach(i=>{const s=src[i];if(!s)return;const x={};if(JSON.stringify(s.b)!==JSON.stringify(f.o[i].b))x.b=f.o[i].b;if(s.t!==f.o[i].t)x.t=f.o[i].t;if(x.b||x.t)TXT[i]=x;});
   Object.keys(f.y).forEach(i=>{if(src[i]&&f.y[i]&&f.y[i]!==src[i].y)SYN[i]=f.y[i];});
-  fs.writeFileSync(path.join(root,'data/pack_txt.json'),JSON.stringify({TXT,SYN}));build();
+  fs.writeFileSync(path.join(root,'data/pack_txt.json'),JSON.stringify({TXT,SYN,src:require('crypto').createHash('sha1').update(fs.readFileSync(path.join(root,'src/shell.html'))).digest('hex')}));build();
   console.log('paquet prêt :',Object.keys(TXT).length,'textes et',Object.keys(SYN).length,'résumés repris du code ;',fs.readFileSync(path.join(root,'data/version.json'),'utf8'));
 })();

@@ -89,7 +89,7 @@ OVL.forEach((n,i)=>{if(ovl[i])wr('app/data/'+n,JSON.stringify(ovl[i]));});
 /* mise à jour des textes dans l'app native : pack.json + version.json (t ne change que si le contenu change) */
 (function(){
   const p=JSON.parse(packData);delete p.COVERS;
-  try{const x=JSON.parse(rd('data/pack_txt.json'));p.TXT=x.TXT;p.SYN=x.SYN;}catch(e){}
+  try{const x=JSON.parse(rd('data/pack_txt.json'));p.TXT=x.TXT;p.SYN=x.SYN;if(x.src!==crypto.createHash('sha1').update(rd('src/shell.html')).digest('hex'))console.warn('ATTENTION : src/shell.html a changé, lancer « npm run pack » avant de publier (sinon les apps gardent les anciens textes).');}catch(e){}
   const h=x=>crypto.createHash('sha1').update(x).digest('hex').slice(0,12);
   const v=h(JSON.stringify(p)+covers),cv=h(covers);
   let n=0;Object.keys(p.D).forEach(k=>{n+=(p.D[k]||[]).filter(s=>s&&s.id&&Array.isArray(s.body)&&s.body.length).length;});n+=(p.BOOK.portraits||[]).length;
