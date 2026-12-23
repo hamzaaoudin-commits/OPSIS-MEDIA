@@ -182,7 +182,7 @@
   .iconbtn svg{width:23px;height:23px}
   .iconbtn .count{position:absolute;top:3px;right:1px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--red);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px var(--black)}
   .iconbtn .badge{position:absolute;top:7px;right:7px;width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 2px var(--black)}
-  .heroinfo .kick{text-shadow:0 1px 12px rgba(0,0,0,.9);margin-bottom:10px}
+  .heroinfo .kick{text-shadow:0 0 3px rgba(0,0,0,.85),0 1px 6px rgba(0,0,0,.8),0 1px 16px rgba(0,0,0,.9);margin-bottom:10px;opacity:1}
   .heroinfo{position:absolute;left:0;right:0;bottom:22px;text-align:center;padding:0 24px;z-index:3}
   .kick{font-size:14px;font-weight:600;color:var(--bone);opacity:.85}
   .kick b{color:var(--red-type);font-weight:700}
@@ -1081,7 +1081,7 @@ function dailyCover(key){
 }
 function art(key){
   var raw=COVERS[key]||dailyCover(key),n=++uid;
-  return raw.replace(/(id="|url\(#)([gz]\w)(\d*)/g,function(m,p,q,r){return p+q+r+'_'+n;});
+  return raw.replace(/(id="|url\(#|href="#)([gz]\w)(\d*)/g,function(m,p,q,r){return p+q+r+'_'+n;});
 }
 /* les affiches des vignettes ne sont dessinées que lorsqu'elles approchent de l'écran, quelques-unes par image : défilement fluide */
 var artQ=[],artRaf=0;
