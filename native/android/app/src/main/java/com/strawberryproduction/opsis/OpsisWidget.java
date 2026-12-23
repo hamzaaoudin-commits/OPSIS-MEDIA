@@ -11,6 +11,7 @@ import android.content.res.Configuration;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
 import android.graphics.Canvas;
+import android.graphics.Color;
 import android.graphics.LinearGradient;
 import android.graphics.Matrix;
 import android.graphics.Paint;
@@ -56,12 +57,14 @@ public class OpsisWidget extends AppWidgetProvider {
 
     private static final String SITE = "https://opsis-alpha.vercel.app/widget/";
     private static final String ACTION_JOUR = "com.strawberryproduction.opsis.WIDGET_JOUR";
-    private static final int ENCRE = 0xFF09090A, OS = 0xFFEDE6DA, ROUGE = 0xFFF04A50, ETIQUETTE = 0xFFD2232C, GRIS = 0xFFA39E95;
+    private static final int ENCRE = 0xFF09090A, OS = 0xFFEDE6DA, ETIQUETTE = 0xFFD2232C;
     static final ExecutorService FIL = Executors.newSingleThreadExecutor();
 
     static class Histoire {
         String id, titre, image, avant, dos, synopsis = "";
-        int minutes;
+        int minutes, haut = ENCRE, bas = ENCRE;
+        /** couverture claire : texte foncé */
+        boolean clair;
     }
 
     @Override
@@ -220,6 +223,12 @@ public class OpsisWidget extends AppWidgetProvider {
                 h.dos = "c-" + h.id + "-" + s.getString(3) + "-b.webp";
                 h.synopsis = s.getString(4);
             }
+            JSONArray col = s.optJSONArray(5);
+            if (col != null && col.length() > 2) {
+                h.haut = Color.parseColor(col.getString(0));
+                h.bas = Color.parseColor(col.getString(1));
+                h.clair = col.getInt(2) == 1;
+            }
             return h;
         } catch (Exception e) {
             return null;
@@ -244,7 +253,7 @@ public class OpsisWidget extends AppWidgetProvider {
         for (int k = 0; k < 3; k++) {
             Histoire h = histoire(o, k);
             if (h == null) continue;
-            String[] noms = { large ? h.image : null, mini ? h.avant : null, mini ? h.dos : null };
+            String[] noms = { large ? h.image : null, large || mini ? h.avant : null, mini ? h.dos : null };
             for (String nom : noms) {
                 if (nom == null) continue;
                 utiles.add(nom);
@@ -274,10 +283,11 @@ public class OpsisWidget extends AppWidgetProvider {
         AppWidgetManager m = AppWidgetManager.getInstance(c);
         Histoire h = histoire(local(c), 0);
         Bitmap cover = h == null ? null : BitmapFactory.decodeFile(new File(dossier(c), h.image).getPath());
+        Bitmap face = h == null || h.avant == null ? null : BitmapFactory.decodeFile(new File(dossier(c), h.avant).getPath());
         for (int id : ids(c)) {
             RemoteViews v = new RemoteViews(c.getPackageName(), R.layout.opsis_widget);
-            v.setImageViewBitmap(R.id.opsis_widget_image, image(c, m.getAppWidgetOptions(id), h, cover));
-            v.setContentDescription(R.id.opsis_widget_image, h == null ? "OPSIS, histoire du jour" : "Histoire du jour : " + h.titre + ", " + h.minutes + " minutes");
+            v.setImageViewBitmap(R.id.opsis_widget_image, image(c, m.getAppWidgetOptions(id), h, cover, face));
+            v.setContentDescription(R.id.opsis_widget_image, h == null ? "OPSIS, histoire du jour" : "Histoire du jour : " + h.titre + ", " + h.minutes + " minutes. " + h.synopsis);
             Intent i = new Intent(Intent.ACTION_VIEW, Uri.parse(h == null ? "opsis://jour" : "opsis://histoire/" + h.id), c, MainActivity.class);
             i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
             v.setOnClickPendingIntent(R.id.opsis_widget_image, PendingIntent.getActivity(c, 1, i, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE));
@@ -285,7 +295,7 @@ public class OpsisWidget extends AppWidgetProvider {
         }
     }
 
-    private static Bitmap image(Context c, Bundle o, Histoire h, Bitmap cover) {
+    private static Bitmap image(Context c, Bundle o, Histoire h, Bitmap cover, Bitmap face) {
         boolean paysage = c.getResources().getConfiguration().orientation == Configuration.ORIENTATION_LANDSCAPE;
         int wdp = o == null ? 0 : o.getInt(paysage ? AppWidgetManager.OPTION_APPWIDGET_MAX_WIDTH : AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH);
         int hdp = o == null ? 0 : o.getInt(paysage ? AppWidgetManager.OPTION_APPWIDGET_MIN_HEIGHT : AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT);
@@ -310,28 +320,42 @@ public class OpsisWidget extends AppWidgetProvider {
         String titre = (h == null ? "Votre histoire du jour" : h.titre).toUpperCase(Locale.FRENCH);
         String duree = h == null ? "" : h.minutes + " min";
         if (wdp > hdp * 1.35f) {
-            /* large : la couverture à gauche, le texte à droite */
-            float lc = Math.min(ht * 0.74f, w * 0.42f), g = 14 * d, x = lc + g, lt = w - x - g;
-            couverture(k, cover, new RectF(0, 0, lc, ht));
+            /* large : la vraie couverture (titre et durée dessus) et le synopsis à côté, sur les couleurs de la quatrième */
+            if (h != null) {
+                fond.setShader(new LinearGradient(0, 0, 0, ht, h.haut, h.bas, Shader.TileMode.CLAMP));
+                k.drawRect(0, 0, w, ht, fond);
+                fond.setShader(null);
+            }
+            int encre = h != null && h.clair ? 0xFF141210 : OS;
+            float m = 8 * d, hc = ht - 2 * m, lc = hc * 2 / 3;
+            if (lc > w * 0.4f) {
+                lc = w * 0.4f;
+                hc = lc * 1.5f;
+            }
+            RectF rc = new RectF(m, (ht - hc) / 2, m + lc, (ht + hc) / 2);
+            float rr = Math.min(Math.max(6 * d, r - m), lc * 0.15f);
+            Path pc = new Path();
+            pc.addRoundRect(rc, rr, rr, Path.Direction.CW);
+            Paint ombre = new Paint(Paint.ANTI_ALIAS_FLAG);
+            ombre.setColor(ENCRE);
+            ombre.setShadowLayer(6 * d, 0, 2 * d, 0x66000000);
+            k.drawPath(pc, ombre);
+            k.save();
+            k.clipPath(pc);
+            couverture(k, face != null ? face : cover, rc);
+            k.restore();
             boolean bas = hdp < 95;
-            float y = (bas ? 9 : 14) * d;
-            TextPaint p = pinceau(tTexte, (bas ? 9 : 10) * d, ROUGE);
-            p.setLetterSpacing(0.05f);
+            float x = rc.right + 13 * d, lt = w - x - 14 * d, y = (bas ? 9 : 13) * d;
+            TextPaint p = pinceau(tTexte, 9.5f * d, (encre & 0xFFFFFF) | 0xBF000000);
+            p.setLetterSpacing(0.06f);
             k.drawText(TextUtils.ellipsize("HISTOIRE DU JOUR", p, lt, TextUtils.TruncateAt.END).toString(), x, y - p.ascent() * 0.8f, p);
-            y += p.getTextSize() * 1.35f;
-            TextPaint q = pinceau(tTexte, 11 * d, GRIS);
-            float pied = bas ? 6 * d : 14 * d + q.getTextSize() * 1.2f;
-            StaticLayout s = ajuster(titre, tTitre, 30 * d, 15 * d, lt, ht - y - pied, bas ? 2 : 4);
+            y += p.getTextSize() * 1.45f;
+            String texte = h == null ? "Votre histoire du jour" : h.synopsis.isEmpty() ? h.titre : h.synopsis;
+            StaticLayout s = resume(texte, police(c, R.font.opsis_lecture), encre, 15.5f * d, 9.5f * d, lt, ht - y - (bas ? 7 : 11) * d);
             k.save();
             k.translate(x, y);
             s.draw(k);
             k.restore();
-            if (!bas) {
-                float yb = ht - 14 * d;
-                k.drawText(duree, x, yb, q);
-                q.setLetterSpacing(0.15f);
-                k.drawText("OPSIS", w - g - q.measureText("OPSIS"), yb, q);
-            }
         } else {
             /* carré ou haut : la couverture en plein, comme une affiche */
             couverture(k, cover, new RectF(0, 0, w, ht));
@@ -402,6 +426,25 @@ public class OpsisWidget extends AppWidgetProvider {
             boolean coupe = l.getLineCount() > 0 && l.getEllipsisCount(l.getLineCount() - 1) > 0;
             if (taille <= min || (!coupe && l.getHeight() <= hauteur && mot <= largeur)) return l;
             taille = Math.max(min, taille * 0.94f);
+        }
+    }
+
+    /** le synopsis entier, à la plus grande taille qui tient ; s'il ne tient vraiment pas, il finit par « … » */
+    private static StaticLayout resume(String s, Typeface t, int couleur, float max, float min, float largeur, float hauteur) {
+        float taille = max;
+        int lignes = Integer.MAX_VALUE;
+        while (true) {
+            StaticLayout l = StaticLayout.Builder.obtain(s, 0, s.length(), pinceau(t, taille, couleur), Math.max(1, (int) largeur))
+                .setIncludePad(false)
+                .setLineSpacing(0, 1.12f)
+                .setBreakStrategy(Layout.BREAK_STRATEGY_SIMPLE)
+                .setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE)
+                .setMaxLines(lignes)
+                .setEllipsize(TextUtils.TruncateAt.END)
+                .build();
+            if (l.getHeight() <= hauteur || lignes == 1) return l;
+            if (taille > min) taille = Math.max(min, taille - max * 0.02f);
+            else lignes = Math.max(1, lignes == Integer.MAX_VALUE ? (int) (hauteur * l.getLineCount() / l.getHeight()) : lignes - 1);
         }
     }
 

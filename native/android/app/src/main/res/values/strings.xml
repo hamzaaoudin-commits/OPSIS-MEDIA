@@ -5,7 +5,7 @@
     <string name="package_name">com.strawberryproduction.opsis</string>
     <string name="custom_url_scheme">com.strawberryproduction.opsis</string>
     <string name="widget_nom">Histoire du jour</string>
-    <string name="widget_description">L\'histoire vraie du jour. Touchez pour la lire.</string>
+    <string name="widget_description">L\'histoire vraie du jour : la couverture et le résumé. Touchez pour la lire.</string>
     <string name="mini_nom">Mini-cover</string>
     <string name="mini_description">La couverture du jour. Touchez-la pour la retourner et lire le résumé.</string>
     <string name="mini_retour">Revoir la couverture</string>

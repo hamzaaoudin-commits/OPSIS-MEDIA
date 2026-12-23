@@ -29,6 +29,7 @@
 	<array>
 		<string>opsis_titre.ttf</string>
 		<string>opsis_texte.ttf</string>
+		<string>opsis_lecture.ttf</string>
 	</array>
 </dict>
 </plist>

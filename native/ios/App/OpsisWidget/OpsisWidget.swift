@@ -21,6 +21,15 @@ struct Histoire {
     let empreinte: String
     let faces: String
     let synopsis: String
+    /// dégradé de la quatrième de couverture, et texte foncé si la couverture est claire
+    let haut: Color
+    let bas: Color
+    let clair: Bool
+}
+
+private func couleur(_ v: Any?) -> Color? {
+    guard let t = v as? String, t.count == 7, let n = Int(t.dropFirst(), radix: 16) else { return nil }
+    return Color(red: Double(n >> 16 & 255) / 255, green: Double(n >> 8 & 255) / 255, blue: Double(n & 255) / 255)
 }
 
 struct Calendrier {
@@ -45,8 +54,10 @@ struct Calendrier {
         var h: [String: Histoire] = [:]
         for (id, v) in s {
             guard v.count >= 3, let t = v[0] as? String, let m = v[1] as? Int, let e = v[2] as? String else { continue }
+            let col = v.count > 5 ? v[5] as? [Any] : nil
             h[id] = Histoire(id: id, titre: t, minutes: m, empreinte: e,
-                            faces: v.count > 3 ? (v[3] as? String ?? "") : "", synopsis: v.count > 4 ? (v[4] as? String ?? "") : "")
+                            faces: v.count > 3 ? (v[3] as? String ?? "") : "", synopsis: v.count > 4 ? (v[4] as? String ?? "") : "",
+                             haut: couleur(col?.first) ?? encre, bas: couleur(col?.dropFirst().first) ?? encre, clair: (col?.last as? Int) == 1)
         }
         debut = d
         jours = days
@@ -123,11 +134,13 @@ enum Magasin {
         return i
     }
 
-    /// ne garde que les couvertures utiles (chaque widget ne nettoie que les siennes)
-    static func menage(_ noms: Set<String>, _ type: String) {
-        let tous = (try? FileManager.default.contentsOfDirectory(atPath: dossier.path)) ?? []
-        for n in tous where n.hasSuffix(type) && !noms.contains(n) {
-            try? FileManager.default.removeItem(at: dossier.appendingPathComponent(n))
+    /// retire les images qui ne servent plus depuis quelques jours (les widgets partagent le même dossier)
+    static func menage(_ utiles: Set<String>) {
+        let fm = FileManager.default
+        for n in (try? fm.contentsOfDirectory(atPath: dossier.path)) ?? [] where !n.hasSuffix(".json") && !utiles.contains(n) {
+            let f = dossier.appendingPathComponent(n)
+            let d = (try? fm.attributesOfItem(atPath: f.path))?[.modificationDate] as? Date
+            if let d = d, Date().timeIntervalSince(d) > 5 * 86400 { try? fm.removeItem(at: f) }
         }
     }
 }
@@ -141,6 +154,13 @@ struct Entree: TimelineEntry {
 }
 
 struct Fournisseur: TimelineProvider {
+    /// le format moyen montre la vraie couverture, avec son titre et sa durée ; les autres, le dessin seul
+    private func visuel(_ h: Histoire, _ c: Context) async -> UIImage? {
+        guard c.family == .systemMedium, !h.faces.isEmpty else { return await Magasin.image(h) }
+        let i = await Magasin.fichier("c-\(h.id)-\(h.faces)-a.webp")
+        return i?.preparingThumbnail(of: CGSize(width: 372, height: 558)) ?? i
+    }
+
     func placeholder(in context: Context) -> Entree {
         Entree(date: Date(), histoire: Magasin.local()?.histoire(le: Date()), image: nil)
     }
@@ -150,7 +170,7 @@ struct Fournisseur: TimelineProvider {
             let c = await Magasin.calendrierRapide()
             let h = c?.histoire(le: Date())
             var i: UIImage?
-            if let h = h { i = await Magasin.image(h) }
+            if let h = h { i = await visuel(h, context) }
             completion(Entree(date: Date(), histoire: h, image: i))
         }
     }
@@ -169,13 +189,13 @@ struct Fournisseur: TimelineProvider {
                 let h = c?.histoire(le: jour)
                 var i: UIImage?
                 if let h = h {
-                    i = await Magasin.image(h)
-                    noms.insert("\(h.id)-\(h.empreinte).jpg")
+                    i = await visuel(h, context)
+                    noms.insert(context.family == .systemMedium ? "c-\(h.id)-\(h.faces)-a.webp" : "\(h.id)-\(h.empreinte).jpg")
                     if i == nil { complet = false }
                 }
                 entrees.append(Entree(date: k == 0 ? maintenant : jour, histoire: h, image: i))
             }
-            if complet { Magasin.menage(noms, ".jpg") }
+            if complet { Magasin.menage(noms) }
             // nouvelle vérification : dans 6 h, ou 30 min s'il manque quelque chose
             let suite = maintenant.addingTimeInterval(complet ? 6 * 3600 : 1800)
             completion(Timeline(entries: entrees, policy: .after(suite)))
@@ -187,6 +207,7 @@ struct Fournisseur: TimelineProvider {
 
 private func titre(_ taille: CGFloat) -> Font { .custom("OPSISTitre-Black", fixedSize: taille) }
 private func texte(_ taille: CGFloat) -> Font { .custom("OPSISTexte-Bold", fixedSize: taille) }
+private func lecture(_ taille: CGFloat) -> Font { .custom("OPSISLecture-Regular", fixedSize: taille) }
 
 struct Couverture: View {
     let image: UIImage?
@@ -216,7 +237,7 @@ struct VueWidget: View {
 
     private var nom: String { (e.histoire?.titre ?? "Votre histoire du jour").uppercased(with: Locale(identifier: "fr_FR")) }
     private var duree: String { e.histoire.map { "\($0.minutes) min" } ?? "" }
-    private var parole: String { "Histoire du jour : \(e.histoire?.titre ?? "OPSIS")\(e.histoire.map { ", \($0.minutes) minutes" } ?? "")" }
+    private var parole: String { "Histoire du jour : \(e.histoire?.titre ?? "OPSIS")\(e.histoire.map { ", \($0.minutes) minutes. " + (famille == .systemMedium ? $0.synopsis : "") } ?? "")" }
 
     var body: some View {
         contenu
@@ -228,7 +249,7 @@ struct VueWidget: View {
     @ViewBuilder private var contenu: some View {
         switch famille {
         case .accessoryRectangular: verrou.fondOpsis(Color.clear)
-        case .systemMedium: moyen.fondOpsis(encre)
+        case .systemMedium: moyen.fondOpsis(LinearGradient(colors: [e.histoire?.haut ?? encre, e.histoire?.bas ?? encre], startPoint: .top, endPoint: .bottom))
         case .systemLarge: affiche(38, 12, 18).fondOpsis(encre)
         default: affiche(21, 9, 13).fondOpsis(encre)
         }
@@ -258,23 +279,24 @@ struct VueWidget: View {
         }
     }
 
+    /// large : la vraie couverture (titre et durée dessus) et tout le synopsis à côté, sur les couleurs de la quatrième
     private var moyen: some View {
-        GeometryReader { g in
-            HStack(spacing: 0) {
-                Couverture(image: e.image).frame(width: g.size.height * 0.74)
-                VStack(alignment: .leading, spacing: 5) {
-                    Text("HISTOIRE DU JOUR").font(texte(10)).kerning(0.6).foregroundColor(rouge).lineLimit(1)
-                    Text(nom).font(titre(27)).foregroundColor(os).lineLimit(4).minimumScaleFactor(0.65)
-                    Spacer(minLength: 0)
-                    HStack {
-                        Text(duree).foregroundColor(os.opacity(0.65))
-                        Spacer()
-                        Text("OPSIS").kerning(1.6).foregroundColor(os.opacity(0.65))
-                    }
-                    .font(texte(11))
+        let encreTexte = e.histoire?.clair == true ? Color(red: 20 / 255, green: 18 / 255, blue: 16 / 255) : os
+        return GeometryReader { g in
+            let h = max(1, g.size.height - 16)
+            HStack(spacing: 13) {
+                Couverture(image: e.image).frame(width: h * 2 / 3, height: h)
+                    .clipShape(RoundedRectangle(cornerRadius: 15, style: .continuous))
+                    .shadow(color: .black.opacity(0.35), radius: 5, y: 2)
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("HISTOIRE DU JOUR").font(texte(9.5)).kerning(0.6).foregroundColor(encreTexte.opacity(0.75)).lineLimit(1)
+                    Text(e.histoire?.synopsis ?? e.histoire?.titre ?? "Votre histoire du jour").font(lecture(14)).lineSpacing(0.5).foregroundColor(encreTexte)
+                        .minimumScaleFactor(0.62)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
                 }
-                .padding(.horizontal, 15).padding(.vertical, 15)
+                .padding(.vertical, 5)
             }
+            .padding(.leading, 8).padding(.trailing, 14).padding(.vertical, 8)
         }
     }
 
@@ -289,7 +311,7 @@ struct VueWidget: View {
 }
 
 private extension View {
-    @ViewBuilder func fondOpsis(_ c: Color) -> some View {
+    @ViewBuilder func fondOpsis<F: View>(_ c: F) -> some View {
         if #available(iOS 17.0, *) {
             containerBackground(c, for: .widget)
         } else {
@@ -302,7 +324,7 @@ struct OpsisWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "OpsisHistoireDuJour", provider: Fournisseur()) { VueWidget(e: $0) }
             .configurationDisplayName("Histoire du jour")
-            .description("L'histoire vraie du jour. Touchez pour la lire.")
+            .description("L'histoire vraie du jour : la couverture et le résumé. Touchez pour la lire.")
             .supportedFamilies([.systemSmall, .systemMedium, .systemLarge, .accessoryRectangular])
             .contentMarginsDisabled()
     }
@@ -418,7 +440,7 @@ struct FournisseurCarte: TimelineProvider {
                     entrees.append(EntreeCarte(date: fin.addingTimeInterval(1.1), histoire: h, avant: a, dos: d, retournee: false, posee: true))
                 }
             }
-            if complet { Magasin.menage(noms, ".webp") }
+            if complet { Magasin.menage(noms) }
             completion(Timeline(entries: entrees, policy: .after(maintenant.addingTimeInterval(complet ? 6 * 3600 : 1800))))
         }
     }
@@ -528,7 +550,7 @@ struct OpsisMiniCover: Widget {
         StaticConfiguration(kind: "OpsisMiniCover", provider: FournisseurCarte()) { VueCarte(e: $0) }
             .configurationDisplayName("Mini-cover")
             .description("La couverture du jour. Touchez-la pour la retourner et lire le résumé.")
-            .supportedFamilies([.systemSmall, .systemLarge])
+            .supportedFamilies([.systemLarge])
             .contentMarginsDisabled()
     }
 }

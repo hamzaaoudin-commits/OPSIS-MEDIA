@@ -19,6 +19,7 @@
 		A1B2C3D4E5F60718293A4B03 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B02 /* PrivacyInfo.xcprivacy */; };
 		0B515D000000000000000011 /* OpsisWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B515D000000000000000001 /* OpsisWidget.swift */; };
 		0B515D000000000000000013 /* opsis_titre.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0B515D000000000000000003 /* opsis_titre.ttf */; };
+		0B515D000000000000000017 /* opsis_lecture.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0B515D000000000000000007 /* opsis_lecture.ttf */; };
 		0B515D000000000000000014 /* opsis_texte.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0B515D000000000000000004 /* opsis_texte.ttf */; };
 		0B515D000000000000000015 /* widget.json in Resources */ = {isa = PBXBuildFile; fileRef = 0B515D000000000000000005 /* widget.json */; };
 		0B515D000000000000000016 /* OpsisWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 0B515D000000000000000006 /* OpsisWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
@@ -65,6 +66,7 @@
 		0B515D000000000000000001 /* OpsisWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpsisWidget.swift; sourceTree = "<group>"; };
 		0B515D000000000000000002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		0B515D000000000000000003 /* opsis_titre.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = opsis_titre.ttf; sourceTree = "<group>"; };
+		0B515D000000000000000007 /* opsis_lecture.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = opsis_lecture.ttf; sourceTree = "<group>"; };
 		0B515D000000000000000004 /* opsis_texte.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = opsis_texte.ttf; sourceTree = "<group>"; };
 		0B515D000000000000000005 /* widget.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = widget.json; path = App/public/widget/widget.json; sourceTree = SOURCE_ROOT; };
 		0B515D000000000000000006 /* OpsisWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OpsisWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -133,6 +135,7 @@
 				0B515D000000000000000002 /* Info.plist */,
 				0B515D000000000000000003 /* opsis_titre.ttf */,
 				0B515D000000000000000004 /* opsis_texte.ttf */,
+				0B515D000000000000000007 /* opsis_lecture.ttf */,
 				0B515D000000000000000005 /* widget.json */,
 			);
 			path = OpsisWidget;
@@ -243,6 +246,7 @@
 			files = (
 				0B515D000000000000000013 /* opsis_titre.ttf in Resources */,
 				0B515D000000000000000014 /* opsis_texte.ttf in Resources */,
+				0B515D000000000000000017 /* opsis_lecture.ttf in Resources */,
 				0B515D000000000000000015 /* widget.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

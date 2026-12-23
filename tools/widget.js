@@ -1,6 +1,6 @@
 /* Données du widget d'écran d'accueil : app/widget/widget.json (histoire de chaque jour, titres, durées) + une image par couverture.
    Lancé par `npm run pack`. Le widget lit ces fichiers sur le site : rien à mettre à jour dans les stores.
-   Format : {v:1, from:"AAAA-MM-JJ", days:[id, id…], s:{id:[titre, minutes, empreinte de l'image, empreinte des deux faces, synopsis]}} */
+   Format : {v:1, from:"AAAA-MM-JJ", days:[id, id…], s:{id:[titre, minutes, empreinte de l'image, empreinte des deux faces, synopsis, [couleur haut, couleur bas, 1 si texte foncé]]}} */
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),crypto=require('crypto');
 const root=path.join(__dirname,'..'),out=path.join(root,'app/widget'),NB=1100;
 (async()=>{
@@ -33,9 +33,11 @@ const root=path.join(__dirname,'..'),out=path.join(root,'app/widget'),NB=1100;
   for(const id of Object.keys(d.s)){
     const txt=await q.evaluate(id=>{const old=document.getElementById('wgface');if(old)old.remove();
       const x=document.createElement('button');x.setAttribute('data-pick',id);document.getElementById('phone').appendChild(x);x.click();x.remove();
-      const f=document.querySelector('.fxs .fxs-front'),k=document.querySelector('.fxs .fxs-back');return {h:f.outerHTML.replace(/_\d+/g,'')+k.outerHTML.replace(/_\d+/g,'')+getComputedStyle(k.closest('.fxs')).getPropertyValue('--g0'),syn:k.querySelector('.fxs-syn').textContent};},id);
+      const f=document.querySelector('.fxs .fxs-front'),k=document.querySelector('.fxs .fxs-back');return {h:f.outerHTML.replace(/_\d+/g,'')+k.outerHTML.replace(/_\d+/g,'')+getComputedStyle(k.closest('.fxs')).getPropertyValue('--g0'),syn:k.querySelector('.fxs-syn').textContent.replace(/ ([:;!?»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'),
+        col:[...['--g0','--g1'].map(v=>getComputedStyle(k.closest('.fxs')).getPropertyValue(v).trim()||(v==='--g0'?'#17151b':'#0e0d11')),k.classList.contains('lt')?1:0]};},id);
     const hc=crypto.createHash('sha1').update(VC+txt.h).digest('hex').slice(0,8),fa='c-'+id+'-'+hc+'-a.webp',fb='c-'+id+'-'+hc+'-b.webp';
-    d.s[id].push(hc,txt.syn);keep[fa]=keep[fb]=1;
+    if(!/^#[0-9a-f]{6}$/i.test(txt.col[0])||!/^#[0-9a-f]{6}$/i.test(txt.col[1]))throw new Error('couleur '+id+' '+txt.col);
+    d.s[id].push(hc,txt.syn,txt.col);keep[fa]=keep[fb]=1;
     if(fs.existsSync(path.join(out,fa))&&fs.existsSync(path.join(out,fb)))continue;
     for(const [face,f] of [['front',fa],['back',fb]]){
       await q.evaluate(([face,min])=>{const old=document.getElementById('wgface');if(old)old.remove();
