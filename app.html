@@ -2449,9 +2449,9 @@ function home(){
   }).join('');
   return '<section class="hero">'+poster(hid)+'<div class="shade"></div>'+
     '<div class="topnav"><span class="mark" role="img" aria-label="OPSIS">'+logoSVG()+'<span class="wordmark" aria-hidden="true">PSIS</span></span><span class="tools"><button class="iconbtn" data-search aria-label="Rechercher">'+IC.search+'</button><button class="iconbtn" data-lib aria-label="Mon espace">'+IC.lib+(libCount()?'<span class="count">'+libCount()+'</span>':'')+'</button></span></div>'+
-    '<div class="heroinfo"><p class="kick"><b>Histoire du jour</b> · '+dateFr()+'</p>'+
+    '<div class="heroinfo"><p class="kick">'+dateFr()+'</p>'+
     '<button data-pick="'+hid+'" style="display:block;width:100%;text-align:center"><h1 class="bigtitle">'+esc(st.title)+'</h1></button>'+
-    '<p class="meta">'+(hid==='eiffel'?'Flash · '+st.min+' min · Personnes':esc(st.kind==='Récit'?(st.min<=5?'Flash':st.min<=9?'Récit':'Long'):st.kind)+' · '+st.min+' min'+(st.meta?' · '+esc(st.meta.split(' · ')[0]):''))+'</p>'+
+    '<p class="meta">Histoire du jour</p>'+
     '<div class="cta"><button class="btn light" data-open="'+hid+'">'+(r?IC.check+'Relire':IC.play+'Lire')+'</button><button class="btn glass" data-save="'+hid+'">'+(saved?IC.check+'Dans ma liste':IC.plus+'Ma liste')+'</button></div></div></section>'+
     '<button class="rand" data-random><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor"/><circle cx="12" cy="12" r="1.1" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor"/></svg>Une histoire au hasard</span><small>Surprenez-moi</small></button>'+homeExtra()+
     homeNew()+
