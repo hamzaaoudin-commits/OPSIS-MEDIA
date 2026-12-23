@@ -147,7 +147,7 @@ struct Fournisseur: TimelineProvider {
 
     func getSnapshot(in context: Context, completion: @escaping (Entree) -> Void) {
         Task {
-            let c = await Magasin.calendrier()
+            let c = await Magasin.calendrierRapide()
             let h = c?.histoire(le: Date())
             var i: UIImage?
             if let h = h { i = await Magasin.image(h) }
@@ -158,7 +158,7 @@ struct Fournisseur: TimelineProvider {
     /// aujourd'hui, demain et après-demain sont préparés d'avance : le changement se fait à minuit, même sans réseau
     func getTimeline(in context: Context, completion: @escaping (Timeline<Entree>) -> Void) {
         Task {
-            let c = await Magasin.calendrier()
+            let c = await Magasin.calendrierRapide()
             let g = Calendrier.grille
             let maintenant = Date()
             var entrees: [Entree] = []
@@ -313,19 +313,25 @@ struct OpsisWidget: Widget {
 /// Mémoire de la carte : retournée pour telle histoire, jusqu'à telle heure. Elle revient seule sur la couverture.
 enum Carte {
     static let duree: TimeInterval = 180
-    private static let cle = "carte"
+    /// une mémoire par taille : deux mini-covers posées ensemble se retournent chacune de leur côté
+    private static func cle(_ f: String) -> String { "carte-" + f }
 
-    static func finRetournee(_ id: String) -> Date? {
-        guard let v = UserDefaults.standard.dictionary(forKey: cle), v["id"] as? String == id, let t = v["t"] as? Double else { return nil }
+    static func finRetournee(_ id: String, _ f: String) -> Date? {
+        guard let v = UserDefaults.standard.dictionary(forKey: cle(f)), v["id"] as? String == id, let t = v["t"] as? Double else { return nil }
         let fin = Date(timeIntervalSince1970: t).addingTimeInterval(duree)
         return fin > Date() ? fin : nil
     }
 
-    static func basculer(_ id: String) {
-        if finRetournee(id) != nil {
-            UserDefaults.standard.removeObject(forKey: cle)
+    static func toucheeLe(_ f: String) -> Date { Date(timeIntervalSince1970: UserDefaults.standard.double(forKey: cle(f) + "-le")) }
+
+    /// l'ordre est explicite : toucher deux fois de suite ne retourne pas la carte deux fois
+    static func montrer(dos: Bool, _ id: String, _ f: String) {
+        let d = UserDefaults.standard
+        d.set(Date().timeIntervalSince1970, forKey: cle(f) + "-le")
+        if dos {
+            UserDefaults.standard.set(["id": id, "t": Date().timeIntervalSince1970], forKey: cle(f))
         } else {
-            UserDefaults.standard.set(["id": id, "t": Date().timeIntervalSince1970], forKey: cle)
+            UserDefaults.standard.removeObject(forKey: cle(f))
         }
     }
 }
@@ -335,12 +341,18 @@ struct Retourner: AppIntent {
     static var isDiscoverable: Bool = false
 
     @Parameter(title: "Histoire") var id: String
+    @Parameter(title: "Taille") var taille: String
+    @Parameter(title: "Dos") var dos: Bool
 
     init() {}
-    init(id: String) { self.id = id }
+    init(id: String, taille: String, dos: Bool) {
+        self.id = id
+        self.taille = taille
+        self.dos = dos
+    }
 
     func perform() async throws -> some IntentResult {
-        Carte.basculer(id)
+        Carte.montrer(dos: dos, id, taille)
         return .result()
     }
 }
@@ -351,6 +363,8 @@ struct EntreeCarte: TimelineEntry {
     let avant: UIImage?
     let dos: UIImage?
     let retournee: Bool
+    /// image fixe de la bonne face, posée à la fin du mouvement : iOS peut figer une rotation en route, ce remplacement la termine toujours
+    var posee = false
 }
 
 struct FournisseurCarte: TimelineProvider {
@@ -392,10 +406,16 @@ struct FournisseurCarte: TimelineProvider {
                     if f.0 == nil || f.1 == nil { complet = false }
                 }
                 let a = reduire(f.0, context), d = reduire(f.1, context)
-                let fin = k == 0 && h != nil ? Carte.finRetournee(h!.id) : nil
-                entrees.append(EntreeCarte(date: k == 0 ? maintenant : jour, histoire: h, avant: a, dos: d, retournee: fin != nil))
+                let taille = context.family == .systemSmall ? "petit" : "grand"
+                let fin = k == 0 && h != nil ? Carte.finRetournee(h!.id, taille) : nil
+                let touchee = k == 0 && maintenant.timeIntervalSince(Carte.toucheeLe(taille)) < 5
+                entrees.append(EntreeCarte(date: k == 0 ? maintenant : jour, histoire: h, avant: a, dos: d, retournee: fin != nil, posee: !touchee))
+                if touchee {
+                    entrees.append(EntreeCarte(date: maintenant.addingTimeInterval(1.1), histoire: h, avant: a, dos: d, retournee: fin != nil, posee: true))
+                }
                 if let fin = fin, let demain = g.date(byAdding: .day, value: 1, to: g.startOfDay(for: maintenant)), fin < demain {
                     entrees.append(EntreeCarte(date: fin, histoire: h, avant: a, dos: d, retournee: false))
+                    entrees.append(EntreeCarte(date: fin.addingTimeInterval(1.1), histoire: h, avant: a, dos: d, retournee: false, posee: true))
                 }
             }
             if complet { Magasin.menage(noms, ".webp") }
@@ -423,6 +443,9 @@ struct VueCarte: View {
                     .animation(e.retournee ? .easeOut(duration: 0.55).delay(0.34) : .easeIn(duration: 0.34), value: e.retournee)
                 face(avant(l, h)).rotation3DEffect(.degrees(e.retournee ? 90 : 0), axis: (x: 0, y: 1, z: 0), perspective: 0.45)
                     .animation(e.retournee ? .easeIn(duration: 0.34) : .easeOut(duration: 0.55).delay(0.34), value: e.retournee)
+                if e.posee {
+                    if e.retournee { face(dos(l, h)).transition(.identity) } else { face(avant(l, h)).transition(.identity) }
+                }
                 zones(l, h)
             }
             .frame(width: g.size.width, height: g.size.height)
@@ -466,7 +489,7 @@ struct VueCarte: View {
             ZStack {
                 Couverture(image: e.dos).blur(radius: 30).overlay(encre.opacity(0.45))
                 VStack(alignment: .leading, spacing: petit ? 4 : 10) {
-                    Text(e.histoire?.synopsis ?? "").font(.system(size: petit ? 11 : 16, design: .serif)).foregroundColor(os).minimumScaleFactor(0.9)
+                    Text(e.histoire?.synopsis ?? "").font(.system(size: petit ? 10.5 : 16, design: .serif)).foregroundColor(os).minimumScaleFactor(0.9)
                         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
                     HStack {
                         Text("Lire").font(texte(petit ? 11 : 15)).foregroundColor(os).padding(.horizontal, petit ? 12 : 20).padding(.vertical, petit ? 5 : 8)
@@ -486,13 +509,13 @@ struct VueCarte: View {
     @ViewBuilder private func zones(_ l: CGFloat, _ h: CGFloat) -> some View {
         if #available(iOS 17.0, *), let id = e.histoire?.id {
             if e.retournee {
-                Button(intent: Retourner(id: id)) { Color.white.opacity(0.001).frame(width: petit ? 46 : 64, height: petit ? 44 : 64) }
+                Button(intent: Retourner(id: id, taille: petit ? "petit" : "grand", dos: !e.retournee)) { Color.white.opacity(0.001).frame(width: petit ? 46 : 64, height: petit ? 44 : 64) }
                     .buttonStyle(.plain)
                     .accessibilityLabel("Revoir la couverture")
                     .frame(width: petit ? h : l, height: h, alignment: .bottomTrailing)
                     .accessibilityElement(children: .contain)
             } else {
-                Button(intent: Retourner(id: id)) { Color.white.opacity(0.001).frame(maxWidth: .infinity, maxHeight: .infinity) }
+                Button(intent: Retourner(id: id, taille: petit ? "petit" : "grand", dos: !e.retournee)) { Color.white.opacity(0.001).frame(maxWidth: .infinity, maxHeight: .infinity) }
                     .buttonStyle(.plain)
                     .accessibilityLabel("\(parole). Touchez pour lire le résumé.")
             }
