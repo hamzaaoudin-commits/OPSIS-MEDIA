@@ -18,7 +18,7 @@ public class OpsisWidgetPlugin extends Plugin {
         boolean ok = false;
         if (Build.VERSION.SDK_INT >= 26) {
             AppWidgetManager m = AppWidgetManager.getInstance(getContext());
-            if (m.isRequestPinAppWidgetSupported()) ok = m.requestPinAppWidget(new ComponentName(getContext(), OpsisWidget.class), null, null);
+            if (m.isRequestPinAppWidgetSupported()) ok = m.requestPinAppWidget(new ComponentName(getContext(), "mini".equals(call.getString("type")) ? OpsisMiniCover.class : OpsisWidget.class), null, null);
         }
         JSObject r = new JSObject();
         r.put("ok", ok);

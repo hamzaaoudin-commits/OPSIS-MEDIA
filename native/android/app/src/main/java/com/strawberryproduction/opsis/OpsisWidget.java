@@ -57,10 +57,10 @@ public class OpsisWidget extends AppWidgetProvider {
     private static final String SITE = "https://opsis-alpha.vercel.app/widget/";
     private static final String ACTION_JOUR = "com.strawberryproduction.opsis.WIDGET_JOUR";
     private static final int ENCRE = 0xFF09090A, OS = 0xFFEDE6DA, ROUGE = 0xFFF04A50, ETIQUETTE = 0xFFD2232C, GRIS = 0xFFA39E95;
-    private static final ExecutorService FIL = Executors.newSingleThreadExecutor();
+    static final ExecutorService FIL = Executors.newSingleThreadExecutor();
 
-    private static class Histoire {
-        String id, titre, image;
+    static class Histoire {
+        String id, titre, image, avant, dos, synopsis = "";
         int minutes;
     }
 
@@ -82,13 +82,14 @@ public class OpsisWidget extends AppWidgetProvider {
 
     @Override
     public void onDisabled(Context c) {
+        if (OpsisMiniCover.ids(c).length > 0) return;
         AlarmManager a = (AlarmManager) c.getSystemService(Context.ALARM_SERVICE);
         if (a != null) a.cancel(alarme(c));
     }
 
     /** appelé à chaque ouverture de l'app */
     static void rafraichir(Context c) {
-        if (ids(c).length > 0) c.sendBroadcast(new Intent(c, OpsisWidget.class).setAction(ACTION_JOUR));
+        if (ids(c).length > 0 || OpsisMiniCover.ids(c).length > 0) c.sendBroadcast(new Intent(c, OpsisWidget.class).setAction(ACTION_JOUR));
     }
 
     private static int[] ids(Context c) {
@@ -100,13 +101,21 @@ public class OpsisWidget extends AppWidgetProvider {
     }
 
     private void lancer(Context contexte, boolean reseau) {
+        travailler(contexte, reseau, goAsync());
+    }
+
+    /** les deux widgets (large et mini-cover) partagent la même mise à jour */
+    static void travailler(Context contexte, boolean reseau, PendingResult fin) {
         final Context c = contexte.getApplicationContext();
-        final PendingResult fin = goAsync();
         FIL.execute(() -> {
             try {
-                if (ids(c).length == 0) return;
+                if (ids(c).length == 0 && OpsisMiniCover.ids(c).length == 0) return;
                 dessinerTous(c); /* tout de suite, avec ce qui est déjà sur le téléphone */
-                if (reseau && telecharger(c)) dessinerTous(c);
+                OpsisMiniCover.dessinerTous(c);
+                if (reseau && telecharger(c)) {
+                    dessinerTous(c);
+                    OpsisMiniCover.dessinerTous(c);
+                }
                 programmerMinuit(c);
             } catch (Throwable ignored) {
                 /* un widget ne doit jamais faire planter l'app */
@@ -130,7 +139,7 @@ public class OpsisWidget extends AppWidgetProvider {
 
     /* ---------- données ---------- */
 
-    private static File dossier(Context c) {
+    static File dossier(Context c) {
         File d = new File(c.getFilesDir(), "widget");
         d.mkdirs();
         return d;
@@ -174,7 +183,7 @@ public class OpsisWidget extends AppWidgetProvider {
     }
 
     /** la dernière version reçue, sinon celle livrée avec l'app */
-    private static JSONObject local(Context c) {
+    static JSONObject local(Context c) {
         try {
             return valide(lire(new FileInputStream(new File(dossier(c), "widget.json"))));
         } catch (Exception e) {
@@ -186,7 +195,7 @@ public class OpsisWidget extends AppWidgetProvider {
         }
     }
 
-    private static Histoire histoire(JSONObject o, int decalage) {
+    static Histoire histoire(JSONObject o, int decalage) {
         if (o == null) return null;
         try {
             String[] p = o.getString("from").split("-");
@@ -206,6 +215,11 @@ public class OpsisWidget extends AppWidgetProvider {
             h.titre = s.getString(0);
             h.minutes = s.getInt(1);
             h.image = h.id + "-" + s.getString(2) + ".jpg";
+            if (s.length() > 4) {
+                h.avant = "c-" + h.id + "-" + s.getString(3) + "-a.webp";
+                h.dos = "c-" + h.id + "-" + s.getString(3) + "-b.webp";
+                h.synopsis = s.getString(4);
+            }
             return h;
         } catch (Exception e) {
             return null;
@@ -226,25 +240,30 @@ public class OpsisWidget extends AppWidgetProvider {
         JSONObject o = local(c);
         Set<String> utiles = new HashSet<>();
         boolean complet = o != null;
+        boolean large = ids(c).length > 0, mini = OpsisMiniCover.ids(c).length > 0;
         for (int k = 0; k < 3; k++) {
             Histoire h = histoire(o, k);
             if (h == null) continue;
-            utiles.add(h.image);
-            File f = new File(dossier(c), h.image);
-            if (f.exists()) continue;
-            try {
-                byte[] b = chercher(h.image);
-                if (BitmapFactory.decodeByteArray(b, 0, b.length) == null) throw new IOException("image");
-                ecrire(f, b);
-                neuf = true;
-            } catch (Exception e) {
-                complet = false;
-                if (k == 0) break;
+            String[] noms = { large ? h.image : null, mini ? h.avant : null, mini ? h.dos : null };
+            for (String nom : noms) {
+                if (nom == null) continue;
+                utiles.add(nom);
+                File f = new File(dossier(c), nom);
+                if (f.exists()) continue;
+                try {
+                    byte[] b = chercher(nom);
+                    if (BitmapFactory.decodeByteArray(b, 0, b.length) == null) throw new IOException("image");
+                    ecrire(f, b);
+                    neuf = true;
+                } catch (Exception e) {
+                    complet = false;
+                }
             }
+            if (!complet) break;
         }
         if (complet) {
             File[] tous = dossier(c).listFiles();
-            if (tous != null) for (File f : tous) if (f.getName().endsWith(".jpg") && !utiles.contains(f.getName())) f.delete();
+            if (tous != null) for (File f : tous) if ((f.getName().endsWith(".jpg") || f.getName().endsWith(".webp")) && !utiles.contains(f.getName())) f.delete();
         }
         return neuf;
     }

@@ -1,3 +1,4 @@
+import AppIntents
 import SwiftUI
 import UIKit
 import WidgetKit
@@ -18,6 +19,8 @@ struct Histoire {
     let titre: String
     let minutes: Int
     let empreinte: String
+    let faces: String
+    let synopsis: String
 }
 
 struct Calendrier {
@@ -42,7 +45,8 @@ struct Calendrier {
         var h: [String: Histoire] = [:]
         for (id, v) in s {
             guard v.count >= 3, let t = v[0] as? String, let m = v[1] as? Int, let e = v[2] as? String else { continue }
-            h[id] = Histoire(id: id, titre: t, minutes: m, empreinte: e)
+            h[id] = Histoire(id: id, titre: t, minutes: m, empreinte: e,
+                            faces: v.count > 3 ? (v[3] as? String ?? "") : "", synopsis: v.count > 4 ? (v[4] as? String ?? "") : "")
         }
         debut = d
         jours = days
@@ -95,8 +99,23 @@ enum Magasin {
         return nil
     }
 
+    /// réponse immédiate si le calendrier a été vérifié il y a moins de 30 minutes (retourner la carte ne doit jamais attendre le réseau)
+    static func calendrierRapide() async -> Calendrier? {
+        let f = dossier.appendingPathComponent("widget.json").path
+        if let d = (try? FileManager.default.attributesOfItem(atPath: f))?[.modificationDate] as? Date, Date().timeIntervalSince(d) < 1800 { return local() }
+        return await calendrier()
+    }
+
     static func image(_ h: Histoire) async -> UIImage? {
-        let nom = "\(h.id)-\(h.empreinte).jpg"
+        await fichier("\(h.id)-\(h.empreinte).jpg")
+    }
+
+    static func faces(_ h: Histoire) async -> (UIImage?, UIImage?) {
+        guard !h.faces.isEmpty else { return (nil, nil) }
+        return (await fichier("c-\(h.id)-\(h.faces)-a.webp"), await fichier("c-\(h.id)-\(h.faces)-b.webp"))
+    }
+
+    static func fichier(_ nom: String) async -> UIImage? {
         let f = dossier.appendingPathComponent(nom)
         if let d = try? Data(contentsOf: f), let i = UIImage(data: d) { return i }
         guard let d = await telecharger(nom), let i = UIImage(data: d) else { return nil }
@@ -104,10 +123,10 @@ enum Magasin {
         return i
     }
 
-    /// ne garde que les couvertures utiles
-    static func menage(_ noms: Set<String>) {
+    /// ne garde que les couvertures utiles (chaque widget ne nettoie que les siennes)
+    static func menage(_ noms: Set<String>, _ type: String) {
         let tous = (try? FileManager.default.contentsOfDirectory(atPath: dossier.path)) ?? []
-        for n in tous where n.hasSuffix(".jpg") && !noms.contains(n) {
+        for n in tous where n.hasSuffix(type) && !noms.contains(n) {
             try? FileManager.default.removeItem(at: dossier.appendingPathComponent(n))
         }
     }
@@ -156,7 +175,7 @@ struct Fournisseur: TimelineProvider {
                 }
                 entrees.append(Entree(date: k == 0 ? maintenant : jour, histoire: h, image: i))
             }
-            if complet { Magasin.menage(noms) }
+            if complet { Magasin.menage(noms, ".jpg") }
             // nouvelle vérification : dans 6 h, ou 30 min s'il manque quelque chose
             let suite = maintenant.addingTimeInterval(complet ? 6 * 3600 : 1800)
             completion(Timeline(entries: entrees, policy: .after(suite)))
@@ -279,7 +298,6 @@ private extension View {
     }
 }
 
-@main
 struct OpsisWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "OpsisHistoireDuJour", provider: Fournisseur()) { VueWidget(e: $0) }
@@ -287,5 +305,215 @@ struct OpsisWidget: Widget {
             .description("L'histoire vraie du jour. Touchez pour la lire.")
             .supportedFamilies([.systemSmall, .systemMedium, .systemLarge, .accessoryRectangular])
             .contentMarginsDisabled()
+    }
+}
+
+// MARK: - Mini-cover qui se retourne
+
+/// Mémoire de la carte : retournée pour telle histoire, jusqu'à telle heure. Elle revient seule sur la couverture.
+enum Carte {
+    static let duree: TimeInterval = 180
+    private static let cle = "carte"
+
+    static func finRetournee(_ id: String) -> Date? {
+        guard let v = UserDefaults.standard.dictionary(forKey: cle), v["id"] as? String == id, let t = v["t"] as? Double else { return nil }
+        let fin = Date(timeIntervalSince1970: t).addingTimeInterval(duree)
+        return fin > Date() ? fin : nil
+    }
+
+    static func basculer(_ id: String) {
+        if finRetournee(id) != nil {
+            UserDefaults.standard.removeObject(forKey: cle)
+        } else {
+            UserDefaults.standard.set(["id": id, "t": Date().timeIntervalSince1970], forKey: cle)
+        }
+    }
+}
+
+struct Retourner: AppIntent {
+    static var title: LocalizedStringResource = "Retourner la couverture"
+    static var isDiscoverable: Bool = false
+
+    @Parameter(title: "Histoire") var id: String
+
+    init() {}
+    init(id: String) { self.id = id }
+
+    func perform() async throws -> some IntentResult {
+        Carte.basculer(id)
+        return .result()
+    }
+}
+
+struct EntreeCarte: TimelineEntry {
+    let date: Date
+    let histoire: Histoire?
+    let avant: UIImage?
+    let dos: UIImage?
+    let retournee: Bool
+}
+
+struct FournisseurCarte: TimelineProvider {
+    /// les images pèsent selon la taille du widget : un widget n'a que 30 Mo de mémoire
+    private func reduire(_ i: UIImage?, _ c: Context) -> UIImage? {
+        guard let i = i, c.family == .systemSmall else { return i }
+        return i.preparingThumbnail(of: CGSize(width: 340, height: 510)) ?? i
+    }
+
+    func placeholder(in context: Context) -> EntreeCarte {
+        EntreeCarte(date: Date(), histoire: Magasin.local()?.histoire(le: Date()), avant: nil, dos: nil, retournee: false)
+    }
+
+    func getSnapshot(in context: Context, completion: @escaping (EntreeCarte) -> Void) {
+        Task {
+            let h = await Magasin.calendrierRapide()?.histoire(le: Date())
+            var f: (UIImage?, UIImage?) = (nil, nil)
+            if let h = h { f = await Magasin.faces(h) }
+            completion(EntreeCarte(date: Date(), histoire: h, avant: reduire(f.0, context), dos: reduire(f.1, context), retournee: false))
+        }
+    }
+
+    func getTimeline(in context: Context, completion: @escaping (Timeline<EntreeCarte>) -> Void) {
+        Task {
+            let c = await Magasin.calendrierRapide()
+            let g = Calendrier.grille
+            let maintenant = Date()
+            var entrees: [EntreeCarte] = []
+            var noms = Set<String>()
+            var complet = c != nil
+            for k in 0..<2 {
+                guard let jour = g.date(byAdding: .day, value: k, to: g.startOfDay(for: maintenant)) else { continue }
+                let h = c?.histoire(le: jour)
+                var f: (UIImage?, UIImage?) = (nil, nil)
+                if let h = h {
+                    f = await Magasin.faces(h)
+                    noms.insert("c-\(h.id)-\(h.faces)-a.webp")
+                    noms.insert("c-\(h.id)-\(h.faces)-b.webp")
+                    if f.0 == nil || f.1 == nil { complet = false }
+                }
+                let a = reduire(f.0, context), d = reduire(f.1, context)
+                let fin = k == 0 && h != nil ? Carte.finRetournee(h!.id) : nil
+                entrees.append(EntreeCarte(date: k == 0 ? maintenant : jour, histoire: h, avant: a, dos: d, retournee: fin != nil))
+                if let fin = fin, let demain = g.date(byAdding: .day, value: 1, to: g.startOfDay(for: maintenant)), fin < demain {
+                    entrees.append(EntreeCarte(date: fin, histoire: h, avant: a, dos: d, retournee: false))
+                }
+            }
+            if complet { Magasin.menage(noms, ".webp") }
+            completion(Timeline(entries: entrees, policy: .after(maintenant.addingTimeInterval(complet ? 6 * 3600 : 1800))))
+        }
+    }
+}
+
+struct VueCarte: View {
+    @Environment(\.widgetFamily) private var famille
+    let e: EntreeCarte
+
+    private var petit: Bool { famille == .systemSmall }
+    private var parole: String { "\(e.histoire?.titre ?? "Histoire du jour"), \(e.histoire?.minutes ?? 0) minutes" }
+
+    var body: some View {
+        GeometryReader { g in
+            let marge: CGFloat = petit ? 7 : 14
+            let h = max(1, g.size.height - marge * 2)
+            let l = min(h * 2 / 3, g.size.width - marge * 2)
+            ZStack {
+                fond.frame(width: g.size.width, height: g.size.height)
+                // même durée que dans l'app (0,95 s) : la couverture part, puis la quatrième arrive
+                face(dos(l, h)).rotation3DEffect(.degrees(e.retournee ? 0 : -90), axis: (x: 0, y: 1, z: 0), perspective: 0.45)
+                    .animation(e.retournee ? .easeOut(duration: 0.55).delay(0.34) : .easeIn(duration: 0.34), value: e.retournee)
+                face(avant(l, h)).rotation3DEffect(.degrees(e.retournee ? 90 : 0), axis: (x: 0, y: 1, z: 0), perspective: 0.45)
+                    .animation(e.retournee ? .easeIn(duration: 0.34) : .easeOut(duration: 0.55).delay(0.34), value: e.retournee)
+                zones(l, h)
+            }
+            .frame(width: g.size.width, height: g.size.height)
+        }
+        .widgetURL(URL(string: e.histoire.map { "opsis://histoire/\($0.id)" } ?? "opsis://jour"))
+        .fondOpsis(encre)
+    }
+
+    private func face<V: View>(_ v: V) -> some View {
+        v.clipShape(RoundedRectangle(cornerRadius: petit ? 9 : 12, style: .continuous))
+            .shadow(color: .black.opacity(0.45), radius: 8, y: 4)
+            .accessibilityHidden(true)
+    }
+
+    /// la couverture elle-même, floue et assombrie, derrière la carte
+    @ViewBuilder private var fond: some View {
+        if let i = e.avant {
+            Couverture(image: i).scaleEffect(1.25).blur(radius: 22).overlay(encre.opacity(0.62)).clipped()
+        } else {
+            encre
+        }
+    }
+
+    @ViewBuilder private func avant(_ l: CGFloat, _ h: CGFloat) -> some View {
+        if e.avant != nil {
+            Couverture(image: e.avant).frame(width: l, height: h)
+        } else {
+            ZStack(alignment: .bottomLeading) {
+                Couverture(image: nil)
+                Text((e.histoire?.titre ?? "").uppercased(with: Locale(identifier: "fr_FR"))).font(titre(petit ? 17 : 32)).foregroundColor(os).minimumScaleFactor(0.6).padding(petit ? 8 : 14)
+            }
+            .frame(width: l, height: h)
+        }
+    }
+
+    /// grand format : la vraie quatrième de couverture ; petit format : tout le carré, pour que le synopsis reste lisible
+    @ViewBuilder private func dos(_ l: CGFloat, _ h: CGFloat) -> some View {
+        if !petit, e.dos != nil {
+            Couverture(image: e.dos).frame(width: l, height: h)
+        } else {
+            ZStack {
+                Couverture(image: e.dos).blur(radius: 30).overlay(encre.opacity(0.45))
+                VStack(alignment: .leading, spacing: petit ? 4 : 10) {
+                    Text(e.histoire?.synopsis ?? "").font(.system(size: petit ? 11 : 16, design: .serif)).foregroundColor(os).minimumScaleFactor(0.9)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+                    HStack {
+                        Text("Lire").font(texte(petit ? 11 : 15)).foregroundColor(os).padding(.horizontal, petit ? 12 : 20).padding(.vertical, petit ? 5 : 8)
+                            .background(RoundedRectangle(cornerRadius: 7).fill(etiquette))
+                        Spacer()
+                        Image(systemName: "arrow.counterclockwise").font(.system(size: petit ? 11 : 15, weight: .bold)).foregroundColor(os)
+                            .frame(width: petit ? 24 : 34, height: petit ? 24 : 34).background(Circle().fill(encre.opacity(0.5)))
+                    }
+                }
+                .padding(petit ? 11 : 16)
+            }
+            .frame(width: petit ? h : l, height: h)
+        }
+    }
+
+    /// de face : toute la carte se retourne ; de dos : la flèche la remet, tout le reste ouvre l'histoire
+    @ViewBuilder private func zones(_ l: CGFloat, _ h: CGFloat) -> some View {
+        if #available(iOS 17.0, *), let id = e.histoire?.id {
+            if e.retournee {
+                Button(intent: Retourner(id: id)) { Color.white.opacity(0.001).frame(width: petit ? 46 : 64, height: petit ? 44 : 64) }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel("Revoir la couverture")
+                    .frame(width: petit ? h : l, height: h, alignment: .bottomTrailing)
+                    .accessibilityElement(children: .contain)
+            } else {
+                Button(intent: Retourner(id: id)) { Color.white.opacity(0.001).frame(maxWidth: .infinity, maxHeight: .infinity) }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel("\(parole). Touchez pour lire le résumé.")
+            }
+        }
+    }
+}
+
+struct OpsisMiniCover: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: "OpsisMiniCover", provider: FournisseurCarte()) { VueCarte(e: $0) }
+            .configurationDisplayName("Mini-cover")
+            .description("La couverture du jour. Touchez-la pour la retourner et lire le résumé.")
+            .supportedFamilies([.systemSmall, .systemLarge])
+            .contentMarginsDisabled()
+    }
+}
+
+@main
+struct OpsisWidgets: WidgetBundle {
+    var body: some Widget {
+        OpsisMiniCover()
+        OpsisWidget()
     }
 }

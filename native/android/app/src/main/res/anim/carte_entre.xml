@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- la nouvelle face s'ouvre une fois l'autre refermée : même durée que dans l'app (0,95 s) -->
+<set xmlns:android="http://schemas.android.com/apk/res/android" android:fillBefore="true" android:shareInterpolator="false">
+    <scale android:startOffset="340" android:duration="560" android:interpolator="@android:interpolator/decelerate_cubic"
+        android:fromXScale="0.0" android:toXScale="1.0" android:fromYScale="1.05" android:toYScale="1.0"
+        android:pivotX="50%" android:pivotY="50%" />
+</set>
