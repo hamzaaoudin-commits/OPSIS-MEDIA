@@ -3525,7 +3525,7 @@ function pick(key,src){
   if(cg){fxs.style.setProperty('--g0',cg[0]);fxs.style.setProperty('--g1',cg[1]);fxs.style.setProperty('--hl',haloOf(cg[0],cg[1]));lt=(lumOf(cg[0])+lumOf(cg[1]))/2>.2;wm=warmOf(cg[0])||warmOf(cg[1]);}else{fxs.style.removeProperty('--g0');fxs.style.removeProperty('--g1');fxs.style.removeProperty('--hl');}
   fxs.innerHTML='<button class="fxs-x" data-go="close" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>'+
     '<div class="fxs-card" id="fxsCard" role="button" tabindex="0" aria-label="Retourner la couverture"><div class="fxs-in">'+
-      '<div class="fxs-face fxs-front'+(wm?' warm':'')+'">'+poster(d.p)+'<span class="grad"></span><span class="fl">OPSIS</span><span class="fn">N° '+d.no+'</span><span class="ft">'+esc(nb(d.front))+'</span></div>'+
+      '<div class="fxs-face fxs-front'+(wm?' warm':'')+'">'+poster(d.p)+'<span class="grad"></span><span class="fl">OPSIS</span><span class="fn">'+(STORIES[key]&&STORIES[key].min?STORIES[key].min+' MIN':'N° '+d.no)+'</span><span class="ft">'+esc(nb(d.front))+'</span></div>'+
       '<div class="fxs-face fxs-back'+(lt?' lt':'')+'"><div class="fxs-bk-top"><span>OPSIS</span><b>N° '+d.no+'</b></div>'+
         '<h3>'+esc(d.title)+'</h3><p class="fxs-meta">'+esc(d.meta)+'</p><p class="fxs-syn">'+esc(d.syn)+'</p>'+
         '<div class="fxs-bk-bot"><div class="fxs-fm">'+fm+'</div><div class="fxs-bc"><div>'+bars+'</div><em>OPS-'+d.no+'-'+(h%9000+1000)+'</em></div></div></div>'+
@@ -3668,7 +3668,7 @@ function storyAnim(id,cv,rec){
     var F=mk(),f=F.getContext('2d');rrect(f,0,0,CW,CH,28);f.clip();
     if(im)f.drawImage(im,0,0,CW,CH);else{f.fillStyle=c;f.fillRect(0,0,CW,CH);}
     var gr=f.createLinearGradient(0,CH*.45,0,CH);gr.addColorStop(0,'rgba(0,0,0,0)');gr.addColorStop(1,'rgba(0,0,0,.88)');f.fillStyle=gr;f.fillRect(0,CH*.45,CW,CH*.55);
-    f.fillStyle='#E3202B';f.font='900 30px '+disp;f.textAlign='left';if('letterSpacing' in f)f.letterSpacing='4px';f.fillText('OPSIS',28,52);f.textAlign='right';f.fillStyle='#F4EEE4';f.fillText('N° '+(d.no||''),CW-28,52);if('letterSpacing' in f)f.letterSpacing='0px';
+    f.fillStyle='#E3202B';f.font='900 30px '+disp;f.textAlign='left';if('letterSpacing' in f)f.letterSpacing='4px';f.fillText('OPSIS',28,52);f.textAlign='right';f.fillStyle='#F4EEE4';f.fillText(s.min?s.min+' MIN':'N° '+(d.no||''),CW-28,52);if('letterSpacing' in f)f.letterSpacing='0px';
     f.textAlign='left';f.fillStyle='#F4EEE4';var ft=(s.title||'').toUpperCase(),fs=96,fl;
     for(;fs>=48;fs-=4){fl=wrap(f,ft,'900 '+fs+'px '+disp,CW-56);if(fl.length<=3)break;}
     var fy=CH-30-(Math.min(3,fl.length)-1)*fs*.9;fl.slice(0,3).forEach(function(q){f.font='900 '+fs+'px '+disp;f.fillText(q,28,fy);fy+=fs*.9;});
