@@ -58,4 +58,4 @@ npm run sync                   # copie le web dans www/ et synchronise iOS/Andro
 Modifier le web → `node tools/build.js` → `cd native && npm run sync` → ré-archiver, incrémenter la version/build.
 
 ## Mise à jour des histoires sans passer par les stores
-Après toute modification d'histoire : `npm run pack` à la racine, puis publier `app/index.html`, `app/sw.js` et `app/data/*.json` (dont `version.json` et `pack.json`) sur opsis-alpha.vercel.app. Les apps téléchargent le paquet à l'ouverture et l'affichent à l'ouverture suivante. Seuls les textes et couvertures passent par là : le design et les fonctions demandent une mise à jour par les stores.
+Après toute modification d'histoire : `npm run pack` à la racine (textes et widget), puis publier `app/widget/*`, `app/index.html`, `app/sw.js` et `app/data/*.json` (dont `version.json` et `pack.json`) sur opsis-alpha.vercel.app. Les apps téléchargent le paquet à l'ouverture et l'affichent à l'ouverture suivante. Seuls les textes et couvertures passent par là : le design et les fonctions demandent une mise à jour par les stores.

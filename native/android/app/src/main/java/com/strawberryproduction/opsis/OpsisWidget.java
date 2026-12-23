@@ -56,7 +56,7 @@ public class OpsisWidget extends AppWidgetProvider {
 
     private static final String SITE = "https://opsis-alpha.vercel.app/widget/";
     private static final String ACTION_JOUR = "com.strawberryproduction.opsis.WIDGET_JOUR";
-    private static final int ENCRE = 0xFF09090A, OS = 0xFFEDE6DA, ROUGE = 0xFFF04A50, GRIS = 0xFFA39E95;
+    private static final int ENCRE = 0xFF09090A, OS = 0xFFEDE6DA, ROUGE = 0xFFF04A50, ETIQUETTE = 0xFFD2232C, GRIS = 0xFFA39E95;
     private static final ExecutorService FIL = Executors.newSingleThreadExecutor();
 
     private static class Histoire {
@@ -317,8 +317,8 @@ public class OpsisWidget extends AppWidgetProvider {
             /* carré ou haut : la couverture en plein, comme une affiche */
             couverture(k, cover, new RectF(0, 0, w, ht));
             Paint ombre = new Paint();
-            ombre.setShader(new LinearGradient(0, ht * 0.25f, 0, ht, 0x0009090A, 0xEB09090A, Shader.TileMode.CLAMP));
-            k.drawRect(0, ht * 0.25f, w, ht, ombre);
+            ombre.setShader(new LinearGradient(0, ht * 0.2f, 0, ht, new int[] { 0x0009090A, 0xB309090A, 0xF209090A }, new float[] { 0f, 0.52f, 1f }, Shader.TileMode.CLAMP));
+            k.drawRect(0, ht * 0.2f, w, ht, ombre);
             float e = Math.max(0.85f, Math.min(1.6f, Math.min(wdp, hdp) / 160f)), g = 13 * d * e, tp = 9.5f * d * e;
             StaticLayout s = ajuster(titre, tTitre, 23 * d * e, 13 * d, w - 2 * g, ht * 0.5f, 3);
             float y = ht - g - s.getHeight();
@@ -326,9 +326,13 @@ public class OpsisWidget extends AppWidgetProvider {
             k.translate(g, y);
             s.draw(k);
             k.restore();
-            TextPaint p = pinceau(tTexte, tp, ROUGE);
+            TextPaint p = pinceau(tTexte, tp * 0.92f, OS);
             p.setLetterSpacing(0.05f);
-            k.drawText(TextUtils.ellipsize("HISTOIRE DU JOUR", p, w - 2 * g, TextUtils.TruncateAt.END).toString(), g, y - tp * 0.5f, p);
+            String nom = TextUtils.ellipsize("HISTOIRE DU JOUR", p, w - 2 * g - tp * 1.2f, TextUtils.TruncateAt.END).toString();
+            fond.setColor(ETIQUETTE);
+            RectF e1 = new RectF(g, y - tp * 2.2f, g + p.measureText(nom) + tp * 1.2f, y - tp * 0.5f);
+            k.drawRoundRect(e1, tp * 0.35f, tp * 0.35f, fond);
+            k.drawText(nom, g + tp * 0.6f, e1.centerY() - (p.ascent() + p.descent()) / 2, p);
             if (h != null) {
                 TextPaint q = pinceau(tTexte, tp, OS);
                 String t = duree.toUpperCase(Locale.FRENCH);

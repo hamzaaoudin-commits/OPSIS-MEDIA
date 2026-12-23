@@ -8,6 +8,7 @@ import WidgetKit
 private let site = "https://opsis-alpha.vercel.app/widget/"
 private let encre = Color(red: 9 / 255, green: 9 / 255, blue: 10 / 255)
 private let os = Color(red: 237 / 255, green: 230 / 255, blue: 218 / 255)
+private let etiquette = Color(red: 210 / 255, green: 35 / 255, blue: 44 / 255)
 private let rouge = Color(red: 240 / 255, green: 74 / 255, blue: 80 / 255)
 
 // MARK: - Données
@@ -218,7 +219,7 @@ struct VueWidget: View {
     private func affiche(_ t: CGFloat, _ p: CGFloat, _ marge: CGFloat) -> some View {
         ZStack(alignment: .bottomLeading) {
             Couverture(image: e.image)
-            LinearGradient(stops: [.init(color: encre.opacity(0), location: 0.25), .init(color: encre.opacity(0.92), location: 1)], startPoint: .top, endPoint: .bottom)
+            LinearGradient(stops: [.init(color: encre.opacity(0), location: 0.2), .init(color: encre.opacity(0.7), location: 0.62), .init(color: encre.opacity(0.95), location: 1)], startPoint: .top, endPoint: .bottom)
             VStack(alignment: .leading, spacing: p * 0.45) {
                 HStack {
                     Spacer()
@@ -228,7 +229,9 @@ struct VueWidget: View {
                         .opacity(duree.isEmpty ? 0 : 1)
                 }
                 Spacer(minLength: 0)
-                Text("HISTOIRE DU JOUR").font(texte(p)).kerning(0.5).foregroundColor(rouge).lineLimit(1)
+                Text("HISTOIRE DU JOUR").font(texte(p * 0.92)).kerning(0.5).foregroundColor(os).lineLimit(1)
+                    .padding(.horizontal, p * 0.6).padding(.vertical, p * 0.28)
+                    .background(RoundedRectangle(cornerRadius: p * 0.35).fill(etiquette))
                 Text(nom).font(titre(t)).foregroundColor(os).lineLimit(3).minimumScaleFactor(0.7)
                     .fixedSize(horizontal: false, vertical: false)
             }

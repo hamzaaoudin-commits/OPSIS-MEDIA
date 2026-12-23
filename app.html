@@ -4965,7 +4965,7 @@ function setLayer(k){
       (function(){var C=window.Capacitor,pf=C&&C.isNativePlatform&&C.isNativePlatform()&&C.getPlatform?C.getPlatform():'web';
         var o=function(t,x,f){return '<div class="opt"'+(f?' style="border-top:0"':'')+'><span>'+t+'<small class="os">'+x+'</small></span></div>';};
         if(pf==='ios')return '<div class="sbox">'+o('Ajouter le widget','Gardez le doigt appuyé sur un endroit vide de l\'écran d\'accueil, touchez « Modifier » puis « Ajouter un widget », et cherchez OPSIS. Trois tailles sont proposées.',1)+o('Sur l\'écran verrouillé','Gardez le doigt appuyé sur l\'écran verrouillé, touchez « Personnaliser », puis la zone des widgets.')+o('Chaque jour','Le widget affiche la nouvelle histoire tout seul. Touchez-le pour la lire.')+'</div>';
-        if(pf==='android')return '<div class="sbox">'+o('Ajouter le widget','Gardez le doigt appuyé sur un endroit vide de l\'écran d\'accueil, touchez « Widgets », puis faites glisser celui d\'OPSIS. Vous pouvez ensuite l\'agrandir ou le réduire.',1)+o('Chaque jour','Le widget affiche la nouvelle histoire tout seul. Touchez-le pour la lire.')+'</div>';
+        if(pf==='android')return (C.isPluginAvailable&&C.isPluginAvailable('OpsisWidget')?'<div style="padding:16px 20px 0"><button class="btn light" data-pinw style="width:100%">Ajouter à l\'écran d\'accueil</button></div>':'')+'<div class="sbox">'+o('Vous pouvez aussi','Garder le doigt appuyé sur un endroit vide de l\'écran d\'accueil, toucher « Widgets », puis faire glisser celui d\'OPSIS. Vous pouvez ensuite l\'agrandir ou le réduire.',1)+o('Chaque jour','Le widget affiche la nouvelle histoire tout seul. Touchez-le pour la lire.')+'</div>';
         return '<div class="sbox">'+o('Widget d\'écran d\'accueil','Il affiche l\'histoire du jour sans ouvrir OPSIS. Il est réservé aux applications iPhone et Android : un site web ne peut pas en installer.',1)+o('Icône sur l\'écran d\'accueil','Dans votre navigateur, choisissez « Partager » puis « Sur l\'écran d\'accueil ». Sur Android, un appui long sur l\'icône ouvre deux raccourcis : l\'histoire du jour et une histoire au hasard.')+'</div>';})();
   }
   var title=k==='root'?'Réglages':SETT[k];
@@ -5098,6 +5098,7 @@ function featClick(b,d){
   if(b.hasAttribute('data-qclear')){S.x.hist=[];document.getElementById('qres').innerHTML=searchBody(QCUR);return true;}
   if(top&&top.type==='search'&&(d.pick||d.col||d.path||d.terr!==undefined)&&QCUR.trim())addHist(QCUR);
   if(d.wrapped){wrOpen(d.wrapped);return true;}
+  if(d.pinw!==undefined){var pw=OPSIS.plugin('OpsisWidget'),pk=function(){toast('Votre téléphone ne le permet pas ici : passez par l\'écran d\'accueil');};if(pw)pw.ajouter().then(function(r){if(!r||!r.ok)pk();},pk);else pk();return true;}
   if(d.hall){push({type:'allcols'});return true;}
   if(d.vhopen){push({type:'vhsend'});return true;}
   if(d.vhsend){var vt=((document.getElementById('vhtxt')||{}).value||'').trim(),vs=((document.getElementById('vhsig')||{}).value||'').trim(),vm=((document.getElementById('vhmail')||{}).value||'').trim(),vok=document.getElementById('vhok');
