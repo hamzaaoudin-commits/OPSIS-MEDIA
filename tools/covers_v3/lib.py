@@ -86,8 +86,8 @@ def climber(x,y,h,c='#0A0C10',jk='#D8402A',rim=None,side=1,pack=True):
     if rim: b+=L('M6 -97 Q9 -92 7 -86 M9 -80 L20 -67',rim,1.4)
     return at(x,y,h/100,b,mx=side)
 def sit(x,y,h,c='#0A0C10',rim=None,side=1): # assis par terre, genoux relevés, profil
-    b=E(-4,-62,7,8.4,c)+P('M-9 -56 H0 Q8 -50 7 -36 L6 -4 H-22 Q-24 -40 -9 -56Z',c)+P('M-4 -10 L16 -36 Q21 -39 24 -34 L30 -4 Q38 -4 38 0 H-22 V-10Z',c)+L('M2 -46 L16 -30 L26 -26',c,6)
-    if rim: b+=L('M1 -69 Q5 -63 2 -55 M3 -52 Q9 -46 8 -36',rim,1.6)
+    b=E(2,-60,6.6,8,c)+P('M-5 -55 Q-19 -48 -22 -22 Q-24 -4 -19 0 H2 Q6 -8 3 -20 Q8 -36 5 -48 Q4 -55 -1 -56Z',c)+L('M-9 -6 L16 -35',c,10)+L('M16 -35 L22 -5',c,8)+L('M22 -3 L32 -2.4',c,5)+L('M-2 -46 L8 -29 L23 -22',c,5.4)
+    if rim: b+=L('M5 -67 Q9.5 -61 6.5 -53.5 M20 -34 L25.5 -9',rim,1.6)
     return at(x,y,h/70,b,mx=side)
 def persp(vx,vy): return lambda x,y,k:(vx+(x-vx)*k,vy+(y-vy)*k)
 def tree(x,y,h,c): return P(f'M{x} {y-h} L{x+h*.2:.1f} {y-h*.6:.1f} L{x+h*.1:.1f} {y-h*.6:.1f} L{x+h*.28:.1f} {y-h*.3:.1f} L{x+h*.14:.1f} {y-h*.3:.1f} L{x+h*.34:.1f} {y} H{x-h*.34:.1f} L{x-h*.14:.1f} {y-h*.3:.1f} L{x-h*.28:.1f} {y-h*.3:.1f} L{x-h*.1:.1f} {y-h*.6:.1f} L{x-h*.2:.1f} {y-h*.6:.1f}Z',c)
