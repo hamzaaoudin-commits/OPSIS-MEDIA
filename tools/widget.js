@@ -1,8 +1,10 @@
 /* Données du widget d'écran d'accueil : app/widget/widget.json (histoire de chaque jour, titres, durées) + une image par couverture.
    Lancé par `npm run pack`. Le widget lit ces fichiers sur le site : rien à mettre à jour dans les stores.
-   Format : {v:1, from:"AAAA-MM-JJ", days:[id, id…], s:{id:[titre, minutes, empreinte de l'image, empreinte des deux faces, synopsis, [couleur haut, couleur bas, 1 si texte foncé]]}} */
+   Format : {v:1, from:"AAAA-MM-JJ", days:[id, id…], s:{id:[titre, minutes, empreinte de l'image, empreinte des deux faces, synopsis, [couleur haut, couleur bas, 0 : texte clair (1 = texte foncé, prévu par les apps)]]}} */
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),crypto=require('crypto');
 const root=path.join(__dirname,'..'),out=path.join(root,'app/widget'),NB=1100;
+/* fond du widget large : même couleur que la couverture, assombrie si besoin pour que le texte clair reste lisible (contraste ≥ 4,5) */
+function fond(h){var v=[1,3,5].map(function(i){return parseInt(h.substr(i,2),16);}),x=function(i){return ('0'+Math.round(i).toString(16)).slice(-2);},l=function(a){a=a.map(function(c){c/=255;return c<=.03928?c/12.92:Math.pow((c+.055)/1.055,2.4);});return .2126*a[0]+.7152*a[1]+.0722*a[2];};while(l(v)>.13)v=v.map(function(c){return c*.97;});return '#'+v.map(x).join('');}
 (async()=>{
   fs.mkdirSync(out,{recursive:true});
   const b=await chromium.launch(),p=await b.newPage({viewport:{width:400,height:600}});
@@ -37,7 +39,7 @@ const root=path.join(__dirname,'..'),out=path.join(root,'app/widget'),NB=1100;
         col:[...['--g0','--g1'].map(v=>getComputedStyle(k.closest('.fxs')).getPropertyValue(v).trim()||(v==='--g0'?'#17151b':'#0e0d11')),k.classList.contains('lt')?1:0]};},id);
     const hc=crypto.createHash('sha1').update(VC+txt.h).digest('hex').slice(0,8),fa='c-'+id+'-'+hc+'-a.webp',fb='c-'+id+'-'+hc+'-b.webp';
     if(!/^#[0-9a-f]{6}$/i.test(txt.col[0])||!/^#[0-9a-f]{6}$/i.test(txt.col[1]))throw new Error('couleur '+id+' '+txt.col);
-    d.s[id].push(hc,txt.syn,txt.col);keep[fa]=keep[fb]=1;
+    d.s[id].push(hc,txt.syn,[fond(txt.col[0]),fond(txt.col[1]),0]);keep[fa]=keep[fb]=1;
     if(fs.existsSync(path.join(out,fa))&&fs.existsSync(path.join(out,fb)))continue;
     for(const [face,f] of [['front',fa],['back',fb]]){
       await q.evaluate(([face,min])=>{const old=document.getElementById('wgface');if(old)old.remove();
