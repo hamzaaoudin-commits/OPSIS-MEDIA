@@ -1,7 +1,8 @@
 """Allonge les histoires par insertion de scènes. ins/*.txt :
 === id
 >>> début exact (unique) d'un paragraphe : ce qui suit s'insère APRÈS lui
-~~~ début exact (unique) d'un paragraphe : ce qui suit le REMPLACE"""
+~~~ début exact (unique) d'un paragraphe : ce qui suit le REMPLACE (ce seul paragraphe)
+~~~ début A ... début B : remplace du paragraphe A au paragraphe B inclus"""
 import json,glob,re
 d=json.load(open('/tmp/p7/base.json')); done=[]
 nb=lambda ps:sum(len(p.split()) for p in ps if p[0] not in '#*@!')
@@ -11,6 +12,11 @@ for f in sorted(glob.glob('/tmp/p7/ins/*.txt')):
     for m in re.split(r'^(?=(?:>>>|~~~) )',rest,flags=re.M):
       if not m.strip(): continue
       h,*t=[x.strip() for x in m.strip().split('\n') if x.strip()]
+      if ' ... ' in h:
+        k1,k2=[x.strip() for x in h[4:].split(' ... ')]
+        c1=[j for j,p in enumerate(ps) if p.startswith(k1)]; c2=[j for j,p in enumerate(ps) if p.startswith(k2)]
+        if len(c1)!=1 or len(c2)!=1 or c2[0]<c1[0]: print('KO',i,c1,c2,h); continue
+        ps[c1[0]:c2[0]+1]=t; continue
       k=h[4:].strip(); c=[j for j,p in enumerate(ps) if p.startswith(k)]
       if len(c)!=1: print('KO',i,len(c),k); continue
       j=c[0]
