@@ -1,0 +1,3 @@
+=== ex03
+>>> Le soir, personne n'avait faim
+On avait entendu vingt-quatre coups de feu. Chacun connaissait la voix de ses bêtes, leur façon de tirer, leurs jalousies. Ils avaient dormi contre elles. Deux jours plus tard, la tempête les tenait toujours au même endroit, et ils avaient mangé quand même. Les dix-huit chiens qui restaient avaient mangé avant eux. Personne n'en parlait en dépeçant. On fumait, on regardait ailleurs.

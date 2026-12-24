@@ -74,7 +74,7 @@ Beaucoup d'entre eux avaient couru trente kilomètres, traversé un fleuve en cr
 === ex03
 >>> Personne n'a rien ajouté. Amundsen l'a rayé
 Quelques jours après, il les a pris un par un dans la cuisine, et il leur a demandé de lui jurer fidélité. Johansen a reçu un ordre par écrit. Il irait explorer une autre terre, à l'est, sous le commandement de Prestrud, celui qu'il avait ramené vivant, et qui n'avait pas la moitié de son expérience. Il a lu la feuille. Il a répondu, par écrit lui aussi, qu'il obéirait. À partir de ce jour-là, il s'est assis au bout de la table.
->>> Là-haut, il y a eu une chose à faire
+~~~ Là-haut, il y a eu une chose à faire
 ~~~ Amundsen était dans la tente
 Là-haut, il y a eu une chose à faire. Amundsen l'avait calculée avant le départ, au jour près. Il n'avait plus besoin de tous les chiens. Ceux que l'on tuerait nourriraient les autres, et les hommes aussi. Ils venaient de faire en quatre jours, à plat ventre, ce que personne ne leur aurait cru possible. On leur avait donné des noms. Il y avait le Colonel, qui régnait sur les autres, il y avait Major, il y avait Lasse, le préféré d'Amundsen, et une petite chienne que l'on emmenait dans son lit quand il faisait trop froid. Chacun a pris son fusil, et il est allé choisir parmi les siens.
 Amundsen était dans la tente. C'était à lui de préparer le repas. Il a allumé le réchaud et il a pompé plus fort qu'il n'était nécessaire, pour que cela fasse du bruit. Il a entendu tout de même le premier coup de feu. Il y en a eu vingt-quatre.
