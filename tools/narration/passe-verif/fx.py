@@ -25,5 +25,5 @@ for l in raw.split('\n'):
         q=o[k][c[0]].replace(a,b);o[k][c[0]:c[0]+1]=[re.sub(r'  +',' ',x).strip() for x in q.split('¶') if x.strip()]
     S.add(k);n+=1
 json.dump(o,open(P,'w'),ensure_ascii=False)
-open('/tmp/p8/corrections_fx.txt','a').write(raw.strip()+'\n')
+open('/tmp/p9/corrections_fx.txt','a').write(raw.strip()+'\n')
 print(n,'ok ;',[(k,nb(o[k])-2300) for k in sorted(S) if nb(o[k])<2300])

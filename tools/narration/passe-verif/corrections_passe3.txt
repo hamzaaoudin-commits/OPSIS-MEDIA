@@ -1,0 +1,516 @@
+M|fa01|Il a acheté des petits tableaux|<Il essaie pendant quatre ans
+fa01| Il a de grosses paupières. À la fin, plus personne ne doute.| Il a de grosses paupières.
+fa01|À la fin, van Meegeren a appris qu'on allait l'accuser d'autre chose, et il a refusé de vieillir la toile. Il ne leur donnerait pas tout de même sa recette.|Quand il n'est plus resté qu'à vieillir la toile, il a appris qu'on allait l'accuser d'autre chose, et il a posé ses pinceaux. Il ne leur donnerait pas tout de même sa recette. Cela n'avait plus d'importance. Dans la pièce, personne ne doutait plus.
+fa03|Elle n'insiste pas, elle demande un avis. On trouve cela extraordinaire.|Jane n'insistait jamais, elle demandait un avis. On trouvait cela extraordinaire.
+X|fa11|Il avait demandé dans ce testament
+fa11|Il lègue sa modestie à l'un, son orgueil à un autre. L'avoué|Il lègue sa modestie à l'un, son orgueil à un autre. Il demande que l'on grave son épitaphe en trois langues, et il décrit le monument, pierre après pierre. L'avoué
+fa11|et il le met dehors. Thomas était libre.|et il le met dehors. Sur le trottoir, avec son paquet sous le bras, Thomas s'aperçoit qu'il est libre.
+fa12|Grisé, il annonce|Grisé, William Henry annonce
+fa12|Quand le vieux roi est entré, on avait même applaudi. Le jeune homme comptait les scènes sur ses doigts. Il en restait quatorze. Il connaissait toutes les répliques, bien sûr, et il les entendait venir l'une après l'autre, avec leurs fautes.|Le vieux roi entre, et l'on applaudit. Le jeune homme compte les scènes sur ses doigts. Il en reste quatorze. Il connaît toutes les répliques, bien sûr, et il les entend venir l'une après l'autre, avec leurs fautes.
+M|fa12|Le vieux roi entre, et l'on|<Pendant deux actes, on écoute
+fa15|Cette année-là aussi, celle de ses quatorze ans, il avait bricolé|L'année de ses quatorze ans, il avait aussi bricolé
+fa15|C'était un homme scrupuleux. Il avait dix mille|Christensen était un homme scrupuleux. Il avait dix mille
+im25|Il avait fourni des explications très longues|L'auteur avait fourni des explications très longues
+im25|D'ailleurs, il a un témoin.|D'ailleurs, Wilkomirski a un témoin.
+im25|Des journalistes se sont intéressés à cette femme. Elle était née|Les rédacteurs d'une petite revue chrétienne, à Chicago, ont reconnu cette femme. Ils avaient déjà eu affaire à elle. Ils ont comparé les écritures, les photographies, et sur les bras, les mêmes cicatrices. Elle était née
+im25|C'était faux aussi.|C'était faux aussi. En attendant, elle avait touché l'argent d'un fonds destiné aux survivants.
+X|im25|C'étaient les rédacteurs d'une petite revue
+mq22|un postier de vingt-sept ans rentre chez lui avec une douleur dans la poitrine. Adam Janus est allé chercher ses enfants, il est passé au magasin. Il annonce qu'il va prendre deux Tylenol et s'allonger. Quelques minutes|un postier de vingt-sept ans, Adam Janus, rentre chez lui avec ses courses. Il a pris sa journée, parce que sa petite fille toussait, et il vient d'aller la chercher à la maternelle. En passant, il a acheté des steaks, un bouquet de fleurs pour sa femme, et un flacon de Tylenol, qui était en promotion. Il mange un peu, avec ses enfants. Il a une douleur dans la poitrine. Il annonce qu'il va prendre deux gélules et s'allonger, et il se lève de table.¶Quelques minutes
+X|mq22|Il avait pris sa journée
+lc02|Quand les papiers étaient trop minces, il dessinait|Quand les papiers étaient trop minces, Joe dessinait
+lc02|En 1975, il a soixante ans|En 1975, Jerry a soixante ans
+M|lc02|Dans les mois qui suivent, il se met|<On n'a pas retrouvé les voleurs
+im25|Ils avaient déjà eu affaire à elle.|Ils avaient déjà eu affaire à elle, quelques années plus tôt, et ils n'avaient pas oublié.
+lc03|et baisse encore un peu son offre. En sortant,|et baisse encore un peu son offre. Il a mieux à lui proposer. Que Walt vienne donc travailler pour lui, il aura un bon salaire. En sortant,
+X|lc03|Mintz a une solution.
+lc05|et le film s'arrêtait au beau milieu de l'histoire. Il a acheté Le Seigneur des anneaux pour savoir la fin.|et le film s'arrêtait au beau milieu de l'histoire. Il l'avait attendu pendant des semaines. Et voilà que les héros gagnaient une bataille, qu'une voix remerciait le public, et que la lumière se rallumait. Il était resté assis. Où était passé Frodon ? On ne l'avait même pas laissé arriver. Le lendemain, il a acheté Le Seigneur des anneaux pour savoir la fin.
+X|lc05|Il avait attendu des semaines qu'on le donne
+lc05|avec un petit atelier d'effets spéciaux. Il écrit avec sa compagne, Fran Walsh.|avec un petit atelier d'effets spéciaux. L'atelier s'appelle Weta, comme un gros insecte de là-bas, et l'on n'y a qu'un ordinateur. À Hollywood, on lui a proposé de rester. Il a visité, il est rentré. Il habite toujours à dix minutes de chez ses parents.¶Il écrit avec sa compagne, Fran Walsh.
+X|lc05|L'atelier s'appelle Weta, comme un gros insecte de là-bas. Ils n'ont
+lc05|C'est de l'argent à lui, le dernier. On filme|Il y met son propre argent, le dernier. On filme
+M|lc05|Fran l'a accompagné.|<On lui répond non avant même
+lc05|On lui répond non avant même de l'avoir reçu. Il est à l'hôtel, et le téléphone sonne.|On leur répond non avant même de les avoir reçus. Ils sont à l'hôtel, et le téléphone sonne.
+M|lc05|Une des batailles se passe la nuit|>En arrivant, il a demandé son épée
+lc05|Au bout de quelques jours de tournage, il s'aperçoit|Au bout de quelques jours de tournage, Jackson s'aperçoit
+lc05| À la fin de la soirée, ils les ont tous gagnés. Jackson monte avec Fran.|
+lc05|Il est assis au milieu de tous les siens|Jackson est assis au milieu de tous les siens
+lc05|Il n'y a plus personne, en Nouvelle-Zélande, à remercier.|Il n'y a plus personne, en Nouvelle-Zélande, à remercier. À la fin de la soirée, ils ont tout gagné, les onze, et c'est lui qui monte, avec Fran.
+lc06|On installe une machine à l'essai dans un bar. Le lendemain|On installe une machine à l'essai dans une taverne, à côté de Seattle. Le patron n'en voulait pas, il l'a prise pour rendre service. Le lendemain
+lc06|Le patron du bar demande s'ils en ont d'autres.|Le patron demande s'ils en ont d'autres.
+X|lc06|C'est une taverne, à côté de Seattle
+lc06|Un an plus tard, il y en a soixante mille dans le pays. Et un matin d'avril 1982, un télex tombe dans le bureau.|Un an plus tard, il y en a soixante mille dans le pays.
+lc06|Le télex vient d'Universal, l'un|Et un matin d'avril 1982, un télex tombe dans le bureau. Il vient d'Universal, l'un
+lc07|Il lui a donné aussi un métier.|Bill lui a donné aussi un métier.
+lc07|Il avait essayé. Il avait écrit à l'éditeur|Fred avait essayé. Il avait écrit à l'éditeur
+lc07|Elle s'appelle Athena, elle vit en Floride. À l'école, quand elle racontait que son grand-père avait inventé Batman, on ne la croyait pas. Elle avait fini par ne plus en parler. Nobleman lui explique|Elle s'appelle Athena, elle vit en Floride, où elle élève seule un petit garçon. Il y a chez elle une boîte, avec deux ou trois choses de Fred. Sa mère lui avait parlé des chauves-souris, quand elle était petite. Son père lui disait que Bill était un homme bon, qui n'avait pas su crier. À l'école, quand elle racontait que son grand-père avait inventé Batman, on lui montrait le nom, en haut de la page, pour lui prouver qu'elle mentait. Elle avait fini par ne plus en parler.¶Nobleman lui explique
+X|lc07|Elle élève seule un petit garçon
+lc14|Il est sorti sans lui. En 1986|Le jeu est sorti sans lui. En 1986
+lc14|Il croit avoir acheté les droits du jeu.|Rogers croit avoir acheté les droits du jeu.
+lc14|et il l'invite chez lui. Ils se sont assis dans l'appartement, avec une bouteille. Ils ont parlé de jeux, comme on en parle entre gens qui les fabriquent. Ils ont bu, et ils ont continué jusqu'au milieu de la nuit.|et il l'invite chez lui.
+lc14|Rogers se demande si c'est un piège. Alexeï se demande la même chose. C'est un petit appartement au dernier étage, il y a une cour, des enfants qui se lèvent pour voir l'étranger. Alexeï lui montre|Rogers se demande si c'est un piège. Alexeï se demande la même chose. C'est un petit appartement au dernier étage, il y a une cour, des enfants qui se lèvent pour voir l'étranger. Ils s'assoient, avec une bouteille. Alexeï lui montre
+lc14|Alexeï sourit. On pourrait, en effet.|Alexeï sourit. On pourrait, en effet. Ils ont bu, et ils ont continué jusqu'au milieu de la nuit.
+lc14|Cela le tracassait. Rogers a demandé, combien touches-tu ? Rien|— Combien touches-tu ? a demandé Rogers.¶Rien
+lc14|Il y avait une chose gênante. Tout le monde allait gagner|Tout le monde allait gagner
+M|lc14|Tout le monde allait gagner|>Rien, a répondu l'autre
+lc14|Il avait eu peur de l'avion|Alexeï avait eu peur de l'avion
+lc16|il aurait sacrifié mon bras, ma vie. Il aurait aussi sacrifié son fils.|il aurait donné un bras, il aurait donné sa vie. Il aurait aussi donné son fils.
+M|pn25|Au-dessus d'eux, Michael Collins|>On essayait de contourner le bouton
+M|pn25|Quand les deux vaisseaux s'étaient séparés|>Au-dessus d'eux, Michael Collins
+sc01|et on la conduit dans la première salle. C'était le jour.|et on la conduit dans la première salle. C'est le jour de celle-là, on ne peut rien y faire.
+X|sc02|Il cherchait autre chose, ce matin-là
+sc02|le prêtre relit le registre des décès. Il l'avait eu cent fois sous les yeux.|le prêtre relit le registre des décès. Il y cherche autre chose, un renseignement pour son rapport, il a la plume à la main. Ce registre, il l'a eu cent fois sous les yeux.
+M|sc02|Pendant l'été de Broad Street|<Snow a continué de chercher
+sc02|Pendant l'été de Broad Street, il menait|Pendant l'été de Broad Street, Snow menait
+sc02|Reconnaître que Snow avait raison, il aurait fallu dire|Pour reconnaître que Snow avait raison, il aurait fallu dire
+X|sc03|Ils ont vu enfin un drapeau
+sc03|Ils avaient cherché l'entrée à tâtons, ils avaient crié dans le trou. Une tête était sortie.|Puis ils ont vu un drapeau. Ils ont cherché l'entrée à tâtons, ils ont crié dans le trou. Une tête est sortie.
+sc03|Ils n'étaient pas partis. Georgi et Sorge sont là|Les deux autres n'étaient pas partis. Georgi et Sorge sont là
+sc05|Il manquait de l'eau. Beaucoup d'eau|Il manquait de l'eau, dans leur modèle. Beaucoup d'eau
+M|sc05|Elle est venue à Cambridge voir la chose|<Quand on lui a montré le modèle
+sc05|Elle est venue à Cambridge voir la chose. Elle était haute comme un homme, avec des plaques|Elle est retournée à Cambridge voir leur nouvelle construction. C'était haut comme un homme, avec des plaques
+sc05|Quand on lui a montré le modèle de Cambridge, elle a trouvé qu'il était très beau, et sans doute juste. Elle ne s'est pas mise en colère.|Elle ne s'est pas mise en colère. Elle trouvait que c'était très beau, et sans doute juste.
+sc05|Elle ne leur a pas dit de quoi elle souffrait.|Elle ne leur a pas dit de quoi elle souffrait. Elle parlait de virus, elle aidait à la cuisine, elle se levait tard, ce qui ne lui ressemblait pas.
+X|sc05|Elle parlait de virus, elle aidait à la cuisine, elle se levait
+sc08| Gey en a donné à ses collègues, il en a envoyé par avion, dans la poche d'un ami, pour rien. Au printemps, il est passé à la télévision et a montré un flacon.|
+sc08|chez le boucher d'en face.|chez le boucher d'en face, et le tout partait par avion, dans la poche d'un ami, pour rien. Au printemps, il est passé à la télévision et a montré un flacon.
+sc08|Elles sont restées toutes les deux devant, Deborah a pris|Ils sont restés un long moment devant, et Deborah a pris
+sc10|À l'université, on rit. Elle n'avait même pas de site Internet.|À l'université, on rit. Cette entreprise n'a même pas de site Internet. Elle s'appelle BioNTech.
+X|sc10|C'était BioNTech.
+sc10|Puis il est parti dans une entreprise.|Puis Barnathan est parti dans une entreprise.
+sp09|et l'on a fait signer à Jim une lettre d'excuses. Il n'était qu'un écolier indien, y lisait-on, il ne savait rien de ces choses.|et l'on a fait signer à Jim une lettre d'excuses.
+sp09|parce que je ne suis qu'un élève indien. Il a signé.|parce que je ne suis qu'un élève indien, et que je ne savais rien de ces choses. Il a signé.
+lc07|Nobleman lui explique qu'elle est la seule à pouvoir réclamer. Elle hésite.|Nobleman lui explique qu'elle est la seule à pouvoir réclamer. Elle hésite, elle a peur que l'on rie encore.
+lc14|On pourrait, en effet. Ils ont bu,|On pourrait, en effet. Sur la table, entre les verres, ils poussent des allumettes pour se montrer ce qu'ils veulent dire, et ils n'ont presque plus besoin de l'anglais. Ils ont bu,
+sc05|Elle a vérifié un angle, un autre, et elle a hoché la tête.|Elle a sorti sa règle, elle a vérifié un angle, un autre, et elle a hoché la tête.
+sc08|C'était l'habitude de la maison. On n'écrivait pas le nom en entier.|C'était l'habitude de la maison. On n'écrivait jamais le nom en entier.
+sc08|Ils sont restés un long moment devant|Ils sont restés un long moment devant l'écran
+sp19|On l'a réveillée. Elle ne partait jamais très bien|On l'a réveillée. Elle s'est étirée, elle a marché jusqu'aux blocs du même pas lent qu'elle avait toujours. On l'aurait crue en promenade. Elle avait été si longtemps assise, enfant, qu'elle ne voyait pas pourquoi elle se serait dépêchée avant l'heure.¶Elle ne partait jamais très bien
+X|sp19|Elle s'était étirée, elle avait marché
+sp19|Les trois autres étaient aussi des filles de Temple, Martha, Barbara, Lucinda, et elles n'avaient encore rien. Elles s'étaient entraînées avec elle à côté de la porcherie. Elles ont couru|Elles ont couru
+sp19|Il restait le relais, et c'était celui qu'elle voulait le plus.|Il restait le relais, et c'était celui qu'elle voulait le plus. Les trois autres étaient aussi des filles de Temple, Martha, Barbara, Lucinda, et elles n'avaient encore rien. Elles s'étaient entraînées avec elle à côté de la porcherie.
+ld30|Un de ses collègues, Bob Ebeling, réclamait de l'aide depuis des mois. Il avait fini|Bob Ebeling réclamait de l'aide depuis des mois. Il avait fini
+ld30|C'était le 31 juillet 1985. Il avait mis le mot catastrophe et le mot vies humaines.|La lettre de Boisjoly était datée du 31 juillet 1985. Il y avait mis le mot catastrophe, il y parlait de vies humaines.
+ld30|on a installé des télévisions. Un responsable répond|on a installé des télévisions.¶Un responsable répond
+M|ld30|À bord, il y aurait avec Christa|<Un responsable répond
+ld30|Un responsable répond qu'il est consterné|Au téléphone, un responsable répond qu'il est consterné
+ld30|une par une.|une par une. Il en était venu de partout, d'enfants aussi. Il les faisait relire.
+X|ld30|Il en était venu de partout, d'enfants aussi. Il les
+M|vc06|Dans l'avion, il avait des lunettes|<Tyson était rentré chez lui
+vc06|Dans l'avion, il avait des lunettes|Dans l'avion du retour, Tyson avait des lunettes
+vc06|Tyson était rentré chez lui. Deux ans après, il était condamné|Deux ans après, il était condamné
+vc06|Le but, c'était Tyson, a-t-il expliqué.|Le but, c'était Tyson, a expliqué Douglas.
+M|du21|Quand il s'assoit, il enlève sa montre|>Son adversaire est enfermé
+du21|Quand il s'assoit, il enlève sa montre|D'habitude, quand Kasparov s'assoit, il enlève sa montre
+du23|Ce n'était qu'un programme. Il a perdu la première partie. Il a perdu les quatre autres. Le dernier jour|Ce n'était qu'un programme. On a fermé la porte du bureau, on lui a fait signer un papier. Il s'est installé devant un écran, il s'est frotté les mains. Il a perdu la première partie. Il a pensé qu'il avait été trop mou. Il s'est battu, à la deuxième, et cela a été pire. Il jouait contre un mur. Un mur ne se fatigue pas, et il ne vous méprise pas non plus. Au téléphone, il n'avait le droit de rien dire à sa femme.¶Il a perdu les cinq. Le dernier jour
+X|du23|On avait fermé la porte du bureau
+du23|Il avait failli. Il s'était battu cinq heures.|Il avait failli la prendre. Il s'était battu cinq heures.
+tm06|C'est un vieux roman, Au cœur des ténèbres.|Elle vient d'un vieux roman, Au cœur des ténèbres.
+tm06|Un soir, Eleanor les voit préparer une cérémonie. Ils ont amené un buffle. Elle court chercher son mari. On a allumé des feux.|Un soir, Eleanor vient de rentrer, elle a tourné depuis l'aube, elle a enlevé ses bottes. On lui dit qu'il se passe quelque chose de l'autre côté du temple. Les prêtres chantent depuis la nuit d'avant. On a tué des poulets et lu l'avenir dans leur foie. Le chef l'invite à s'asseoir, on lui tend du vin de riz dans une demi-noix de coco. Puis on amène un buffle, et elle court chercher son mari.¶On a allumé des feux.
+tm06|selon le rite. Coppola regarde.|selon le rite. On garde pour elle le meilleur morceau, le cœur. Coppola regarde.
+X|tm06|Elle avait tourné depuis l'aube
+tm06|Il pleut pendant des jours. Quand le ciel se dégage|Il pleut pendant des jours.¶Quand le ciel se dégage
+M|tm06|Une partie de l'équipe est restée coincée|<Quand le ciel se dégage
+tm06|Le 5 mars 1977, avant l'aube, Martin Sheen est seul dans sa cabane, et une douleur|Martin Sheen est seul dans sa cabane, les siens sont à Manille. Il a couru, il a eu chaud, il se sent fatigué. Vers minuit, le vent se lève, et il n'arrive pas à dormir. Le 5 mars 1977, avant l'aube, une douleur
+X|tm06|La veille, il s'était senti fatigué
+tm06|En mai 1979, il se rend au Festival|En mai 1979, Coppola se rend au Festival
+tm07|Le soir, il monte tout en haut, et il voit|Le soir, Herzog monte tout en haut, et il voit
+tm18|Il écoutait les griefs de chacun|Rymsza écoutait les griefs de chacun
+tm18|En mars 2017, plus de mille boîtes de métal ont quitté Paris pour Los Angeles. Netflix avait accepté de payer. On les a ouvertes|En mars 2017, plus de mille boîtes de métal ont quitté Paris pour Los Angeles. Netflix avait accepté de payer.¶À l'arrivée, on les a ouvertes
+M|tm18|On les avait sorties d'un hangar|<À l'arrivée, on les a ouvertes
+M|tm18|Il montait la nuit, à Paris|<Il a terminé le tournage un an plus tard
+tm18|Il montait la nuit, à Paris|Il a continué comme avant. Il montait la nuit, à Paris
+pt04|C'est à lui. Il se tourne vers Brenda.|C'est à son tour. Il se tourne vers Brenda.
+pt04|Le dernier jour, on attendait Kit au tribunal. Il n'est pas venu. La mère a obtenu la garde des sept enfants. Il est sorti de leur vie, et il n'y est pas revenu.|Le dernier jour, on attendait Kit au tribunal. On a regardé la porte jusqu'à midi. Il n'est pas venu. L'avocat a rangé ses papiers, le juge a constaté l'absence. Macaulay s'était préparé à cette journée comme à un combat, et il n'y avait personne en face.
+pt04|L'avocat avait rangé ses papiers. On a regardé la porte jusqu'à midi. Un juge a constaté l'absence. Macaulay s'était préparé à cette journée comme à un combat, et il n'y avait personne en face.|La mère a obtenu la garde des sept enfants. Kit est sorti de leur vie, et il n'y est pas revenu.
+pt04|En 2017, il part tourner|Entre-temps, il était parti tourner
+pt04|et il y rencontre une actrice, Brenda Song.|et il y avait rencontré une actrice, Brenda Song.
+M|pt05|À Noël, il y avait un sapin|<Dehors, un journal à scandale
+pt05|Nancy Juvonen. On leur propose|Nancy Juvonen.¶On leur propose
+M|pt05|Nancy a raconté qu'au début|<On leur propose un film d'horreur
+pt06|Il a demandé à partir. Le président|Diego a demandé à partir. Le président
+lc07|elle a peur que l'on rie encore.|elle a peur que l'on rie d'elle encore une fois.
+sc05|avait des chances d'exister.|avait de bonnes chances d'exister pour de vrai.
+sc08|et Deborah a pris la main de son frère.|et Deborah a pris la main de son petit frère.
+pt08|Il regardait le vélo à la télévision, et il commentait.|Marco regardait le vélo à la télévision, et il commentait.
+pt08|La veille au soir, il s'était assis avec sa petite équipe.|La veille au soir, Pantani s'était assis avec sa petite équipe.
+pt10|Il l'a entendu. Un gardien a l'habitude|Robert l'a entendu. Un gardien a l'habitude
+pt11|Elle ne voulait pas y aller. Elle entre sur scène|Elle ne voulait pas y aller. On était venu la chercher chez elle. Elle avait bu, elle dormait sur le canapé, et on l'avait portée jusqu'à la voiture. Elle s'était réveillée dans l'avion, a-t-on raconté.¶Elle entre sur scène
+X|pt11|On était venu la chercher chez elle.
+pt11|Il l'a trouvée le lendemain après-midi. Elle avait trop bu, après trop de jours sans boire.|Le lendemain, à dix heures, il a passé la tête. Elle était couchée, il l'a crue endormie, et il a refermé doucement. L'après-midi, il est revenu, et elle n'avait pas bougé. Elle avait trop bu, après trop de jours sans boire.
+pt11|À dix heures, il avait passé la tête. Elle était couchée, il l'avait crue endormie, et il avait refermé doucement. En bas|En bas
+pt12|aussi bruyante qu'il est timide. Ils se marient|aussi bruyante qu'il est timide.¶Ils se marient
+M|pt12|La première fois, dans un club|<Ils se marient sur une plage
+M|pt15|On le lui a annoncé dans un couloir|<Des hommes en blouse blanche
+pt15|On le lui a annoncé dans un couloir.|On l'a annoncé à Romy dans un couloir.
+M|pt15|Elle demandait à l'enfant s'il avait|>Le garçon qui joue avec elle
+M|pt15|Autour de la caméra, tout le monde savait|>Elle demandait à l'enfant s'il avait
+pt15|Elle n'a pas demandé qu'on change quoi que ce soit à la scène.|Elle n'a pas demandé que l'on change une ligne.
+pt16|Il y en avait soixante-dix-neuf. Elle avait porté dans l'une d'elles, bleu nuit, tout un bal à la Maison-Blanche au bras de John Travolta.|Il y en avait soixante-dix-neuf. Dans l'une d'elles, bleu nuit, elle avait dansé à la Maison-Blanche avec John Travolta, et tout le bal s'était écarté pour les regarder.
+pt18|Ils sont huit enfants dans trois chambres.|Chez les Burrell, il y a huit enfants dans trois chambres.
+pt18|Il voudrait devenir joueur. On le fait essayer, on ne le prend pas. Il s'engage trois ans dans la marine.|Il voudrait devenir joueur. Il s'est entraîné pendant des années avec des champions, et il se croit chez lui. On le fait essayer, on ne le prend pas. Il est trop petit, lui dit-on, ou bien c'est trop tard. Il s'engage trois ans dans la marine, et il s'occupe de pièces d'avion, dans une base, en Californie, puis au Japon.
+X|pt18|Il s'était entraîné pendant des années
+M|pt19|Il avait fait ses comptes|<Il songe à quitter son emploi
+pt19|Il avait fait ses comptes. S'il vendait|Markus fait ses comptes. S'il vendait
+pt19|il gagnerait autant que son salaire. Il les vendait déjà depuis longtemps. Il n'osait pas y croire. Il attendait que cela s'arrête, comme tout ce qu'il avait commencé.|il gagnerait autant que son salaire. Il les vend déjà depuis longtemps. Il n'ose pas y croire. Il attend que cela s'arrête, comme tout ce qu'il a commencé.
+M|pt22|Au lycée, il chantait dans un groupe|<Il apprend tous les instruments
+pt10|Il avait un ami journaliste, Ronald Reng.|Robert avait un ami journaliste, Ronald Reng.
+pt10|quand il ne jouerait plus. Robert avait hâte.|quand il ne jouerait plus. Il avait hâte.
+pt11|Un ami a fait passer une cassette.|Un ami, Tyler, rencontré à l'école de théâtre, a fait passer une cassette. Un jeune homme de dix-neuf ans, Nick, l'a mise dans sa voiture. Il a cru d'abord que c'était un vieil enregistrement. Il lui a téléphoné. Elle avait seize ans, elle lui a répondu qu'elle avait déjà un petit métier et qu'elle verrait.
+X|pt11|Il s'appelait Tyler, il l'avait rencontrée
+pt11|Son manager la met dans sa voiture|Nick, qui est devenu son manager, la met dans sa voiture
+pt12|Le même mois, il doit jouer|À la fin de ce mois d'août, il doit jouer
+M|pt13|Kevin Costner avait dit encore une chose|<Ensuite, des hommes ont soulevé
+pt13|Kevin Costner avait dit encore une chose. Si elle|Il a dit encore une chose. Si elle
+pt15|On lui a proposé de tout annuler. Elle a hésité. Au mois d'octobre, elle est sur le plateau.|On lui a proposé de tout annuler. Elle a hésité.
+pt15|si elle ne travaillait pas, elle ne se lèverait plus.|si elle ne travaillait pas, elle ne se lèverait plus. Au mois d'octobre, elle est sur le plateau.
+pt16|Sur le drapeau, au milieu des fleurs blanches|Sur le cercueil, au milieu des fleurs blanches
+pt20|Susan est cette technicienne. Elle arrive|La technicienne s'appelle Susan. Elle arrive
+pt22|Larry n'avait pas claqué la porte. Il attendait depuis des heures|Larry avait pourtant patienté longtemps. Il attendait des heures
+pt22|que l'on veuille bien l'appeler. Il s'était levé et il était parti.|que l'on veuille bien l'appeler, et il n'y reconnaissait plus personne.
+pt23|Un acteur devait être frappé, dans une scène d'interrogatoire. C'était Batman qui frappait, c'était Heath qui recevait.|Dans la scène de l'interrogatoire, c'était Batman qui frappait, et Heath qui recevait.
+pt23|Il y en avait six. Chacun avait été prescrit|Il y avait six médicaments. Chacun avait été prescrit
+pt25|Ils s'étaient croisés encore. Ils se disaient bonjour. Mais il s'était senti idiot.|Ils se sont croisés encore, ils se sont dit bonjour. Jean-Michel se sentait idiot.
+pt25|Il n'y avait pas beaucoup de monde. Il n'avait pas voulu de tous ces gens. Il se tenait droit.|Le jour de l'enterrement, il n'y avait pas beaucoup de monde. Gérard n'avait pas voulu de tous ces gens. Il se tenait droit.
+pt26|Il lui a demandé d'abord si elle était folle.|Lee lui a demandé d'abord si elle était folle.
+pt29|Il a ses huit médailles. Il a vingt-trois ans. Dans les tribunes, sa mère s'est laissée tomber sur sa chaise.|Dans les tribunes, sa mère s'est laissée tomber sur sa chaise. C'était la septième.
+pt29|Ce soir-là, on lui en a remis une dernière, pour un relais. Il est monté|Le lendemain, il a nagé un relais, et il en a eu huit. Il avait vingt-trois ans. Il est monté
+pt29|comme quand il avait sept ans, mais cette fois il était sur le sol.|comme quand il avait sept ans, mais il n'y avait pas d'eau pour le porter.
+M|pt34|Ses parents enseignaient l'économie|<Elle était fille de professeurs
+pt34|Ses parents enseignaient l'économie, près de Boston. À huit ans, elle leur avait rendu un devoir qu'ils n'avaient pas demandé, sur le prix des peluches. À cinq ans, elle lisait toute seule un gros roman avec un sorcier, parce qu'elle n'avait pas envie d'attendre que l'on finisse le chapitre.|Les parents de Caroline enseignaient l'économie, près de Boston. À cinq ans, elle lisait toute seule un gros roman avec un sorcier, parce qu'elle n'avait pas envie d'attendre que l'on finisse le chapitre. À huit ans, elle leur avait rendu un devoir qu'ils n'avaient pas demandé, sur le prix des peluches.
+pt34|Elle était fille de professeurs, douée en mathématiques, timide.|Elle était douée en mathématiques, et timide.
+pt34|Un jour, il lui a proposé de venir. Elle a quitté Wall Street.|Un jour, il a proposé à Caroline de prendre un café, à Berkeley. Il avait l'air mystérieux. Il ne pouvait pas trop lui dire ce qu'il faisait. Puis il le lui a dit, et il lui a demandé de venir. Elle a quitté Wall Street, une bonne place, des collègues qu'elle aimait bien. Quand elle l'a annoncé à ses parents, elle leur a expliqué que c'étaient des gens qui voulaient améliorer le monde.
+X|pt34|Ils avaient pris un café, à Berkeley.
+pt34|Sam a voulu témoigner à son tour. À plus de cent questions|Sam a voulu témoigner à son tour. Ses avocats le lui avaient déconseillé. Il pensait qu'il saurait expliquer, si on lui laissait le temps. Il répondait à côté, il corrigeait les questions. On lui rappelait une phrase, il ne s'en souvenait pas, et on la projetait au mur. Derrière lui, ses parents se tenaient par l'épaule.¶À plus de cent questions
+X|pt34|Ses avocats le lui avaient déconseillé. Il pensait
+pt35|le compte de ce que valaient leurs actions. Un dimanche de septembre, Adam s'est enfermé|le compte de ce que valaient leurs actions.¶Adam ne comprenait pas. Le mois d'avant, on l'écoutait encore debout. Il a enlevé la dédicace, il a rendu les six millions du mot, il a promis de mettre des chaussures. Rien n'y faisait.¶Un dimanche de septembre, il s'est enfermé
+X|pt35|Il ne comprenait pas. Le mois d'avant
+pt36|Il raconte l'appel du Texas. Les jurés l'ont déclarée|Il raconte l'appel du Texas. Les avocats le traitent de menteur, de drogué. Il répond doucement. Pour une fois, il n'a rien à cacher. Elle porte un sac de prix, on le lui a reproché, des chaussures basses. Elle prend des notes.¶Les jurés l'ont déclarée
+X|pt36|Les avocats le traitent de menteur
+pt36|avec un bracelet électronique à la cheville. Dix ans après|avec un bracelet électronique à la cheville. Elle avait le droit de sortir quarante-huit heures par semaine. Le reste du temps, elle était prisonnière de la maison la mieux tenue du pays.¶Dix ans après
+X|pt36|Elle avait le droit de sortir quarante-huit heures
+pt37|Puis tout ce qu'il a. Il vend son appartement, et la banque est sur le point de les lâcher.|Puis tout ce qu'il a. Et malgré cela, la banque est sur le point de les lâcher.
+pt37|au milieu de vingt personnes qui prenaient des notes. Il ne pesait plus que quarante-cinq kilos. Certains|au milieu de vingt personnes qui prenaient des notes. Certains
+pt37|Un peu avant l'heure du départ, on frappe pour le chercher. Il y a de la fumée. La porte est fermée de l'intérieur. On l'appelle, on essaie d'ouvrir, on n'y arrive pas. Quand les pompiers l'ont enfoncée, il était sans connaissance.|Un peu après trois heures du matin, Andrew et les autres ont fini de charger les valises, et l'on frappe pour le chercher. Il y a de la fumée. La porte est fermée de l'intérieur. On essaie d'ouvrir, on n'y arrive pas. Quelqu'un répète son prénom, si fort que les voisins se réveillent. Les pompiers sont là en quelques minutes. Ils ne voient pas de grandes flammes, seulement cette fumée, dans une pièce très petite. Quand ils ont enfoncé la porte, il était sans connaissance.
+X|pt37|Il était un peu plus de trois heures du matin.
+pt38|avec le cours de la Bourse. Il le regarde en montant|avec le cours de la Bourse. Skilling le regarde en montant
+pt39|À Halifax, le jour de l'enterrement, le cercueil était fermé. Elle est rentrée dans la maison, avec les deux chiens.|À Halifax, quelques jours plus tard, on l'a enterré. Le cercueil était fermé. Il n'y avait pas beaucoup de monde. Presque personne ne savait encore qu'il était mort. Elle est rentrée dans la maison, avec les deux chiens. Sur le site, l'argent continuait d'arriver.
+X|pt39|C'était quelques jours après leur retour.
+pt15|On lui a proposé de tout annuler. Elle a hésité.|On lui a proposé de tout annuler. Elle a hésité quelques jours.
+pt23|et Heath qui recevait.|et Heath qui recevait les coups, prise après prise.
+pt37|Puis tout ce qu'il a. Et malgré cela, la banque est sur le point de les lâcher.|Puis tout ce qu'il a. Il fait et refait les comptes, tard le soir, sur un coin de table. Et malgré cela, la banque est sur le point de les lâcher.
+pt40|Vers 2010, il y en a une. Une loi oblige|Vers 2010, il s'en présente une, plus délicate que les autres. Une loi oblige
+pt40|comme pour une promenade. Il prend le train|comme pour une promenade. C'est un dimanche. La police surveillait son téléphone, et des détectives payés par Nissan le suivaient dans la rue. On les avait menacés d'une plainte, et ils venaient d'interrompre leur filature. Il fait trois cents mètres. Il ne se retourne pas. À la gare, il garde son masque et regarde ses chaussures. Il y a peu de gens au Japon dont le visage soit aussi connu.¶Il prend le train
+X|pt40|C'est un dimanche. La police surveillait
+pt40|deux faux musiciens la poussent dans le hall.|deux faux musiciens poussent la malle dans le hall.
+pt41|Il les écoutait sans se retourner. Puis on lui a donné la parole, et il s'est tourné vers elles.|Un homme avait apporté la photographie de sa femme, malade, et de leur maison. Une jeune femme a parlé de ses parents. Elle avait trente ans, et c'était elle qui les nourrissait, à présent. Madoff les écoutait sans se retourner. Il buvait de l'eau.¶Puis on lui a donné la parole. Il avait vécu, a-t-il expliqué, dans un tourment que l'on ne pouvait pas imaginer. À la fin, il s'est tourné vers elles.
+X|pt41|Dans la salle, personne n'applaudissait.
+pt42|Il est entré à Wall Street et il en est sorti le premier jour, un lundi d'octobre 1987, avec le krach.|Il est entré à Wall Street, dans une grande maison, tout en bas de l'échelle.
+pt42|Le premier jour, un cadre l'avait invité à déjeuner en haut d'une tour. Il ne mangeait pas, il buvait.|Dès les premiers jours, un cadre l'a invité à déjeuner en haut d'une tour. L'homme ne mangeait pas, il buvait.
+pt42|il portait un costume à cent dollars.|il portait un costume à cent dollars.¶Pendant des mois, il a composé des numéros pour les autres. Le jour où on lui a permis enfin de vendre lui-même, c'était un lundi d'octobre 1987, celui du krach. Le soir, il n'y avait plus rien à vendre, et bientôt il n'a plus eu d'emploi.
+pt42|Il valait mieux rester au port. Il avait un rendez-vous, il avait insisté.|Il valait mieux rester au port. Belfort avait un rendez-vous, il avait insisté.
+pt42|et on l'entendait pleurer. Elle a déposé|et on l'entendait pleurer. Christina a déposé
+pt42|La grande maison était perdue. Sa petite sœur|La grande maison était perdue. Un huissier avait fait la liste des meubles. Christina a mis dans sa voiture ce qu'elle pouvait, et elle est partie pour Los Angeles. Quand on lui demandait ce que faisait son père, elle répondait qu'il voyageait.¶Sa petite sœur
+X|pt42|Un huissier avait fait la liste des meubles. Christina avait
+M|pt43|Pendant le traitement, il n'avait plus|<Lance a guéri.
+pt43|Pendant le traitement, il n'avait plus|Pendant le traitement, Lance n'avait plus
+pt43|Lance a guéri.|Il a guéri.
+pt45|Elle savait ce que voulait dire ce serment-là. C'était vrai.|Elle connaissait ce serment-là. Il ne le sortait que lorsqu'il était pris. Rowena avait donc dit vrai.
+pt46|En juin 2022, on l'a conduit à la prison. Ils se sont assis|En juin 2022, on l'a conduit à la prison. Il y avait près de mille kilomètres. C'est lui qui avait insisté, June n'était pas du voyage. Il marchait avec difficulté. Il avait pensé à cette conversation pendant neuf ans.¶On avait prévu un médiateur, un prêtre. Ils se sont assis
+X|pt46|Il y avait près de mille kilomètres. C'est lui
+pt47|On l'opère du genou, du dos, du dos encore. Un jour, il s'entraîne|On l'opère du genou, du dos, du dos encore. Un matin de 2014, il n'arrive pas à nouer ses lacets. Il se lève en se tenant aux murs. Parfois, on l'aide à sortir du lit. Il regarde les tournois à la télévision, sans le son. Des garçons de vingt ans l'ont remplacé, et ils frappent plus loin que lui. Ils disent tous que c'est à cause de lui qu'ils ont commencé.¶Un jour, il s'entraîne
+X|pt47|Il y avait eu un matin de 2014
+pt47|et on l'a vue dans le monde entier. À un dîner d'anciens champions, il avait confié à voix basse que c'était terminé pour lui.|et on l'a vue dans le monde entier.
+pt47|On lui demande de marcher droit|Cette nuit-là, on lui demande de marcher droit
+pt47|On venait de lui souder deux vertèbres, en dernier recours.|On venait de lui souder deux vertèbres, en dernier recours. Au printemps, à un dîner d'anciens champions, il avait confié à voix basse que c'était terminé pour lui.
+pt47|sa voiture dévale un ravin. Sa jambe droite|sa voiture dévale un ravin. Un adjoint du shérif passe la tête par le pare-brise. Il trouve un homme très calme, encore attaché, qui lui dit son prénom. Tiger. Il lui faut un moment pour comprendre.¶Sa jambe droite
+X|pt47|Un adjoint du shérif avait passé la tête
+pt48|on lui donne des rôles. À vingt-sept ans, il est Charlie Chaplin.|on lui donne de petits rôles.¶À vingt-sept ans, il est Charlie Chaplin.
+M|pt48|Il s'installe à New York. Il trie|<À vingt-sept ans, il est Charlie Chaplin
+pt49|Ils s'étaient séparés quand il était petit.|Ses parents s'étaient séparés quand il était petit.
+pt49|Il a dix-huit ans. Il monte sur la scène, il raconte sa première blague.|Il a dix-huit ans. Avant d'entrer, on touche une souche d'arbre, pour se porter chance. Des géants l'ont touchée avant lui. Il y pose la main à son tour, il monte sur la scène, il raconte sa première blague.
+X|pt49|On touche une souche d'arbre
+M|pt49|En août 2019, dans la ville voisine|>Des gens qui l'admiraient l'ont quitté
+M|pt49|L'été suivant, pendant l'épidémie|>En août 2019, dans la ville voisine
+pt50|Il a dit que c'était ce qui l'avait le plus touché.|Stromae a dit que c'était ce qui l'avait le plus touché.
+pt50|Elle leur montrait des pays.|Miranda leur montrait des pays.
+M|pt50|On l'avait mis dans un pensionnat|<Il joue de la batterie, il fait du rap
+pt50|On l'avait mis dans un pensionnat, à quinze ans, chez des jésuites|À quinze ans, on l'a mis dans un pensionnat, chez des jésuites
+pt50|Il fait écouter à Luc. Si Luc|Il fait écouter à son frère Luc. Si Luc
+pt50|Pour le clip, il a fait construire|Pour le clip de la chanson sur le père, il a fait construire
+pt50|Avec son frère Luc et Coralie|Avec Luc et Coralie
+pt50|et il ne sait pas s'arrêter. En 2015, il commence|et il ne sait pas s'arrêter.¶En 2015, il commence
+M|pt50|Un soir, il est sur scène à New York|<En 2015, il commence une grande
+pt51|La même année, avec l'école, elle devait|La même année, avec l'école, Simone devait
+pt51|Simone s'était mise dans un coin|Elle s'était mise dans un coin
+pt51|Avant de saluer, elle a fermé|Ce soir-là, avant de saluer, elle a fermé
+pt52|Il en copiait d'autres, trouvait-on. Il est aux toilettes|Il en copiait d'autres, trouvait-on. Il le vendait lui-même, avec quelques amis, dans le coffre d'une voiture. Il allait de magasin en magasin. À la radio, on lui avait conseillé, gentiment, d'essayer le rock. Un animateur lui avait demandé ce qu'un petit Blanc venait faire là-dedans. Il était rentré, il avait posé le carton dans l'entrée, et il avait regardé dormir sa fille.¶Il est aux toilettes
+X|pt52|Il l'avait vendu lui-même
+pt53|Cet été-là, en 2021, il fait un disque|À l'été 2021, il fait un disque
+M|ar01|Il avait commencé dans les billards|<Il avait appris le métier en mer
+ar01|Il avait commencé dans les billards|Lustig avait commencé dans les billards
+ar01|Il avait appris le métier en mer|Le vrai métier, il l'avait appris en mer
+M|ar01|La guerre avait vidé les paquebots|<Un shérif de l'Oklahoma
+pt37|tard le soir, sur un coin de table.|tard le soir, tout seul, sur un coin de table.
+M|ar04|Pendant la traversée, ils avaient relu|<Après deux mois de mer
+ar04|Pendant la traversée, ils avaient relu|Pendant la traversée, ils ont relu
+ar04|Ils savaient par cœur la largeur des avenues.|Ils savent par cœur la largeur des avenues.
+ar04|les malades couchés sur le pont. Beaucoup sont morts à l'hôpital de Belize. Des deux cent cinquante|les malades couchés sur le pont. En mer, on en jetait un par-dessus bord presque tous les jours. À l'hôpital de Belize, on les a mis dans des draps. C'était la première vraie maison qu'ils voyaient depuis l'Écosse. Beaucoup y sont morts.¶Des deux cent cinquante
+X|ar04|Pendant la traversée, on en jetait un
+M|ar06|On a fixé la date au 9 mai.|<Elle a répondu par un procès.
+M|ar06|Elle a répondu par un procès.|<On a fixé la date au 9 mai.
+ar06|On a fixé la date au 9 mai. Le 7, la famille Humbert a pris le train.|On a fixé la date au 9 mai.
+ar06|Le soir du 6, elle était encore dans sa loge, à l'Opéra, avec ses diamants. On l'avait lorgnée d'un balcon à l'autre. Elle souriait, elle bavardait, elle avait salué le préfet de police. Son avocat était venu lui baiser la main.|Le soir du 6, elle est encore dans sa loge, à l'Opéra, avec ses diamants. On la lorgne d'un balcon à l'autre. Elle sourit, elle bavarde, elle salue le préfet de police. Son avocat vient lui baiser la main.
+ar06|Dans trois jours, chère madame, lui avait-il dit, ces gens-là vous demanderont pardon à genoux.|Dans trois jours, chère madame, lui dit-il, ces gens-là vous demanderont pardon à genoux.¶Le lendemain, la famille Humbert a pris le train.
+ar06|au mois de décembre. On avait soupçonné tout leur entourage|au mois de décembre. Ils vivaient dans un petit appartement, les volets clos. On les avait cherchés au Brésil, à Londres, en Amérique, des hommes barbus et des dames corpulentes avaient passé la nuit au poste dans toute l'Europe. Un voisin avait remarqué cette famille française qui ne sortait qu'à la tombée du jour. Quand les policiers ont enfoncé la porte, Thérèse les a grondés. Elle était souffrante, on aurait pu sonner.¶À Paris, on avait soupçonné tout leur entourage
+X|ar06|Ils vivaient dans un petit appartement, les volets clos.
+ar07|Arlette l'attendait. Elle était venue|Une jeune femme l'attendait, Arlette. Elle était venue
+ar07|Il a épousé un mannequin, Arlette, si belle|Arlette est mannequin, si belle
+ar07|qui connaissait tout le monde. On l'a arrêté la veille de Noël.|qui connaissait tout le monde. On l'a arrêté aussitôt.
+ar07|besoin de son nom sur l'affiche. Son fils Claude|besoin de son nom sur l'affiche. Les photographes se bousculaient pour elle, comme au temps des concours d'élégance. On lui demandait si elle avait su d'où venait l'argent. Elle répondait qu'il l'aimait, qu'il était bon père, et que, dans leur monde, une femme ne posait pas cette question-là.¶Son fils Claude
+X|ar07|Les photographes se bousculaient pour elle
+ar13|il la pose à côté de la photographie. Ce ne sont pas les mêmes.|il la pose à côté de la photographie, et il les regarde à la loupe, sous la lampe de la cuisine. Le lobe est attaché chez le petit, il pend chez l'autre. Ce ne sont pas les mêmes oreilles.
+ar13|Il regarde l'une, il regarde l'autre, à la loupe, sous la lampe de la cuisine. Le lobe est attaché chez le petit, il pend chez l'autre. Il recommence|Il recommence
+M|ar13|En prison, il lisait dans les journaux|<C'est la parole d'un homme qui a menti
+ar13|C'est la parole d'un homme qui a menti toute sa vie. Il avait|Sur cette famille, on n'a que la parole d'un homme qui a menti toute sa vie. Il avait
+ar15|Elle l'avait vu tout petit, dans le film de Noël.|Neff l'avait vu tout petit, dans le film de Noël.
+ar18|On leur a demandé de préparer des questions|On a demandé aux sept journalistes de préparer des questions
+ar18|Avec la photographie pour modèle, il a rédigé trois lettres.|Avec la photographie pour modèle, il s'est exercé pendant tout un après-midi. C'était mauvais. Il a recommencé, en allant vite, sans réfléchir, comme Elmyr le lui avait appris. Une main qui hésite se trahit. Hughes écrivait sur du papier jaune réglé, et on en trouve dans toutes les papeteries.¶Il a rédigé trois lettres.
+X|ar18|Il s'était d'abord exercé
+M|ar18|Il avait fallu négocier.|<Ils ont payé sept cent cinquante
+ar18|La première fois, à Zurich, elle mourait de peur.|La première fois, Edith mourait de peur.
+M|ar19|Il était né à l'Est, dans une famille|<Il vendait des souvenirs de guerre.
+ar19|Le client a payé. Il n'a rien remarqué.|Un client l'a payé très cher. Il n'a rien remarqué. Il en était si fier qu'il l'a rangé dans son coffre, à côté d'un uniforme. Le soir, il le relisait. De temps en temps, il le montrait à un ami sûr.
+X|ar19|Il en était très fier. Il l'a rangé
+ar19|Le samedi suivant, les machines du Sunday Times tournent.|Le soir même, les machines du Sunday Times tournent pour l'édition du lendemain.
+ar25|Il s'appelait Gilliard. Il avait suivi|Le précepteur s'appelait Gilliard. Il avait suivi
+ar25|En 1991, en Russie, on a ouvert une fosse où se trouvaient le tsar, l'impératrice et trois de leurs filles. On savait maintenant lire dans ces choses-là. On a comparé. Elle n'avait aucun lien avec eux.|En 1991, en Russie, on avait ouvert une fosse, dans une forêt. On savait maintenant lire dans ces choses-là. Il a fallu demander un peu de sang à un prince anglais, le mari de la reine, qui était le petit-neveu de l'impératrice. C'étaient bien eux, le tsar, sa femme et trois de leurs filles. Il manquait deux corps, un garçon et une fille. En Virginie, des gens ont repris espoir.
+ar25|Il a fallu demander un peu de sang à un prince anglais, le mari de la reine, qui était leur petit-neveu. C'était bien le tsar. Il manquait deux corps, un garçon et une fille. En Virginie, des gens ont repris espoir. Il manquait donc quelqu'un.|On a comparé avec le petit bloc de l'hôpital. La vieille dame aux chats n'avait aucun lien avec eux.
+ar28|Il vit dans une maison rose, avec son nom|Brinkley vit dans une maison rose, avec son nom
+im02|Il se présente en Écosse.|Perkin se présente en Écosse.
+im10|mais ce n'était pas possible. Ils descendent à Köpenick.|mais ce n'était pas possible.¶Ils sont dans un compartiment de troisième classe, avec leurs fusils entre les genoux. Ils se demandent tout bas de quoi il s'agit. L'un d'eux pense à un complot. Ils n'osent pas s'adresser à lui. Le vieux, assis près de la vitre, regarde défiler les jardins. Il ne savait pas, a-t-il dit, s'il réussirait à descendre du train.¶Ils descendent à Köpenick.
+im10|et quarante-cinq pfennigs. Le trésorier aimerait un reçu.|et quarante-cinq pfennigs. Le trésorier, von Wiltberg, recompte les piles. Le vieux capitaine se tient derrière lui, sans impatience. Il a attendu bien plus longtemps que cela, à d'autres guichets. Il trouve qu'il manque un peu d'argent, et il en fait la remarque.¶Le trésorier aimerait un reçu.
+X|im10|Le trésorier s'appelle von Wiltberg.
+im16|il imitait les gens à la perfection. À dix-sept ans|il imitait les gens à la perfection. Les voisins se souvenaient d'un petit garçon qui restait à table avec les adultes et qui corrigeait leurs phrases. Il téléphonait au bureau des immatriculations en se faisant passer pour un millionnaire de passage. L'employé le croyait. Il raccrochait, et il se tournait vers son frère pour voir s'il riait.¶À dix-sept ans
+X|im16|Les voisins se souvenaient d'un petit garçon
+M|im16|Avant de s'en aller, il avait essayé|<Au bout de quelques semaines, il est parti
+im16|Avant de s'en aller, il avait essayé|Le baronnet avait essayé
+im16|qu'elle ait jamais rencontré. Ils se sont mariés.|qu'elle ait jamais rencontré.
+im23|Il l'appellera Anahareo. Elle vient vivre dans sa cabane, et un matin d'hiver, elle l'accompagne sur sa ligne de pièges.|Il l'appellera Anahareo.
+im23|Elle avait gardé le retour.|Elle avait gardé le retour.¶Un matin d'hiver, elle l'accompagne sur sa ligne de pièges.
+ar04|Le capitaine met une chaloupe à la mer.|Rien ne vient. Le capitaine met une chaloupe à la mer.
+ar07|De temps en temps, un inspecteur consciencieux écrit un rapport.|De temps en temps, dans un bureau, un inspecteur un peu trop consciencieux écrit un rapport.
+im23|Il aurait suffi d'un mot, le lendemain, au journal de la ville.|Il aurait suffi d'un mot, le lendemain matin, au journal de la ville.
+pe01|d'une jeune sténographe, Rose. Sa mère a écrit à la fiancée.|d'une jeune sténographe, Rose. Elle était minuscule, comme lui. Ils avaient attendu sur le même quai, après un concert, et il avait oublié où il allait. Elle avait vingt et un ans, elle était la plus jeune fille d'un marchand de fruits.¶Sa mère, à lui, a écrit d'Italie à la fiancée.
+pe01|Rose l'a épousé quand même.|Rose l'a épousé quand même. Il a tout de suite repris la boutique du beau-père, et il l'a menée à la faillite en quelques mois. Elle ne lui en a pas voulu. Elle aurait été très heureuse, dirait-elle, avec un comptable.
+X|pe01|Elle était minuscule, comme lui. Ils se tenaient
+pe01|Il a proposé lui-même que l'on contrôle ses comptes. Le vérificateur a mis du temps à comprendre qu'il n'y avait pas de comptes. Il n'y avait que des fiches, avec des noms. Le journaliste|Il a proposé lui-même que l'on contrôle ses comptes. Edwin Pride, le vérificateur, s'est installé dans une pièce sans air, au milieu de quarante mille petites cartes. Il en faisait des piles. Ponzi venait lui souhaiter bonne nuit. Plus Pride additionnait, plus le total de ce qui était dû montait, et il cherchait encore la page où l'on aurait inscrit ce que l'on possédait. Il a mis du temps à comprendre qu'il n'y avait pas de comptes. Il n'y avait que des fiches, avec des noms.¶Le journaliste
+X|pe01|Edwin Pride, le vérificateur, travaillait
+pe01|Elle devait le rejoindre quand il aurait une situation. Elle a attendu, puis elle a demandé le divorce. Elle a travaillé toute sa vie comme comptable.|Elle devait le rejoindre quand il aurait une situation. Sur le quai, il lui avait promis que ce ne serait pas long. Il pleurait. Il lui a écrit de Rome, de Naples, puis du Brésil, où il avait trouvé une place dans une compagnie d'aviation. Les lettres disaient toutes que cela commençait à aller bien.¶Rose a attendu, puis elle a demandé le divorce. Elle a travaillé toute sa vie comme comptable, et elle a conservé les lettres.
+X|pe01|Sur le quai, il lui avait promis que ce ne serait
+cs04|Il n'a pas protesté. Il a rectifié|Leonardo n'a pas protesté. Il a rectifié
+M|cs05|Au procès, Tony Black a témoigné|<Ils ont eu vingt-cinq ans chacun.
+cs05|apprenaient que l'on dépensait leur part. Quand ils sont sortis, il n'y avait plus de part.|apprenaient que l'on dépensait leur part.
+cs05|Il a fait ses comptes. Il n'avait plus rien.|Il a fait ses comptes. Quand il est sorti, il n'y avait plus de part.
+cs21|il pleut, tout le monde rentre en famille.|il pleut, tout le monde rentre en famille. Il y a pourtant des rangées entières de sièges vides. Le vol ne dure pas plus de trente minutes, on a juste le temps de servir à boire.
+X|cs21|L'avion n'est qu'à moitié plein
+X|cs21|Il n'y a pas plus de trente minutes
+cs29|Il a donné un peu d'argent à Fanny.|Pierce a donné un peu d'argent à Fanny.
+pr22|Il s'appelle Olivier, il rentre du travail de nuit.|L'ouvrier s'appelle Olivier, il rentre du travail de nuit.
+im30|Elle ne les a pas, évidemment.|Jane Daniel n'a pas cet argent, évidemment.
+im30|On l'avait prévenue, et deux fois.|On l'avait prévenue, et deux fois. Elle avait eu le doute sous les yeux avant même d'envoyer le livre à l'imprimeur, sur deux feuilles à en-tête, et elle l'avait rangé dans un tiroir.
+X|im30|Elle avait eu le doute sous les yeux avant même
+X|im30|La question lui a fait peur.
+im30|Elle se met à raconter son malheur sur Internet.|Jane Daniel se met à raconter son malheur sur Internet.
+im30|Il l'avait revue. Ensuite, les Allemands|Il l'avait revue. On ne sait pas combien de temps on leur a laissé, ni ce qu'il lui a dit. Elle avait quatre ans.¶Ensuite, les Allemands
+X|im30|On ne sait pas combien de temps on leur a laissé, ni ce qu'il lui a dit. Elle avait
+im30|Elles croisaient cette petite dans la rue.|Elles croisaient cette petite dans la rue. Personne ne sait si quelqu'un lui a expliqué, à elle, pourquoi il avait parlé.
+X|im30|On ne sait pas si quelqu'un, plus tard
+im30|Elle ne s'est pas défendue. Elle vivait|Misha Defonseca ne s'est pas défendue. Elle vivait
+M|cs30|Les deux femmes s'étaient trouvées|<Quelques jours plus tard, le pasteur est revenu
+cs30|Mme Edwards les avait raccompagnés|En partant, Mme Edwards les avait raccompagnés
+M|cs30|Il admire tout, la petite salle|>On parle du jour, de l'heure
+M|cs30|Il s'appelait Wythe.|<On l'attend au-dessus
+cs30|Il s'appelait Wythe.|Le fils s'appelait Wythe.
+cs30|On l'attend au-dessus, dans la petite salle, où sa mère et sa sœur guettent un fiancé.|Là-haut, dans la petite salle, sa mère et sa sœur guettent un fiancé.
+cs30|On l'a mis dans la Tour, à quelques mètres|On a mis Blood dans la Tour, à quelques mètres
+fa21|Il ne pesait plus que trente-cinq kilos. Un matin, à l'appel|Il ne pesait plus que trente-cinq kilos. Il connaissait l'heure des trains. Il trouvait des photographies, des chaussures d'enfant attachées par les lacets. On l'avait choisi pour des essais de médecins, on lui avait donné le typhus. Il avait guéri. Il pensait que Gisela aurait voulu qu'il voie la fin de cela, pour le dire.¶Un matin, à l'appel
+X|fa21|Il connaissait l'heure des trains. Il avait
+fa21|d'un camp à l'autre, jusqu'en Autriche. Au début du mois de mai|d'un camp à l'autre, jusqu'en Autriche. Dans une galerie creusée sous une montagne, à Redl-Zipf, on leur a fait remonter les presses, puis on leur a donné l'ordre de tout détruire. Ils ont brûlé des billets pendant des jours. Il y en avait trop, cela ne voulait pas prendre. Des liasses entières s'envolaient par la cheminée, à moitié noires. Krüger est venu les saluer une dernière fois. Il partait en Suisse, a-t-il annoncé, dans une belle voiture, avec une jeune femme blonde et des valises. Il leur souhaitait bonne chance.¶Au début du mois de mai
+X|fa21|Dans une galerie creusée sous une montagne
+fa21|D'anciens prisonniers ont témoigné en sa faveur. Burger n'était pas de ceux-là.|D'anciens prisonniers ont témoigné en sa faveur. Il a trouvé un emploi dans une usine de papier. C'était celle qui fabriquait autrefois le papier de ses fausses livres.
+X|fa21|Après la guerre, il avait travaillé dans une usine
+fa21|Il était rentré à Prague. Tout de suite|Burger n'avait pas témoigné pour lui. Il était rentré à Prague. Tout de suite
+fa22|Paris est libéré, et il pourrait s'arrêter. Mais dans les camps de réfugiés, il y a des survivants dont aucun pays ne veut. Il leur fait des papiers pour embarquer vers la Palestine. L'armée française l'emploie, puis elle lui demande de préparer des cartes pour la guerre d'Indochine. Il démissionne le jour même.|Paris est libéré, et il pourrait s'arrêter. L'armée française l'emploie. Pendant quelques semaines, elle l'emmène en Allemagne. Il prépare des papiers pour des agents qui doivent entrer dans les camps avant que l'on ait tout brûlé. Il voit ceux qui en sortent. Il pense au vieux professeur. Puis on lui demande des cartes pour la guerre d'Indochine, et il démissionne le jour même.¶Dans les camps de réfugiés, il y a des survivants dont aucun pays ne veut. Il leur fait des papiers pour embarquer vers la Palestine.
+X|fa22|Pendant quelques semaines, l'armée l'avait emmené
+sv04|C'est vrai. En juillet 1945, l'Indianapolis|L'histoire du vieux marin est vraie. En juillet 1945, l'Indianapolis
+cs05|C'est un samedi de rien du tout.|C'est un samedi de rien du tout, comme tous les autres samedis.
+fa22|Il a des lunettes, une voix très douce.|Il a des lunettes, une voix très douce, des doigts toujours tachés.
+im23|Autour d'elles, on se penche|Autour d'elles, tout le monde se penche
+sv20|La maison s'appelait Furuflaten. C'était un petit village serré entre un fjord et une montagne.|Le village s'appelait Furuflaten, quelques maisons serrées entre un fjord et une montagne.
+M|sv20|Les dernières années, il ne voulait plus|<Parmi les hommes de Manndalen
+M|ce06|Au lycée, on se levait au tambour|<Bonaparte était allé faire la guerre
+ce06|Les gens se retournaient sur eux.|Les gens se retournaient sur lui.
+M|ce06|Avant de partir, il avait écrit au vice-roi|<Il est rentré épuisé.
+ce06|On a créé pour lui une chaire de professeur, et il a donné quelques leçons. Une attaque l'a paralysé à moitié. Il avait commencé une grammaire de la langue des pharaons. Il en a dicté la fin depuis son lit|On a créé pour lui une chaire de professeur. À ses cours, il s'arrêtait au milieu d'une phrase, à bout de souffle. Trois séances, puis plus rien. Il est retourné à Figeac, dans la maison où il était né, et il y a travaillé pendant tout l'automne à une grammaire de la langue des pharaons.¶Une attaque l'a paralysé à moitié. Il a dicté la fin depuis son lit
+X|ce06|À ses cours, il s'arrêtait
+fa04|Au bout de quelque temps, il n'avait plus su quoi lui proposer.|Au bout de quelque temps, Myatt n'avait plus su quoi lui proposer.
+fa04|Il a dit oui.|Myatt a dit oui.
+fa04|admirer la profondeur de ses bruns. Il l'a obligé à les reprendre. Drewe a fait|admirer la profondeur de ses bruns. En sortant, il avait obligé Drewe à les reprendre. Drewe a fait
+fa04|Myatt a cessé de poser des questions. Il livre à la gare|Il livre à la gare
+tm01|Les jurés ont estimé que c'était un accident. Les familles ont reçu une somme qu'on n'a pas révélée.|Les jurés ont estimé que c'était un accident.
+tm01|la liste de ceux qui avaient prévenu.|la liste de ceux qui avaient prévenu. Les familles ont reçu une somme qu'on n'a pas révélée.
+M|tm16|Costa-Gavras, un jeune assistant|<Il n'y a plus de Marcel.
+tm16|Il filme ce qu'il peut filmer sans lui, le viaduc|Il filme ce qu'il peut filmer sans le mari, le viaduc
+tm16|Du mari, il ne reste plus qu'un regard|De Marcel, il ne reste plus qu'un regard
+ev01|elle avait regardé la côte s'effacer en répétant tout bas adieu, France|elle avait regardé la côte s'effacer en répétant adieu, France
+ev02|Elsje exige qu'on l'attache avec des cordes, ce sont des ouvrages de valeur. Puis elle s'assoit|Elsje exige qu'on l'attache avec des cordes, ce sont des ouvrages de valeur. Il hausse les épaules. Il n'a jamais vu que l'on attache des livres. Elle insiste, il cherche une corde. Le fleuve est si gros que l'on parle de remettre le départ à demain. Demain, le commandant sera rentré.¶On finit par larguer. Elle s'assoit
+X|ev02|Il hausse les épaules. Il n'a jamais vu
+ev02|À Gorinchem, elle fait porter le coffre chez des amis|À Gorinchem, le batelier veut décharger d'abord les autres marchandises. Elle promet une pièce de plus. Le fils du batelier dit qu'il y a là-dedans quelque chose de vivant. Oui, répond-elle, les livres ont une vie. On met le coffre sur une brouette et l'on traverse la foire.¶Elle le fait porter chez des amis
+X|ev02|Le batelier voulait attendre.
+ev02|qui étaient trop blanches. À la nuit, il était passé de l'autre côté de la frontière.|qui étaient trop blanches.
+ev02|sans savoir comment on la tient.|sans savoir comment on la tient. À la nuit, il était de l'autre côté de la frontière.
+M|ev06|Des bûcherons, au petit jour|<Pour les derniers kilomètres
+ev06|Des bûcherons, au petit jour, leur avaient demandé s'ils étaient Polonais. Luteyn avait dit oui. L'un des hommes était parti à bicyclette, et ils avaient compris où il allait. Ils avaient couru|Des bûcherons, au petit jour, leur ont demandé s'ils étaient polonais. Luteyn a dit oui. L'un des hommes est parti à bicyclette, et ils ont compris où il allait. Ils ont couru
+ev16|coud des bandes de tissu pendant deux semaines. Quand c'est fini|coud des bandes de tissu pendant deux semaines. Sa femme, Petra, tient l'étoffe, elle la guide, elle la replie. Il y en a jusque sur le lit. La machine fait un bruit de train, et il faut espérer que personne, dans la rue, ne se demande ce que l'on peut bien coudre aussi longtemps.¶Quand c'est fini
+X|ev16|Sa femme, Petra, tient l'étoffe, elle la guide, elle la replie. Il y en a jusque sur le lit. La machine fait un bruit de train, et il faut espérer que personne, dans la rue, ne se demande ce que l'on peut bien coudre aussi longtemps.
+ex08|Ils cherchent le camp toute la journée, sans le trouver. Il fait presque nuit quand|Ils cherchent le camp toute la journée. Terray hurle des noms dans le brouillard. Les jambes d'Herzog s'enfoncent jusqu'aux cuisses. On sonde la neige avec les piolets, on creuse un trou, et le trou s'écroule. Ils savent que le camp est là, à quelques longueurs de corde, avec du thé, des camarades, un duvet pour chacun. Ils passent sans doute tout près. Ils se remettent à marcher en rond.¶Il fait presque nuit quand
+X|ex08|Terray hurle des noms dans le brouillard.
+ex08|Personne n'avait dormi. On se massait|Personne n'a dormi. On se massait
+ex09|Il a mis une heure à faire soixante mètres. Il s'est retrouvé collé à la pierre, les doigts dans une fissure, sans rien sous les semelles, et il a pensé|Il avait mis une heure à faire soixante mètres. Il s'était retrouvé collé à la pierre, les doigts dans une fissure, sans rien sous les semelles, et il avait pensé
+ce06|Il a peur de se tromper. Il fouille|Il a peur de se tromper. Il se lève, il fait trois pas sous la soupente, la tête baissée, il revient s'asseoir. Il fouille
+ev01|Elle ne dit rien. D'habitude, les blanchisseuses parlent.|Elle ne dit rien. D'habitude, les blanchisseuses parlent et rient très fort.
+ex08|Et il se rechausse.|Et il se rechausse, les doigts gourds, sans rien ajouter.
+ex08|Puis il prend un couteau, il fend|Puis il prend son couteau, il fend
+ex19|Dans l'une d'elles, Jack demandait|Dans l'une de ces lettres, Jack demandait
+ex23|et l'on boit un peu de liqueur. À deux heures vingt, ils repartent. Le vent est de face.|et l'on boit un peu de liqueur.
+ex23|il n'y a rien, une plaine blanche qui bouge.|il n'y a rien, une plaine blanche qui bouge. À deux heures vingt, ils repartent. Le vent est de face.
+M|ex23|Un avion du Krassine les avait repérés|>Malmgren n'avait plus la force de marcher
+ex24|Il était assis sur une chaise, dans un hangar sans lumière. On ne voulait pas allumer|Il était assis sur une chaise. On ne voulait pas allumer
+sv06|Il lui a donné des cachets pour la douleur. Puis il a noué les deux cordes bout à bout.|Il lui a donné des cachets pour la douleur.
+sv06|Alors Simon est allé le rejoindre. Ils n'en ont pas parlé.|Alors Simon est allé le rejoindre. Ils n'en ont pas parlé. Il a sorti les deux cordes, et il les a nouées bout à bout.
+ex10|Messner est retourné là-haut en 1980, absolument seul. Puis il a gravi|Messner est retourné là-haut en 1980, absolument seul. Il était parti du côté du Tibet, sans corde, sans radio. Une amie l'attendait au pied. La première nuit, avant l'aube, un pont de neige avait cédé, et il s'était retrouvé huit mètres plus bas, dans le noir, sa lampe éteinte. S'il sortait d'ici, s'était-il promis, il renonçait. Il en était sorti par une petite corniche, et sans y penser davantage, il avait continué vers le haut. Au troisième jour, il partageait son repas en deux. Il sentait quelqu'un à côté de lui, et il lui donnait sa part.¶Puis il a gravi
+X|ex10|Il était parti du côté du Tibet, sans personne
+ex10|Dehors, il trace une flèche vers le bas.|Dehors, Habeler trace une flèche vers le bas.
+ex12|Il avait une trentaine d'années. Il notait|Pigafetta avait une trentaine d'années. Il notait
+ex12|L'hiver les surprend sur une côte grise, au bout du monde.|Il y a soixante jours de pluie au large de l'Afrique, puis des tempêtes où les mâts plient. Une nuit où tous pleuraient en attendant la mort, une flamme est apparue tout en haut du navire, dans le noir. Elle est restée là plus de deux heures. C'était saint Elme, a écrit Pigafetta. Quand elle s'est éteinte, il est resté aveugle un quart d'heure, à crier miséricorde. Puis la mer s'est calmée.¶L'hiver les surprend sur une côte grise, au bout du monde.
+X|ex12|Avant ce froid, il y avait eu soixante jours
+M|ex17|À l'aller, ils se levaient avant l'aube|<Ils ont réussi. Le 11 février
+ex17|À l'aller, ils se levaient avant l'aube|Pendant deux mois, ils se sont levés avant l'aube
+ex17|Ils pensaient être les premiers à le voir, et tous les soirs|Ils pensaient être les premiers à voir ce pays, et tous les soirs
+ex17|Il leur reste de quoi manger pour un mois|Au retour, il leur reste de quoi manger pour un mois
+ex17|Si Burke, Wills et King n'avaient pas pris une journée|À vingt-deux kilomètres derrière lui, trois hommes lisaient la lettre. S'ils n'avaient pas pris une journée
+ex17|Quelques jours plus tôt, Wills racontait encore|La veille encore, Wills racontait
+ex23|Nobile avait demandé qu'on l'allonge|Au début, Nobile avait demandé qu'on l'allonge
+ex23|Un avion du Krassine les avait repérés l'avant-veille|C'était un avion du Krassine qui les avait repérés, l'avant-veille
+M|ex23|On avait vu d'abord la fumée.|<Le même soir, à huit heures, le Krassine
+ex23|On avait vu d'abord la fumée. Ils avaient allumé|Dans la tente rouge, le même soir, on a vu d'abord la fumée. Ils ont allumé
+ex23|Le même soir, à huit heures, le Krassine s'est arrêté|À huit heures, le Krassine s'est arrêté
+M|ex24|Il était venu avec l'avion attaché derrière un camion|<À l'aube, il bruine.
+ex24|Il était venu avec l'avion attaché|Lindbergh était venu dans la nuit, avec l'avion attaché
+ex24|derrière un camion, dans la nuit, l'arrière soulevé|derrière un camion qui roulait au pas, l'arrière soulevé
+M|sv01|Tous les trois ont avoué, plus tard|>Au matin, à sept heures, ils tendent
+sv01|Tous les trois ont avoué, plus tard, qu'ils avaient eu dans la montagne|Aucun des trois n'en a parlé sur le moment. Plus tard, ils ont avoué qu'ils avaient eu dans la montagne
+M|sv01|Ils l'avaient aperçue deux jours plus tôt|<Le 10 mai, à moitié morts de soif
+sv01|Ils l'avaient aperçue deux jours plus tôt, entre deux grains, une falaise noire, et ils s'étaient mis à rire. Puis un ouragan les avait jetés dessus. Toute une nuit, ils s'étaient battus|Le 8 mai, entre deux grains, ils ont aperçu une falaise noire, et ils se sont mis à rire. Puis un ouragan les a jetés dessus. Toute une nuit, ils se sont battus
+sv01|Un vapeur de cinq cents tonnes avait coulé|Un vapeur de cinq cents tonnes a coulé
+sv05|Il s'est vu, un jour, comme on se voit de loin.|Louis s'est vu, un jour, comme on se voit de loin.
+sv06|Il lui a donné des cachets pour la douleur.|Simon lui a donné des cachets pour la douleur, et il l'a laissé partir devant.
+M|sv06|Il pensait à des choses qui n'avaient aucun|<Cela a duré trois jours.
+sv06|Il avait l'impression que la montagne le regardait.|Simon avait l'impression que la montagne le regardait.
+sv07|Il n'est plus jamais retourné en montagne. Il a appris à rester dans sa cuisine.|Il n'est plus jamais retourné là-haut. Il a appris à rester dans sa cuisine.
+sv08|Il avait promis de revenir vivant.|Lincoln avait promis de revenir vivant.
+sv08|Il avait atteint le sommet à neuf heures du matin.|Lincoln avait atteint le sommet à neuf heures du matin.
+M|sv08|Lincoln avait revu Lakcha et les autres|<Lincoln a perdu le bout de huit doigts
+sv08|Lincoln avait revu Lakcha et les autres.|Il a revu aussi Lakcha et les autres.
+sv09|Il avait écrit aux parents de Ninnis|Mawson avait écrit aux parents de Ninnis
+sv10|Elle a vingt-trois ans. Elle est couturière.|Ada a vingt-trois ans. Elle est couturière.
+sv10|Elle est retournée dans le Nord. Elle a appris|Ada est retournée dans le Nord. Elle a appris
+M|sv14|Sous les arbres, il ne fait jamais|>Elle n'entend que des grenouilles.
+sv18|Il s'est souvenu du Touareg.|Il s'est souvenu alors d'un vieux Touareg.
+sv18|Le premier jour, au départ, un vieux Touareg avait donné|Le premier jour, au départ, cet homme avait donné
+sv22|Il s'est vu traverser des villes|Il a traversé des villes
+vh11|et l'eau y arrive en même temps que moi. Les canots|et l'eau y arrive en même temps que moi. Je n'avais qu'une petite échelle à monter. Je l'ai montée, et l'eau était en haut. C'est cela que je revois encore. Les canots
+X|vh11|J'avais une petite échelle à monter
+M|vh11|Je n'ai pas lâché. Le radeau est remonté|>Pendant que je descendais, je n'avais qu'une
+vh11|Il faisait de plus en plus sombre. Puis cela s'est mis à remonter.|Il faisait de plus en plus sombre.
+vh11|Je n'ai pas lâché. Le radeau est remonté, et moi avec.|Je n'ai pas lâché. Puis j'ai senti qu'il ralentissait, qu'il hésitait. Il est remonté, et moi avec.
+M|vh17|Le jour où l'hélicoptère avait fait demi-tour|<Je savais qu'il existait un sentier plus
+vh17|Le jour où l'hélicoptère avait fait demi-tour au-dessus de la rivière, j'avais compris.|Un matin, l'hélicoptère a fait demi-tour au-dessus de la rivière, et j'ai compris.
+M|di23|Il s'était installé du côté de Pest|<Les Russes sont entrés dans la ville.
+di23|Il s'était installé du côté de Pest, dans une cave, pour être là quand ils arriveraient.|Wallenberg s'était installé du côté de Pest, dans une cave, pour être là quand les Russes arriveraient.
+di23|Les Russes sont entrés dans la ville. Pour lui|Les Russes sont maintenant dans la ville. Pour lui
+di23|Il a dit à Staline qu'à son avis|Il a dit qu'à son avis
+M|es01|Elle avait commencé par poser pour des peintres|<À Java, elle avait regardé danser
+es01|Elle avait dansé à Monte-Carlo, à la Scala|Dans les belles années, elle avait dansé à Monte-Carlo, à la Scala
+es02|et il répond en militaire. Les généraux|et il répond en militaire.¶Un matin, l'un de ses avocats, Labori, marchait le long du canal. Quelqu'un lui a tiré une balle dans le dos et s'est enfui dans les champs. On ne l'a pas retrouvé. Huit jours plus tard, Labori est revenu plaider.¶Les généraux
+X|es02|Un matin, l'un de ses avocats, Labori, marchait le long du canal. Quelqu'un lui a tiré une balle dans le dos et s'est enfui dans les champs. On ne l'a jamais
+ex10|Dehors, Habeler trace une flèche vers le bas.|Dehors, Habeler trace dans la neige une flèche vers le bas.
+ex12|Puis la mer s'est calmée.|Puis, peu à peu, la mer s'est calmée.
+M|es06|Quelques jours plus tôt, l'un de ses agents|<À la fin du mois de juillet, il a reçu
+es06|Quelques jours plus tôt, l'un de ses agents imaginaires avait annoncé qu'on venait de l'arrêter, et à Berlin, on l'avait cru perdu pendant deux jours. Il était réapparu avec une lettre|Au mois de juillet, l'un de ses agents imaginaires a annoncé que Garbo venait d'être arrêté, et à Berlin, on l'a cru perdu pendant deux jours. Il a réapparu avec une lettre
+es06|Berlin avait été si soulagé que l'on avait voulu lui faire un grand plaisir.|Berlin a été si soulagé que l'on a voulu lui faire un grand plaisir.
+es06|À la fin du mois de juillet, il a reçu|À la fin du mois, il a donc reçu
+M|es06|Il avait gardé ses deux médailles|<C'était un vieux monsieur souriant
+es06|Il avait gardé ses deux médailles dans la même boîte.|C'était un vieux monsieur souriant, qui avait tenu une librairie. Il avait gardé ses deux médailles dans la même boîte.
+es06|À Londres, au mois de mai, le duc|En mai 1984, à Londres, le duc
+es06|C'était un vieux monsieur souriant, qui avait tenu une librairie. En juin 1984, on l'a emmené|Au mois de juin, on l'a emmené
+es09|On l'a tirée de là, et on lui a trouvé un poste tranquille à Madrid.|Elle a passé trois semaines dans une prison de Figueras, avec des voleuses et des prostituées. L'une d'elles allait sortir. Virginia lui a cousu une lettre dans la doublure. On ne sait pas le nom de cette femme. Elle a porté la lettre jusqu'au consulat américain.¶On lui a trouvé ensuite un poste tranquille à Madrid.
+X|es09|Elle a passé trois semaines dans une prison de Figueras, avec des voleuses et des prostituées. L'une d'elles allait sortir. Virginia lui a cousu une lettre
+M|es10|Elle était arrivée si affamée|<Une semaine plus tard, les Allemands arrêtent
+es10|Elle était arrivée si affamée, le premier soir, à l'adresse qu'on lui avait donnée, avec un bouquet d'œillets, qu'on avait fini par lui demander si elle n'attendait pas quelqu'un d'autre. On lui avait dit qu'elle serait reçue par une vieille dame. Un jeune homme lui avait ouvert, et elle n'osait pas prononcer la phrase convenue. Elle parlait des fleurs. Il a fallu une demi-heure.|Le soir, à Paris, elle se présente à l'adresse qu'on lui a donnée, affamée, avec un bouquet d'œillets. On lui a dit qu'elle serait reçue par une vieille dame. C'est un jeune homme qui ouvre, et elle n'ose pas prononcer la phrase convenue. Elle parle des fleurs. On finit par lui demander si elle n'attend pas quelqu'un d'autre. Il faut une demi-heure pour que tout le monde se comprenne.
+es14|devant toute la planète. On a condamné Powers à dix ans. Chez lui, il y avait des gens pour le traiter de lâche, parce qu'il n'était pas mort.|devant toute la planète.
+es14|On l'a jugé au mois d'août, à Moscou|On a jugé Powers au mois d'août, à Moscou
+es14|Il a répondu que oui. À Vladimir, on l'a mis|Il a répondu que oui. On l'a condamné à dix ans. En Amérique, il y avait des gens pour le traiter de lâche, parce qu'il n'était pas mort. À la prison de Vladimir, on l'a mis
+es15|Le 22 octobre, il parle à la télévision|Le 22 octobre, Kennedy parle à la télévision
+es16|Valerie Pettit lui fait répéter une fois encore le plan que l'on n'a jamais essayé|L'une d'eux, Valerie Pettit, a imaginé un plan pour le faire sortir de Moscou, et l'on n'a jamais eu à l'essayer. Elle le lui fait répéter une fois encore
+es16|C'est le plan de sa fuite. Une Anglaise, Valerie Pettit, l'avait imaginé des années plus tôt. On ne l'avait jamais essayé. Personne|C'est le plan de sa fuite, avec tous les détails. Personne
+es18|le souffle encore un peu court et s'enferme|le souffle encore un peu court, et s'enferme
+es18|Il a joué au frisbee avec un vieil ami et l'a conduit à l'aéroport.|Il a joué au frisbee avec un vieil ami et l'a conduit à l'aéroport. En le quittant, il lui a donné un livre.
+X|es18|Son vieil ami se rappelait
+es18|et il pousse un sac sous les planches. Il remonte|et il pousse un sac sous les planches. Avec les dossiers, il a glissé une lettre. Quelque chose a éveillé le tigre endormi, y écrit-il aux Russes. Il croit qu'on le met à l'écart. Ce sera la dernière fois, peut-être. Il remonte
+es18|Deux de ceux qu'il avait livrés, dès la première lettre, avaient été rappelés à Moscou et fusillés. Quand on lui demandait ce qu'il avait ressenti, il parlait|Quand on lui demandait ce qu'il avait ressenti en apprenant que l'on avait fusillé les deux hommes de sa première lettre, il parlait
+M|es21|La veille, ils avaient dîné à la grande table|<Le dernier soir, un autre Canadien
+es21|La veille, ils avaient dîné à la grande table, avec tout ce qui restait. Il ne fallait rien laisser. Ils avaient sorti les bonnes assiettes et bu le vin de l'ambassadeur. Quelqu'un avait porté un toast à ceux qui étaient encore|Le dernier soir, ils dînent à la grande table, avec tout ce qui reste. Il ne faut rien laisser. Ils ont sorti les bonnes assiettes et ils boivent le vin de l'ambassadeur. Quelqu'un porte un toast à ceux qui sont encore
+es21|Le dernier soir, un autre Canadien|Après le dîner, un autre Canadien
+es25|celui de sa mère, de mémoire. Il lui passe une cigarette. Il se demande|celui de sa mère, de mémoire. Il se demande
+M|es29|Le jour du procès, les familles|<Les faux époux étaient le commandant
+es29|Le jour du procès, les familles s'étaient préparées à des mois d'audience.|Les faux époux étaient le commandant Mafart et le capitaine Prieur. On s'attendait, pour leur procès, à des mois d'audience.
+es29|Les faux époux étaient le commandant Mafart et le capitaine Prieur. On les a condamnés à dix ans. La France|On les a condamnés à dix ans. La France
+es30|Il n'arrivait plus à lâcher les papiers.|Gouzenko n'arrivait plus à se séparer de ses papiers.
+es30|Il parlait russe. Gouzenko a regardé Svetlana.|Il parlait russe. Il fallait bien les donner à quelqu'un. Gouzenko a regardé Svetlana.
+es09|Une fois, elle a répondu.|Une fois, une seule, elle a répondu.
+es18|Il croit qu'on le met à l'écart.|Il croit qu'on le met à l'écart, il ne sait pas pourquoi, et il voudrait que ce soit seulement cela.
+ev24|Elle y avait changé les noms. Quand le livre a paru, on a pensé que c'était un roman, l'œuvre d'une dame blanche, et on l'a cru pendant plus d'un siècle. Puis une historienne, Jean Yellin, est tombée sur des lettres. Elle a vérifié chaque détail, les dates, les rues, la taille de la remise. Tout était vrai.|Elle y avait changé les noms. Quand le livre a paru, on a pensé que c'était un roman, l'œuvre d'une dame blanche.
+ev24|Louisa était à côté d'elle.|Louisa était à côté d'elle.¶On a cru au roman pendant près d'un siècle encore. Puis une historienne, Jean Yellin, est tombée sur des lettres. Elle a vérifié chaque détail, les dates, les rues, la taille de la remise. Tout était vrai.
+M|ev29|Dans la première nuit, ils étaient des dizaines|<Ils étaient trois cents à avoir atteint
+pr05|Puis ils avaient trouvé dans les papiers une lettre d'elle.|Puis ils ont trouvé dans les papiers une lettre d'elle.
+pr05|Ils ont eu treize ans, puis quatorze, et ils ont lu à voix haute devant une commission.|Alors plus personne n'a ri. Ils sont allés lire cette lettre à voix haute devant une commission.
+pr14|sous la pluie. À Paris, il y a eu des barricades.|sous la pluie.
+pr14|Rosina marchait dans une voiture aux rideaux baissés, avec les enfants.|Rosina suivait dans une voiture aux rideaux baissés, avec les enfants. À Paris, il y a eu des barricades.
+pr19|Il est sorti le 11 février 1990. Il avait soixante et onze ans. Au Cap, une foule|Il est sorti le 11 février 1990. Il avait soixante et onze ans.¶Au Cap, une foule
+M|pr19|On avait prévu qu'il ferait les derniers mètres|<Au Cap, une foule
+pr19|Au Cap, une foule immense l'attendait|Au Cap, une autre foule, immense, l'attendait
+M|pr24|Le 29 octobre, le juge s'est tourné|>Ce matin-là, il y avait une vingtaine de Panthers
+pr24|Ce matin-là, il y avait une vingtaine de Panthers|Le matin du 29 octobre, il y avait une vingtaine de Panthers
+pr24|Le 29 octobre, le juge s'est tourné vers les gardes et leur a dit de s'en occuper.|Alors le juge s'est tourné vers les gardes, et il leur a dit de s'en occuper.
+im27|Le mari a fini par tout avouer. JT LeRoy n'était pas mort|Le mari, Geoffrey Knoop, a fini par tout avouer. Laura et lui venaient de se séparer. Cela avait duré assez longtemps, a-t-il dit au journal. Il était soulagé. Il ne pensait pas qu'elle l'admettrait un jour.¶JT LeRoy n'était pas mort
+X|im27|Il s'appelait Geoffrey Knoop. Laura
+sv30|Et les deux moteurs s'arrêtent.|Les deux moteurs se sont arrêtés.
+sp08|et sa famille s'était enfuie plus loin dans les montagnes. À vingt ans, il était venu|et sa famille s'était enfuie plus loin dans les montagnes. On l'avait mis à l'école de l'église, et le reste du temps, il montait et descendait derrière les bêtes, avec un bâton, sur des pentes où l'air est si mince que les étrangers ont mal à la tête. Il aimait un jeu de là-bas, une sorte de hockey entre villages, où les buts peuvent être à plusieurs kilomètres l'un de l'autre. On joue jusqu'à la nuit.¶À vingt ans, il était venu
+X|sp08|On l'avait mis à l'école de l'église
+sp08|Il est resté coincé dedans jusqu'au matin. Quand on l'a sorti|Il est resté coincé dedans jusqu'au matin. Des gens du village voisin ont fini par voir la voiture dans le fossé. Quand on l'a sorti
+sp08|Des gens du village voisin ont fini par voir la voiture dans le fossé. On n'a jamais su|On n'a jamais su
+M|sp11|Ils étaient partis de Syracuse la veille|<Au départ, les autres coureurs l'ont vue
+sp11|Ils étaient partis de Syracuse la veille, à quatre dans la voiture d'Arnie, avec un ami, John. Ils avaient mangé des spaghettis dans une petite salle, et on l'avait emmenée voir la route de nuit. Elle avait été effrayée par la longueur. En voiture, cela n'en finissait pas. Avant de se coucher, elle avait téléphoné|Ils sont partis de Syracuse la veille, à quatre dans la voiture d'Arnie, avec un ami, John, et avec Tom Miller, le petit ami de Kathrine. C'était un lanceur de marteau de plus de cent kilos, qui ne s'était pas entraîné. Si une fille pouvait le faire, pensait-il, lui aussi. Ils ont mangé des spaghettis dans une petite salle, et on a emmené Kathrine voir la route de nuit. Elle a été effrayée par la longueur. En voiture, cela n'en finissait pas. Avant de se coucher, elle a téléphoné
+sp11|Tu es solide, lui avait-il dit. Tu t'es entraînée. Tu vas très bien faire. Il ne lui avait pas demandé|Tu es solide, lui a-t-il dit. Tu t'es entraînée. Tu vas très bien faire. Il ne lui a pas demandé
+sp11|Arnie rayonnait. Son petit ami, Tom Miller, les accompagnait. C'était un lanceur de marteau de plus de cent kilos, qui ne s'était pas entraîné. Si une fille pouvait le faire, pensait-il, lui aussi.|Arnie rayonnait.
+M|ld25|Mais dans son pays, il a mis des années|<En 1992, en Belgique
+M|ld25|Il a passé la ligne. À la radio|<En 1992, en Belgique
+ld25|Il l'avait appris de Sid Watkins.|Il l'avait appris du médecin des courses, Sid Watkins.
+ld25|son ami Sid Watkins, le médecin des courses, un neurochirurgien|son ami Sid Watkins, un neurochirurgien
+M|ld25|Dans la confusion, on a laissé ressortir|<Un hélicoptère s'est posé sur la piste
+vc01|Il y avait avec lui deux de ses employées|Il y avait avec Vichai deux de ses employées
+im27|Savannah avait dit oui.|Savannah avait ri, puis elle avait dit oui.
+ld25|Il a passé la ligne. À la radio|Il a passé la ligne le premier. À la radio
+im10|Ils se demandent tout bas de quoi il s'agit. L'un d'eux pense à un complot.|Ils se demandent tout bas de quoi il peut bien s'agir. L'un d'eux pense à un complot.
+im10|Ils n'osent pas s'adresser à lui.|Aucun d'eux n'ose s'adresser à lui directement.
