@@ -13,3 +13,5 @@ FAITES aussi : sv20 cs29 pt05 ev20 lc03 pt30 pr14 pt29 sc01 cs01 sv08 tm01 pt08 
 Fichiers h01–h11 terminés : fa11 sc12 pt15 pt44 ar06 tm01 ex08 es10 es13 es17 pr05 ev28 sp19 ex17 sv16 ar07 pt53 pt37 cs30 ex23 im16 pt16 vc06 es15 pt19 ar24 di23 es01 pr24 ev24. 116 finies.
 Méthode efficace : 8 histoires par tour, inserts >>> (~1000 mots chacune), puis complément. Relire chaque ajout : retirer tout geste ou détail domestique inventé.
 i01–i05 : pt32 pt47 pt21 sc05 im01 im23 sc02 ar04 (124 finies)
+i06–i09 : pt45 ex19 ar10 pt11 es25 es21 sv18 ar28 (132 finies)
+i10–i14 : pt24 pn25 ar18 ar01 sc03 pt26 pt14 ld30 (140 finies)
