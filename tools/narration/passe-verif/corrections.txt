@@ -1,0 +1,51 @@
+fa01
+Van Meegeren a décidé de le lui offrir.
+=>
+Ce tableau qui n'existe pas, van Meegeren a décidé de le lui offrir.
+---
+fa01
+Il a été condamné à un an de prison. Il n'en a pas fait un jour. Son cœur a lâché, et il est mort à la fin du mois de décembre.
+On faisait la queue pour lui serrer la main à la sortie. Un journal avait demandé à ses lecteurs quel était l'homme le plus populaire du pays. Il était arrivé deuxième, juste derrière le chef du gouvernement. Il avait cinquante-huit ans, et il avait l'air d'en avoir quatre-vingts.
+=>
+À la sortie, on faisait la queue pour lui serrer la main. Un journal avait demandé à ses lecteurs quel était l'homme le plus populaire du pays. Il était arrivé deuxième, juste derrière le chef du gouvernement. Il avait cinquante-huit ans, et il avait l'air d'en avoir quatre-vingts.
+Il a été condamné à un an de prison. Il n'en a pas fait un jour. Son cœur a lâché, et il est mort à la fin du mois de décembre.
+---
+fa03
+Elle avait téléphoné aux galeries. On lui avait répondu, avec un peu de froideur, que tout cela venait d'une excellente famille. Elle avait écrit quand même. Au bout du fil, l'homme qui lui avait donné l'adresse était le frère de Jane Kelly. Mais il fallait qu'elle aille voir elle-même.
+=>
+Elle avait téléphoné aux galeries. On lui avait répondu, avec un peu de froideur, que tout cela venait d'une excellente famille. L'homme qui l'avait appelée, lui, n'avait pas parlé longtemps. Allez voir ce monsieur, avait-il dit. Vous verrez bien. Elle avait pris le premier train.
+---
+fa03
+Au matin, Jane choisit les meilleurs, et elle les porte à Londres.
+=>
+Jane choisit les meilleurs, et elle les porte à Londres.
+---
+fa11
+On le mettait dans un coin avec ses jouets, il ne jouait pas. Il fallait l'appeler plusieurs fois. Si on lui demandait à quoi il pensait, il pleurait. La maîtresse l'avait rendu à sa mère avec un mot d'excuse. C'était un brave petit, mais il n'y avait rien à en tirer.
+=>
+∅
+---
+fa11
+La famille s'était toujours occupée d'une grande église du quartier.
+=>
+On le mettait dans un coin avec ses jouets, il ne jouait pas. Il fallait l'appeler plusieurs fois. La maîtresse l'avait rendu à sa mère avec un mot d'excuse. C'était un brave petit, mais il n'y avait rien à en tirer. À quoi penses-tu ? lui demandait-elle le soir, en rangeant son ouvrage. Il ne savait pas le dire.
+La famille s'était toujours occupée d'une grande église du quartier.
+---
+fa11
+Des amis se sont cotisés pour lui payer la diligence. Le 24 avril 1770, il arrive à Londres. Il a dix-sept ans.
+Il a mis ses manuscrits dans sa valise avant ses chemises.
+Il fait froid, il neige sur les collines.
+=>
+Des amis se sont cotisés pour lui payer la diligence. Il a mis ses manuscrits dans sa valise avant ses chemises.
+Il fait froid, il neige sur les collines.
+---
+fa11
+Vous n'avez pas froid, là-haut ? lui a-t-on crié. Il n'avait jamais été aussi bien.
+=>
+Vous n'avez pas froid, là-haut ? lui a-t-on crié. Il n'avait jamais été aussi bien. Le 24 avril 1770, il arrive à Londres. Il a dix-sept ans.
+---
+fa11
+À Bristol, sa mère a reçu un paquet. C'était le service en porcelaine, avec une lettre plus ancienne. Elle a gardé les tasses toute sa vie.
+=>
+À Bristol, sa mère venait de ranger dans le buffet le service en porcelaine, celui qu'il avait acheté avec son premier argent. Elle a gardé les tasses toute sa vie.
+---
