@@ -74,7 +74,7 @@ function loadSnapshot(){
     return Promise.all([r[0].json(),r[1].json()]).then(function(a){a[0].COVERS=a[1];return a[0];});
   });
   return core.then(function(c){
-    c.TH=c.TH||{}; Object.assign(c.TH,{pn28:'science',ce06:'science',sv29:'science',es21:'histoire',di23:'histoire',sv16:'histoire',sv30:'histoire',es11:'histoire',es13:'histoire',es14:'histoire',es15:'histoire',es16:'histoire',es17:'histoire',es18:'histoire',es29:'histoire',es30:'histoire',pr22:'crimes',lc02:'marques',lc03:'marques',lc05:'marques',lc06:'marques',lc07:'marques',lc14:'marques',lc16:'marques'});
+    c.TH=c.TH||{};
     return fetch(base+'adventure_stories_15m.json').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return null;}).then(function(long){
       if(long){
         var entries=long.stories||{};

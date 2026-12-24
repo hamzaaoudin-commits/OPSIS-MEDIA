@@ -24,7 +24,7 @@ Pas de liste de dates ni de cours d'histoire. Chaque récit suit une personne, u
 
 ORGANISÉ POUR LA CURIOSITÉ
 • Une histoire du jour sur l'accueil, et une histoire au hasard quand vous voulez vous laisser surprendre
-• Des thèmes : Histoire, Science, Marques, Personnes, Arts, Sport, Aventure, Crimes et mystères
+• Dix catégories : ICONS, BRANDS, DISCOVERY, CULTURE, CRIME, POWER, ADVENTURE, WORLD, HISTORY, VOICES
 • Des collections éditoriales : les grandes évasions, les espions et agents doubles, les faussaires et faux célèbres, les coulisses d'Hollywood, les champions et leurs ombres, et bien d'autres
 • Une recherche par titre, personnage, événement ou thème
 
@@ -71,7 +71,7 @@ Pas de liste de dates ni de cours d'histoire. Chaque récit suit une personne, u
 
 ORGANISÉ POUR LA CURIOSITÉ
 • Une histoire du jour sur l'accueil, et une histoire au hasard quand vous voulez vous laisser surprendre
-• Des thèmes : Histoire, Science, Marques, Personnes, Arts, Sport, Aventure, Crimes et mystères
+• Dix catégories : ICONS, BRANDS, DISCOVERY, CULTURE, CRIME, POWER, ADVENTURE, WORLD, HISTORY, VOICES
 • Des collections éditoriales : les grandes évasions, les espions et agents doubles, les faussaires et faux célèbres, les coulisses d'Hollywood, les champions et leurs ombres, et bien d'autres
 • Une recherche par titre, personnage, événement ou thème
 

@@ -41,7 +41,7 @@ function page(inlineData,extra){
 }
 /* 1) autonome */
 const c=JSON.parse(content);c.COVERS=JSON.parse(covers);
-c.TH=c.TH||{}; Object.assign(c.TH,{pn28:'science',ce06:'science',sv29:'science',es21:'histoire',di23:'histoire',sv16:'histoire',sv30:'histoire',es11:'histoire',es13:'histoire',es14:'histoire',es15:'histoire',es16:'histoire',es17:'histoire',es18:'histoire',es29:'histoire',es30:'histoire',pr22:'crimes',lc02:'marques',lc03:'marques',lc05:'marques',lc06:'marques',lc07:'marques',lc14:'marques',lc16:'marques'});
+c.TH=c.TH||{};
 let packData='';
 (function applyOverlays(c){
   /* même ordre et mêmes règles que loadSnapshot (src/runtime/10_content.js) */
