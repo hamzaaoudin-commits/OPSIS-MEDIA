@@ -26,3 +26,8 @@ BIOPIC, PAS DOCUMENTAIRE.
 - Un fil revient et change de sens (le jardin du père, la note « plus haut », le train de Wellington).
 - On regarde de l'intérieur, par celui à qui cela coûte, pas par celui que l'on connaît le mieux.
 - Jamais de geste inventé pour émouvoir.
+
+## 24/12 (12 h 51) : jamais moins de 10 minutes
+Demande de Hamza : aucune histoire sous 10 minutes (2 300 mots à 230 mots/min, hors intertitres et notes). « On peut augmenter les textes sans que ça fasse artificiel : plonge-nous dans les scènes, immerge-nous, c'est ce qui définit OPSIS. »
+- On allonge en ajoutant des SCÈNES (lieu, heure, gestes attestés, paroles rapportées, attente, conséquences), jamais en étirant des phrases ni en commentant.
+- On développe d'abord les moments résumés en une ligne. Tout détail ajouté est documenté ; dans le doute, on ne l'écrit pas.
