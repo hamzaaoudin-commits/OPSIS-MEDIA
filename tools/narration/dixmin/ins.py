@@ -24,3 +24,10 @@ for f in sorted(glob.glob('/tmp/p7/ins/*.txt')):
     done.append(i); n=nb(ps); print(i,av,'→',n,'%.1f min'%(n/230),'' if n>=2300 else '  MANQUE %d'%(2300-n))
 json.dump(d,open('/tmp/p7/out.json','w'),ensure_ascii=False)
 print(len(set(done)),'faites ; reste',sum(nb(v)<2300 for v in d.values()))
+for k,v in d.items():
+  s=[p[:24] for p in v if len(p)>24 and p[0] not in '#—']
+  for x in {x for x in s if s.count(x)>1}: print('DOUBLON',k,x)
+  h=[p for p in v if p[0]=='#']
+  if len(h)!=len(set(h)): print('TITRE DOUBLE',k)
+c=[(k,2300-nb(v)) for k,v in d.items() if k in done and nb(v)<2300]
+print('courtes:',c,'| finies:',sum(nb(v)>=2300 for v in d.values()))
