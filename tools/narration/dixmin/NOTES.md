@@ -9,3 +9,6 @@ FAITES aussi : sv06 ex03 ex10 vc14 ev29 ev23 sv02 es14 pr23 sp08 es05 fa04 pt43 
 FAITES aussi : pt01 pt03 pt33 pt20 sv17 sv09 sv03 es16 ex11 pt27 ev03 sv05 pt31 ex09 cs06 ev19 pt52 sc13 sv10 sv22 es03 cs04. ed.py <fichier> : corrections « A / => / B / --- ». Un ajout ~~~ répète du texte déjà compté : prévoir 1 200 mots écrits pour en gagner 900.
 Suite : sv20 cs29 pt05 ev20 lc03 pt30 pr14 pt29 sc01 cs01 sv08 tm01 pt08 pt28 ev06 ex27 pt41 sp19 es06 ex17 pt44 ar06...
 FAITES aussi : sv20 cs29 pt05 ev20 lc03 pt30 pr14 pt29 sc01 cs01 sv08 tm01 pt08 pt28 ev06 ex27 pt41 sp19 es06 ex17. Pas de détails de méthode pour les suicides. Suite : pt44 ar06 puis la liste par mots manquants.
+
+Fichiers h01–h11 terminés : fa11 sc12 pt15 pt44 ar06 tm01 ex08 es10 es13 es17 pr05 ev28 sp19 ex17 sv16 ar07 pt53 pt37 cs30 ex23 im16 pt16 vc06 es15 pt19 ar24 di23 es01 pr24 ev24. 116 finies.
+Méthode efficace : 8 histoires par tour, inserts >>> (~1000 mots chacune), puis complément. Relire chaque ajout : retirer tout geste ou détail domestique inventé.

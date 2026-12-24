@@ -1,0 +1,59 @@
+=== tm01
+~~~ Dans la caravane, les enfants
+Dans la caravane, les enfants se sont assoupis l'un après l'autre.
+=== pt44
+~~~ — Vas-y, O.J. !
+— Vas-y, O.J. ! Vas-y ! On t'aime, O.J. !
+=== ar06
+>>> La serrure cède enfin
+On entend un petit bruit sec. Il est un peu plus de trois heures de l'après-midi. Personne n'ose être le premier à bouger.
+=== es13
+>>> David a eu quinze ans. Ruth
+Il en a fait dix. À sa sortie, il a changé de nom.
+=== es17
+>>> On l'a emmené. Sur la banquette
+Rosario avait ouvert la porte à d'autres hommes. Elle était en peignoir. Leur petit garçon avait cinq ans.
+=== es10
+>>> Son père lui avait appris
+Ils en ont parlé toute une nuit, dans la cuisine de Suresnes, pendant que passaient dans la rue des gens avec des matelas sur leur voiture. Ils ont pris l'un des derniers bateaux.
+=== fa11
+>>> Un jour, l'avoué découvre un testament
+Il avait demandé dans ce testament que l'on grave son épitaphe en trois langues. Il avait décrit lui-même le monument, pierre après pierre.
+=== sc12
+>>> Il lui faut partir, et on lui refuse
+Elle avait passé sa dernière journée au laboratoire, jusqu'à huit heures du soir, à corriger l'article d'un étudiant, pour que personne ne se doute de rien. Puis elle avait eu une heure et demie pour faire sa valise. Elle a dormi chez Hahn, la dernière nuit. Ils étaient convenus d'un télégramme, où il apprendrait par quelques mots anodins si elle avait passé la frontière. Elle n'avait dit au revoir à personne.
+>>> Un noyau d'atome ne se casse pas
+Il y avait un an ou deux que tout le monde se trompait. À Rome, à Paris, à Berlin, on bombardait de l'uranium, et l'on croyait fabriquer des éléments nouveaux, plus lourds que tous les autres. On leur donnait des noms, on se félicitait. Enrico Fermi avait reçu le prix Nobel pour cela, trois semaines plus tôt. À Paris, Irène Joliot-Curie avait trouvé quelque chose qui n'allait pas, et Hahn s'était moqué d'elle. Personne n'avait songé que l'on était en train de casser.
+>>> En novembre 1945, on lui a annoncé
+Des physiciens du monde entier avaient écrit au comité pour elle. On avait répondu que c'était un prix de chimie. L'homme qui dirigeait l'institut de Stockholm, celui qui lui refusait les clés, faisait partie de ceux qui décident. À une amie, elle a dit que Hahn méritait certainement ce prix. Mais il lui semblait qu'elle et Frisch avaient apporté quelque chose qui n'était pas sans importance.
+>>> Le jour d'Hiroshima, elle est
+Au mois d'avril, elle avait entendu à la radio anglaise le récit de l'ouverture des camps. Elle n'avait pas dormi. Elle avait reconnu des noms. Puis, au mois d'août, il y avait eu cela, et c'était la même année.
+=== pt15
+>>> À la fin, on l'a rappelée
+Visconti ne faisait pas de compliments. Il lui a offert une bague ancienne, qui venait de sa famille. Elle l'a portée toute sa vie. Coco Chanel l'a habillée. À Paris, on disait maintenant madame Schneider.
+>>> Dans la vie, elle a peur la nuit
+Elle dormait dans des hôtels, dans des maisons louées. Elle laissait la lumière allumée et elle téléphonait à ses amis à trois heures du matin. Au bout du fil, elle ne disait pas ce qu'elle avait. Elle demandait si l'on se voyait bientôt. Le lendemain matin, sur le plateau, elle connaissait son texte mieux que personne. Quand Sarah est née, avec un mois et demi d'avance, elle est restée des jours devant la vitre de la couveuse.
+>>> Des hommes en blouse blanche
+On le lui a annoncé dans un couloir. Ceux qui étaient là n'ont jamais voulu raconter cet instant. Ils ont dit seulement qu'ils entendaient encore son cri.
+>>> Alain Delon s'est occupé
+Elle ne pouvait plus entrer dans l'appartement. Elle logeait chez l'un, chez l'autre. La petite Sarah avait quatre ans. Pour elle, Romy se levait. Le reste du temps, elle parlait de David, ou elle ne parlait pas.
+=== ex08
+>>> À deux heures de l'après-midi
+Il y a un vent terrible, et l'on ne peut pas se tenir debout très longtemps. Au bout de la crête, de l'autre côté, tout s'arrête d'un coup, et il n'y a plus que des nuages, très loin au-dessous.
+>>> La tempête les prend dans la descente
+Terray hurle des noms dans le brouillard. Les jambes d'Herzog s'enfoncent jusqu'aux cuisses. On sonde la neige avec les piolets, on creuse un trou, et le trou s'écroule. Ils savent que le camp est là, à quelques longueurs de corde, avec du thé, des camarades, un duvet pour chacun. Ils passent sans doute tout près. Ils se remettent à marcher en rond.
+~~~ Il y a donc deux aveugles
+Personne n'avait dormi. On se massait les uns les autres, on se donnait des coups de genou pour rester éveillé. De la neige fine leur coulait dans le cou. Rébuffat sentait que ses pieds gelaient à leur tour et ne le disait pas. Lachenal délirait un peu, il se croyait sur une route, à Chamonix. À un moment, on s'est aperçu qu'il ne restait plus une allumette sèche.
+Il y a donc deux aveugles, et deux hommes qui ne peuvent plus marcher. Herzog demande qu'on le laisse là. Terray appelle au secours. Il ne sait pas de quel côté se tourner. Ils crient tous ensemble, et la neige avale leurs voix.
+>>> C'est le frère d'Herzog
+Son petit garçon, Jean-Claude, avait douze ans quand son père est mort. Il a gardé les cahiers. Dans les marges, à côté des passages supprimés, on avait griffonné des remarques, d'une écriture qui n'était pas celle de son père. Il a attendu d'avoir plus de cinquante ans pour les faire lire à quelqu'un.
+~~~ Pour lui, c'était une course
+Pour lui, c'était une course comme les autres, plus haute seulement. Il savait que ses pieds gelaient et que le sommet allait les lui coûter. S'il avait été seul, il serait redescendu. Il savait que Maurice, lui, ne redescendrait pas, et qu'il n'était pas en état de rentrer tout seul. Il n'avait pas eu à réfléchir beaucoup. Cette marche vers le sommet, écrivait-il, n'était pas une affaire de prestige national. C'était une affaire de cordée.
+=== pr05
+>>> Rebecca Nurse a soixante et onze ans
+Ses fils avaient acheté une belle ferme, à crédit, et ils la payaient depuis vingt ans. On la leur enviait. Les Putnam avaient contesté la clôture. Quand les filles ont prononcé son nom, il y a eu dans la salle un vrai silence. Même le magistrat hésitait. Il a dit qu'il priait Dieu pour qu'elle soit innocente. Elle a ouvert les mains devant elle, et les filles se sont écroulées.
+>>> Bridget Bishop a été pendue
+La colline était à la sortie de la ville. On les y conduisait dans une charrette, par une route pleine d'ornières. Une roue s'est bloquée, un jour, et l'on a crié que le diable la retenait. Il faisait très chaud. Sous le grand arbre, l'une des sœurs de Rebecca, Mary Easty, avait demandé une dernière chose à ses juges. Elle savait qu'elle devait mourir. Elle ne plaidait pas pour sa vie. Elle les suppliait seulement de mieux examiner les autres, pour qu'aucun sang innocent ne soit plus versé.
+~~~ Un jour de juillet 2022
+Certains trouvaient d'abord cela ridicule. Elle est morte depuis trois siècles, madame, qu'est-ce que cela peut lui faire ? Puis ils avaient trouvé dans les papiers une lettre d'elle. Elle l'avait écrite en 1712. Elle demandait que l'on n'oublie pas son nom sur la liste. On ne lui avait jamais répondu. Ils ont eu treize ans, puis quatorze, et ils ont lu à voix haute devant une commission.
+Un jour de juillet 2022, on a ajouté une ligne à une loi. Trois cent vingt-neuf ans après, il n'y avait plus de sorcière à Salem.
