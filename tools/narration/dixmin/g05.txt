@@ -1,0 +1,136 @@
+=== lc03
+~~~ Walt croit à une plaisanterie
+Walt croit d'abord à une plaisanterie. Et s'il refuse ?
+=== pr14
+>>> Coupables
+Vanzetti n'a rien dit tout de suite. Il a levé une main, comme pour demander le silence.
+=== pt29
+>>> Dans la nuit du 29 au 30
+On lui a demandé de marcher en suivant une ligne peinte sur le sol. Il n'y est pas arrivé. Il avait passé sa vie à suivre une ligne peinte sur le sol, au fond d'une piscine.
+=== pt30
+~~~ — Tu es devenu fou ?
+On en tirerait plus d'un demi-million. Il avait donné son accord, et il n'en avait parlé à personne. Il pensait que cela n'intéresserait plus grand monde. Le lendemain, c'était dans tous les journaux.
+— Tu es devenu fou ?
+=== sc01
+~~~ C'est à Vienne, en 1846
+C'est à Vienne, en 1846, dans le plus grand hôpital du monde. Ignace Semmelweis a vingt-huit ans, il vient de Hongrie, il est l'assistant de cette salle-là. Il voit cette scène presque chaque semaine. L'hôpital a deux maternités dans le même bâtiment, et l'on entre dans l'une ou dans l'autre selon le jour. Il y a un tour, on change à quatre heures de l'après-midi. Toute la ville sait que, dans la première, on meurt. Dans les faubourgs, les femmes comptent sur leurs doigts, et quand les douleurs les prennent le mauvais jour, elles serrent les dents pour tenir jusqu'au lendemain.
+>>> Il y en a qui préfèrent accoucher
+Elles arrivent ensuite, l'enfant enveloppé dans le tablier, et racontent que cela les a surprises en chemin. On les croit à moitié. On les couche. Elles se lèvent au bout de trois jours et rentrent chez elles.
+=== cs01
+>>> Reynolds regarde sa montre
+Il a répété cette nuit pendant des mois. Il a fait minuter le trajet, il a fait couper les fils du téléphone des fermes, il a choisi un soir de lune. On lui avait présenté le vieux cheminot comme un as. Il voit maintenant un homme de soixante ans passés qui touche les boutons l'un après l'autre et qui murmure qu'il faut attendre que la pression remonte. Il y a cent vingt-huit sacs derrière eux, et l'on n'avance pas.
+~~~ #Vingt-cinq livres
+Il faut dire aussi ce qu'il manquait. Sur les deux millions six cent mille livres, on en a retrouvé à peine quatre cent mille. Une nuit, la police a reçu un appel anonyme. Dans une cabine téléphonique, au sud de Londres, il y avait deux sacs de pommes de terre remplis de billets, cinquante mille livres. On n'a jamais dit qui les avait mis là.
+#Vingt-cinq livres
+=== sv08
+>>> Vers sept heures du soir, il s'est
+Lui, il se rappelait seulement un grand calme. Il se sentait bien. Il a eu l'impression de se dissoudre, a-t-il raconté, et de n'avoir plus besoin de rien. Il a entendu des voix qui s'éloignaient.
+~~~ En Australie, le matin, l'un des fils
+En Australie, le matin, la maison était pleine de fleurs. Un journal avait mis la photographie de Lincoln en première page. L'un des fils avait allumé l'ordinateur. Il avait appelé sa mère. Sur une page d'alpinisme, on écrivait que son père était peut-être vivant.
+Il l'a relu. Elle l'a relu par-dessus son épaule. Elle leur a dit de ne pas trop espérer, et elle s'est aperçue qu'elle espérait de toutes ses forces, et que c'était bien pire que la veille.
+~~~ Andrew Brash est retourné
+Andrew Brash était rentré au Canada avec ses dettes. À l'école où il enseignait, les enfants lui demandaient s'il était arrivé tout en haut. Presque, répondait-il. Et ils voulaient savoir ce qui l'avait arrêté.
+Il est retourné sur l'Everest en 2008. Il faisait beau. Il est passé à l'endroit où ils s'étaient assis, et il a continué. Il est arrivé en haut.
+=== tm01
+>>> Le garçon s'appelle Myca. Il a sept ans
+Le père de Myca, Daniel Le, n'en revient pas d'être là. Il a apporté son appareil photo. Il prend son fils devant une hutte, son fils à côté d'une caméra, son fils avec l'acteur. On leur a offert des sandwichs. Tout le monde les salue par leur prénom.
+~~~ Avant de rentrer, on remet à chaque
+Il vivait seul, avec son chien. Il avait une fille actrice, Jennifer, à qui il ne parlait plus. À ses amis, il répétait que ce rôle allait tout changer. Il faisait lui-même ses cascades, il ne discutait rien. Quand on lui demandait s'il n'avait pas froid, au milieu de la nuit, dans une rivière, il répondait qu'il avait connu pire, à attendre chez lui.
+Avant de rentrer, on remet à chaque famille une enveloppe avec cinq cents dollars en billets. Tout s'est bien passé, leur dit-on. À demain.
+>>> Cela se passera la nuit
+Sur le papier, cela tient en quelques lignes. Un homme court dans l'eau avec un enfant sous chaque bras, et derrière lui, tout saute. Landis veut du bruit, du feu, de la vraie peur. Il l'a vu dans sa tête une fois pour toutes. Il a demandé un hélicoptère plus gros que prévu.
+~~~ Au bureau, l'un des responsables
+La mère de Myca avait quitté le Vietnam en bateau. Elle avait appris le métier d'assistante sociale en anglais, une langue après l'autre. Quand son mari lui avait parlé du film, elle avait demandé ce que l'enfant aurait à faire. Presque rien, lui avait-on dit. Il courra un peu, on fera semblant. Renee, elle, était fille unique. Ses parents l'habillaient comme une poupée. Elle avait raconté à sa maîtresse qu'elle serait au cinéma.
+Au bureau, l'un des responsables en a plaisanté.
+~~~ Un opérateur annonce qu'il ne filmera
+Dans la hutte de commande, on prépare la suite. Il y a des mortiers sous l'eau et contre la falaise, avec de l'essence, de la sciure, du ciment pour faire de la fumée. Le technicien qui les fera sauter n'a jamais vu le plan de vol. Le pilote n'a jamais vu le plan des explosions. L'un et l'autre ont posé la question, à des gens différents, et on leur a dit de ne pas s'inquiéter.
+Un opérateur annonce qu'il ne filmera plus si l'on n'éloigne pas les explosifs. Un pompier dit à son supérieur que cet hélicoptère pourrait bien s'écraser. Va leur en parler, dit le supérieur. Il n'y va pas. Quelqu'un avertit un assistant, qui promet d'en toucher un mot au réalisateur. Chacun a vu un morceau du danger, et l'a passé au suivant.
+>>> On vient les réveiller
+Ils sont tout chauds, ils ne savent plus où ils sont. On les porte. L'herbe est mouillée. Il fait frais, au bord de l'eau, à cette heure-là. Vic Morrow leur sourit. Avant de descendre, il aurait dit à quelqu'un qu'il devait être fou d'accepter cela, et qu'il aurait dû demander une doublure.
+~~~ #Vingt minutes
+Ensuite, il n'y a plus eu que le bruit du feu. Des gens étaient assis par terre dans l'eau. Une maquilleuse a pris la mère de Renee contre elle. Quelqu'un avait des couvertures et ne savait pas à qui les donner. Les projecteurs étaient restés allumés, et le village brûlait toujours, très beau, comme on l'avait voulu.
+Chez elle, la mère de Myca attendait qu'ils rentrent.
+Quelques jours plus tard, il y a eu trois enterrements. Landis est venu à celui de Morrow et il a pris la parole. On l'avait vu aussi à celui des enfants. Il y a des gens qui le lui ont reproché. Ils ne savaient pas dire ce qu'il aurait dû faire d'autre.
+#Vingt minutes
+>>> La mère de Renee parle par la voix
+Elle raconte comment elle a couru dans l'eau, et ce qu'elle y a trouvé. La phrase passe d'une langue à l'autre, on l'entend deux fois.
+>>> Au bout de dix mois, en mai
+On ne pouvait pas condamner des gens, ont-ils expliqué, pour une chose que personne n'avait prévue. Le procureur leur avait pourtant lu la liste de ceux qui avaient prévenu.
+=== pt08
+>>> C'est le 5 juin 1999
+Il porte un survêtement bleu. Il a un pansement à la main. Des enfants, au premier rang, avaient un mouchoir jaune noué sur la tête, comme lui. On les voit, sur les images, qui ne savent plus s'il faut le garder.
+>>> Il ne savait courir que d'une manière
+Les vieux entraîneurs lui expliquaient que c'était idiot. On dépense deux fois plus de forces en venant de derrière. Il hochait la tête. Il aimait voir leurs dos. Il les dépassait en regardant leur visage, l'un après l'autre, et il choisissait le moment où ils étaient le plus mal pour accélérer encore. Il parlait peu. Le soir, au dîner, il chantait. Il avait une belle voix, il adorait le karaoké, il montait sur la table.
+>>> En octobre 1995, pendant une course
+Son père était venu à l'hôpital. On lui avait vissé la jambe dans une cage de métal. Il regardait le vélo à la télévision, et il commentait. Il avait vingt-cinq ans. Il disait à tout le monde qu'il reviendrait, et la nuit, il demandait à l'infirmière si elle le croyait. Il a appris à marcher avec des béquilles dans le sable, à Cesenatico, à l'heure où il n'y a personne.
+~~~ En tête, il y a un Allemand
+La veille au soir, il s'était assis avec sa petite équipe. Il n'avait rien annoncé. Il avait demandé au mécanicien un vélo plus léger. Il avait regardé longtemps le profil de l'étape, avec ses trois grandes dents, et il avait posé le doigt sur la deuxième. C'était trop loin de l'arrivée. Personne n'attaque là. Il s'était mis à rire.
+En tête, il y a un Allemand, Jan Ullrich, grand, puissant, imperturbable. Pantani a trois minutes de retard. On monte le Galibier dans le brouillard. À plus de cinq kilomètres du sommet, il arrache son bandana et le jette. Ceux qui le connaissent savent ce que cela veut dire.
+~~~ Le Pirate est en jaune à Paris
+Le lendemain matin, on lui a posé sur les genoux tous les journaux du monde. Il était écrit que les dieux étaient revenus. À Cesenatico, on n'avait pas dormi. Tonina avait fermé le kiosque, elle ne pouvait pas regarder les étapes, elle marchait de long en large sur le port jusqu'à ce que quelqu'un vienne lui crier le résultat.
+Le Pirate est en jaune à Paris. Son vieux directeur, celui qui l'avait pris à vingt ans, était mort au mois de juin, et il lui avait promis de faire ce Tour. Deux mois plus tôt, il avait gagné le Tour d'Italie. Aucun coureur ne l'a refait avant vingt-six ans. On a dit qu'il avait sauvé le Tour. En Italie, des vieux ressortaient leur vélo du garage, et des enfants se nouaient un mouchoir sur la tête.
+~~~ Il a donné un coup de poing
+Il était assis sur son lit. Ses coéquipiers sont montés l'un après l'autre. Ils l'ont trouvé très pâle, il répétait qu'il était fini. On lui a dit que ce n'était que quinze jours, qu'il y aurait le Tour de France en juillet. Il a levé la tête. Moi, je suis tombé, a-t-il répondu, et je me suis toujours relevé. Cette fois, je ne me relèverai pas.
+Il a donné un coup de poing dans la vitre de sa chambre. Puis il est descendu. L'après-midi, dans un hôpital, il a fait refaire l'examen. Quarante-huit. C'était trop tard, on courait sans lui. Celui qui était deuxième n'a pas voulu, ce jour-là, enfiler le maillot rose.
+~~~ Il ne sort plus de chez lui. Il ne supporte
+Il ne sort plus de chez lui. Il a une grande maison blanche, sur une colline, qu'il s'était fait construire pour voir la mer. Les volets sont fermés. Des gens attendent devant la grille. Il ne supporte pas qu'on le regarde. Au restaurant, il croit entendre les tables voisines parler de lui, et souvent, c'est vrai. Quelqu'un lui fait goûter de la cocaïne.
+Christina, une jeune Danoise qui vit avec lui depuis des années, le voit changer. Elle cache les sachets, elle appelle les amis, elle appelle les parents. Un jour, elle est retournée au Danemark.
+~~~ Ensuite, il y a eu des tribunaux
+Deux jours après, il est parti seul, dès le départ, avec trois cols devant lui et cent trente kilomètres à faire. C'était absurde. Il voulait faire exploser l'autre, ou exploser lui-même. Il a tenu des heures. Derrière, Armstrong a eu peur, il l'a dit plus tard, c'est le jour où il a le plus souffert. On a repris Pantani au pied de la dernière montée. Il avait mal au ventre. Le lendemain matin, il n'a pas pris le départ, et il n'a plus jamais couru le Tour.
+Ensuite, il y a eu des tribunaux. On l'a perquisitionné, suspendu, acquitté, rappelé. En 2003, il a encore terminé quatorzième du Tour d'Italie, puis il est entré en clinique. Il ne répondait plus à ses amis. On a retrouvé des pages qu'il avait griffonnées dans son passeport. On l'avait humilié pour rien, écrivait-il. Pendant quatre ans, on l'avait traîné dans tous les tribunaux. Il avait seulement perdu l'envie d'être comme les autres.
+~~~ Le 9 février 2004, un taxi le dépose
+Il était allé à Cuba, il y avait un ami, Maradona. Il en était revenu plus maigre. Il n'avait plus de téléphone. Ses parents étaient partis quelques jours en Grèce, avec une caravane, et ils essayaient de savoir où il dormait.
+Le 9 février 2004, un taxi le dépose devant une résidence sans charme, à Rimini. En hiver, la ville est vide. Les plages sont vides, les hôtels ont des bâches sur les balcons. Il est à vingt-cinq kilomètres de chez sa mère. Il n'a presque pas de bagages. Il demande une chambre pour une nuit, et il reste cinq jours. Il commande une omelette, il parle seul, les femmes de ménage n'osent plus monter. On lui apporte la drogue. Le 14, au soir, on force la porte. Les meubles sont entassés. Il est par terre. Il avait trente-quatre ans.
+=== pt28
+>>> Il est pilote de chasse en Corée
+Il avait deux ans quand on l'avait fait monter pour la première fois dans un avion, avec son père aux commandes, un appareil peint en aigle. Il avait été malade. On racontait cela dans les dîners. Il avait compris de bonne heure ce que l'on attendait de lui, et il avait passé son enfance à travailler pour l'être.
+~~~ En 1968, on le choisit
+En 1966, il sort d'une capsule, au bout d'un cordon, à trois cents kilomètres au-dessus du Texas. Les précédents s'étaient épuisés, ils se débattaient dans le vide comme des noyés, on avait failli en perdre un. Lui s'était entraîné sous l'eau, dans une piscine, pendant des mois. Personne n'y avait pensé. Il avance main après main, il s'arrête, il visse un boulon, il en dévisse un autre. Il a l'air de réparer une armoire. Il est resté plus de cinq heures dehors, et son cœur n'a pas battu plus vite que dans un escalier.
+En 1968, on le choisit pour l'une des prochaines missions. Au mois de mai, sa mère met fin à ses jours. Elle était triste depuis longtemps. Il a toujours pensé qu'elle avait peur de ce qui allait arriver à la famille, de tous ces regards. Son grand-père était mort de la même façon. On n'en a pas parlé. Il s'est remis au travail.
+~~~ Le 20 juillet 1969, ils descendent
+Neil et lui ne se disputent pas. Ils ne se disputent jamais. Neil peut rester toute une journée sans prononcer une phrase qui ne soit pas utile. Au simulateur, un soir, ils se sont écrasés. Buzz lui avait conseillé de remonter, Neil avait voulu voir. Dans la salle, on avait compris que l'on aurait pu mourir. À minuit, Buzz tournait dans la maison où ils logeaient, il racontait la chose à leur troisième compagnon, et Neil est apparu en pyjama pour demander si l'on pouvait faire moins de bruit.
+Le 20 juillet 1969, ils descendent. Ils sont debout, côte à côte, dans une cabine pas plus large qu'un placard. Neil regarde par le hublot et cherche où se poser. Buzz n'a presque pas le temps de regarder dehors. Son travail est de lire les chiffres à voix haute, l'altitude, la vitesse, l'altitude, la vitesse. Il est en train d'arriver sur la Lune et il fixe un cadran.
+~~~ #Une ruelle
+Ils ont eu deux heures et demie. Il fallait planter, visser, ramasser. Le drapeau n'entrait pas dans le sol, il a fallu l'enfoncer à deux, de peur qu'il ne tombe devant un demi-milliard de gens. Buzz a essayé de courir, de sauter à pieds joints comme un kangourou, pour savoir. La poussière partait en éventail et retombait d'un seul coup, bien nette, à la même distance. Il a levé la tête une fois. La Terre était là, bleue, pas plus grosse que l'ongle de son pouce. Tous les gens qu'il connaissait étaient dessus.
+En remontant, ils se sont aperçus que quelque chose s'était cassé. C'était le bouton qui commandait le moteur du retour. Il l'avait accroché avec son sac, sans doute. Sans ce contact, ils resteraient là. Il a cherché dans sa poche. Il avait un feutre. Il l'a enfoncé dans le trou, et cela a marché.
+#Une ruelle
+>>> Mais il ne raconte pas tout
+Il avait un appartement où il gardait les rideaux tirés. Il descendait acheter une bouteille, il remontait. Un soir, il a cassé la porte de chez une amie, et des policiers l'ont emmené. Ils l'ont reconnu. Ils lui ont parlé avec beaucoup de respect.
+~~~ Il n'a plus jamais bu
+Il y avait un plombier, une dame de Pasadena, un ancien pilote. Cela sentait le tabac froid. Il n'était pas le deuxième de quoi que ce soit. Il a mis longtemps à parler autrement qu'en ingénieur. Un homme lui a fait remarquer qu'il expliquait très bien sa maladie, et qu'il n'avait toujours pas dit s'il était triste.
+Il n'a plus jamais bu.
+=== ev06
+~~~ Airey Neave a vingt-cinq ans
+La nuit, le château est éclaboussé de projecteurs. Le jour, on tourne dans une petite cour pavée, entre des murs si hauts que le soleil n'y entre qu'une heure. On compte les prisonniers quatre fois par jour. Dans les dortoirs, on lime, on coud, on creuse. Les Français attaquent la cave. Les Polonais crochettent tout ce qui a une serrure. Quand on est repris, on fait un mois de cellule, on ressort et l'on recommence. Il y a un officier anglais dont le seul travail est de demander à chacun ce qu'il prépare, pour que deux tunnels ne se rencontrent pas.
+Airey Neave a vingt-cinq ans. Il a étudié le droit. On l'a blessé et pris à Calais, tout au début de la guerre, avant qu'il ait servi à quelque chose, et il ne se le pardonne pas. Il s'est échappé d'un premier camp, il a été repris, la Gestapo l'a interrogé. On l'a envoyé ici.
+>>> On l'a gardé un moment dans la salle
+Le photographe de la ville est venu exprès. On lui a demandé de se mettre de profil, puis de face, avec la casquette. Il y avait des soldats qui avaient amené leurs amis. Il se tenait droit au milieu de la pièce, avec son carton argenté, et il aurait voulu mourir. On a encore le portrait. Il a l'air d'un garçon déguisé pour une fête où personne n'est venu.
+>>> On a ri dans toute la cour, et il a ri
+En cellule, l'hiver approchait. Il voyait par la lucarne un morceau de route. Un jour, en traversant le pont pour aller à la promenade, il a remarqué une petite porte dans le parapet. Elle donnait sur un chemin, dans le fossé. Il l'a regardée trois secondes. Il y a pensé pendant des semaines.
+=== ev06
+>>> Les Hollandais ont des manteaux
+Pour la couleur, un professeur de dessin a mélangé des poudres de décor jusqu'à trouver le vert exact, celui qui reste vert sous une lampe. Les boutons sont coulés dans du plomb volé aux tuyaux. On polit les bottes tous les soirs, pendant des semaines. Luteyn fait marcher Neave dans le dortoir. Plus lent. Plus raide. Les mains derrière le dos. Un officier allemand n'a jamais l'air de se demander où il va.
+~~~ Il reste à choisir par où sortir
+Il reste à choisir par où sortir. Tous ceux qui ont essayé de tromper les sentinelles venaient de la cour des prisonniers, et c'est de là que les sentinelles se méfient. Un officier anglais, Pat Reid, a trouvé autre chose. À Noël, on donne une revue dans le théâtre du château. Il y a des décors, un orchestre, des garçons habillés en filles, et les officiers allemands applaudissent au premier rang. Reid a rampé sous la scène et percé le plancher. En dessous, il y a un couloir condamné. Le couloir mène à un escalier, et l'escalier descend dans le bâtiment des gardes.
+>>> Au bout du parc, il y a un mur
+Il est neuf heures passées. On entend un chien. Ils sont couchés sous un chêne, dans les feuilles gelées, et ils arrachent leurs boutons. Il y a trente kilomètres jusqu'à la première grande gare, et il ne faut pas courir, un ouvrier ne court pas. La neige crisse. Derrière eux, sur son rocher, le château est tout illuminé. C'est la première fois que Neave le voit de l'extérieur. Il le trouve magnifique.
+~~~ À Ulm, Luteyn demande deux billets
+À Leipzig, ils ont attendu toute la journée. Ils sont entrés dans un cinéma, c'était le seul endroit chaud. On passait les actualités, des panzers dans le désert, des soldats dans la neige de Russie, sans gants, qui poussaient des camions. Les gens regardaient cela en silence. Quand la lumière est revenue, ils se sont levés pour chanter, et les deux Hollandais ont chanté avec eux.
+À Ulm, Luteyn demande deux billets pour la frontière. L'employée examine leurs papiers, elle décroche un téléphone. Un policier arrive. Il n'est pas méchant, il croit que ces deux garçons se sont trompés, et il les accompagne au bureau du travail, là où l'on s'occupe des étrangers.
+=== ex27
+>>> Neuf jours plus tôt, un samedi
+Ils avaient laissé leurs sacs et leurs crampons près des vélos. Ils avaient des lampes, un peu de monnaie, rien à manger. On rampe, on se faufile, on arrive dans des salles hautes comme des cathédrales. Il y a une coutume. Tout au fond, on écrit son nom sur la paroi. Ils riaient de s'entendre rire.
+>>> Le soir, devant la grotte
+Les parents ont appelé dans le trou. Il faisait nuit, il tombait des cordes. Ils ont prié la dame de la montagne, dont on raconte qu'elle s'est tuée là par amour, et que l'eau, ce sont ses larmes. Un enfant qui n'avait pas pu venir, parce que son vélo était cassé, avait dit où ils étaient.
+~~~ Quatre hommes de la marine
+John Volanthen et Rick Stanton étaient arrivés d'Angleterre au bout de quatre jours, avec leurs tuyaux et de vieux pneus. On les avait regardés de travers. L'un a la cinquantaine, il est pompier à la retraite. Ils ont dit que le courant était trop fort, qu'on n'y voyait rien, et les soldats avaient cru qu'ils n'avaient pas envie d'y aller. Ils faisaient ce sport depuis trente ans, dans des trous où personne ne voudrait mettre le pied. À eux deux, ils avaient déjà ramené du monde. Des vivants, rarement.
+Le soir du 2 juillet, quand ils étaient ressortis, ils avaient montré les images. On avait vu ces petites jambes maigres, ces maillots rouges trop grands. Toute la montagne s'était mise à crier. John et Rick ne criaient pas. Ils venaient de faire le chemin. Ils savaient ce qu'il y avait entre les enfants et le jour.
+Quatre hommes de la marine sont allés rejoindre les enfants, dont un médecin. Ils ne ressortiront pas avant eux, ont-ils promis. On fait passer des lettres. Ne t'inquiète pas, maman, écrit Night. L'un réclame du poulet frit. Un autre espère que la maîtresse ne donnera pas trop de devoirs. Ek demande pardon aux parents. Ils lui répondent tous ensemble de ne pas se faire de reproches.
+>>> On ne l'a pas caché aux autorités
+On a répété dans la piscine d'une école, avec des enfants de la région. On leur mettait la combinaison, le masque, et ils se laissaient porter. Ils trouvaient cela amusant. On a appris qu'il fallait une poignée dans le dos. Les plongeurs regardaient ces petits visages derrière la vitre, et ils essayaient de ne penser qu'à la poignée.
+Dans la grotte, on a lu aux garçons une feuille où tout était expliqué, sauf ce qui aurait pu leur faire peur. Qui commencerait ? Ek a proposé que ce soient ceux qui habitaient le plus loin, parce qu'ils auraient une longue route à faire à bicyclette pour rentrer. Personne ne leur avait dit que le monde entier était dehors.
+~~~ Jason Mallinson avait prévenu
+Entre deux salles, il faut sortir de l'eau. On couche le garçon sur une civière, on le passe de main en main au-dessus des rochers, on le fait glisser le long d'une corde. Il y a plus de cent personnes le long du trajet, chacune à sa place, avec une lampe. On n'entend que des chuchotements. On regarde si la vitre du masque se couvre de buée. Elle s'en couvre. On le remet à l'eau.
+Jason Mallinson avait prévenu. Il sortirait l'enfant. Il ne pouvait pas garantir qu'il serait vivant.
+>>> Harris est sorti de la grotte
+Il s'est assis dans l'herbe, et les autres l'ont laissé seul. Il avait endormi douze enfants et leur entraîneur, l'un après l'autre, sur ses genoux. À chacun, il avait raconté la même chose, qu'il se réveillerait dans un lit. Il ne l'avait pas cru une seule fois.

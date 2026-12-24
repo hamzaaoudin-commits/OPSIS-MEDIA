@@ -1,0 +1,62 @@
+=== sv10
+~~~ Le bateau est tout petit, à présent
+Le bateau est tout petit, à présent, presque un point. Puis on ne le voit plus.
+=== lc03
+~~~ Il avait perdu son personnage, son contrat
+Il avait perdu son personnage, son contrat et presque toute son équipe d'un seul coup.
+=== ev20
+~~~ L'ambassade américaine est à deux pas
+L'ambassade américaine est à deux pas, dans la même avenue.
+=== pr14
+>>> Le juge Thayer, a-t-on remarqué
+Quand Vanzetti a fini, on n'entendait plus que des gens qui pleuraient. Le juge a lu la sentence d'une voix rapide, en regardant sa feuille. Vous savez que je suis innocent, a crié Sacco. C'est la même chose qu'il y a sept ans. Vous condamnez deux innocents. On les a emmenés par une porte de côté. Vanzetti s'est aperçu en chemin qu'il avait oublié quelque chose. Il avait voulu dire du bien de Sacco. Il l'a écrit le soir même. On oubliera leur nom à tous, disait-il, juges et procureurs, et l'on se souviendra encore de cet ouvrier.
+=== pt30
+>>> Björn jouait contre la porte
+C'était une petite ville sans rien, au bord d'un lac, Södertälje. Son père vendait des vêtements. Les trois premiers mois, on n'avait pas voulu de lui au cours des débutants, il y avait trop d'enfants. La raquette était bien trop lourde. Il la tenait à deux mains, comme une crosse de hockey, et quand on lui a expliqué que cela ne se faisait pas, il a continué.
+>>> Il a arrêté
+Son père est mort sans qu'ils en aient reparlé.
+=== pt29
+>>> Il a ses huit médailles
+Ce soir-là, on lui en a remis une dernière, pour un relais. Il est monté sur la plus haute marche avec trois garçons qui riaient. Il connaissait l'hymne, il l'avait entendu huit fois en neuf jours, et pour la première fois, il n'arrivait pas à le chanter. Il cherchait sa mère.
+~~~ Maintenant, il parle. Des champions
+Il s'est marié, il a eu quatre garçons. Il leur apprend à nager, l'un après l'autre, et il s'aperçoit que ce n'est pas facile. Il y a encore des jours où il ne va pas bien. Il le dit à table. Il le dit aux journalistes, qui aimeraient mieux une histoire terminée. Cela ne s'en va pas, explique-t-il, on apprend à le voir venir.
+Maintenant, il parle. Des champions l'appellent, des inconnus lui écrivent. Un jour, une mère lui a raconté que son fils ne sortait plus de sa chambre, et qu'il en était sorti après l'avoir entendu.
+=== sc01
+>>> Dieu seul savait, a-t-il écrit
+Il a pensé à partir. Il y avait des noms qu'il se rappelait, des visages, celle qui venait de Bohême, celle qui avait quinze ans. Il les avait soignées avec tout son cœur. Il arrivait le premier, il descendait, il cherchait dans ces corps ce qui les avait tuées, et il remontait le porter aux autres. S'il se taisait maintenant, personne ne le lui reprocherait jamais. Si pénible que ce soit, a-t-il écrit, il fallait que tout le monde le sache.
+>>> Les étudiants se plaignent que le produit
+Certains haussent les épaules, ils passent la main dans l'eau et s'essuient en marchant. Il les rattrape dans le couloir. Il crie. Il a affiché le nom de ceux qui trichent. Les élèves, qui l'aimaient bien, commencent à l'éviter.
+~~~ En 1891, on a ramené le corps
+À Londres, un chirurgien, Joseph Lister, pulvérisait de l'acide dans les salles d'opération, et ses malades ne mouraient plus. Un jour, un médecin hongrois lui a parlé d'un compatriote. Lister n'en avait jamais entendu parler. Il a lu. Sans Semmelweis, a-t-il dit, il ne serait rien.
+Longtemps après, la veuve a reçu une lettre de l'université. On voulait élever une statue. Elle a repris son nom.
+En 1891, on a ramené le corps de Semmelweis à Budapest. Sur la statue, il est debout, et à ses pieds, il y a une femme avec un enfant dans les bras. Il est enterré dans la maison où il était né. C'est un musée.
+=== cs01
+>>> Ils avaient prévu de rester une semaine
+Ronnie Biggs avait dit à sa femme qu'il partait couper des arbres. Il était menuisier, il n'avait jamais rien volé de bien important. C'est lui qui avait amené le vieux cheminot, et c'est pour cela qu'on l'avait invité. On a allumé une bougie. Ils étaient assis au milieu des billets, avec des boîtes de haricots, et l'un d'eux s'est mis à chanter. Un autre allumait ses cigares avec des coupures de cinq livres, pour voir. Le chat de la ferme allait de l'un à l'autre.
+~~~ Au même moment, à Bournemouth, au bord
+Reynolds était revenu à Londres. Il avait acheté une vieille voiture, il écoutait les nouvelles dans un appartement prêté, les rideaux tirés. Il savait ce qu'ils avaient laissé là-bas. Il a compris que l'homme payé pour nettoyer ne l'avait pas fait, et il a dit à sa femme de préparer une valise.
+Au même moment, à Bournemouth, au bord de la mer, l'un d'eux cherche à louer un garage. Il sonne chez une dame qui a passé une annonce. Trois mois d'avance ? Aucun problème. Il sort de sa poche une liasse énorme et compte les billets.
+~~~ #Vingt-cinq livres
+Il est mort dans une maison de retraite de Londres, en 2013, cinquante ans après le train. Il communiquait avec un tableau de lettres. À son enterrement, il y avait des Hell's Angels et un orchestre de jazz.
+Buster Edwards tenait un étalage de fleurs devant la gare de Waterloo. Les gens prenaient leur train, achetaient des tulipes et lui demandaient s'il ne regrettait pas trop. Reynolds, lui, n'avait plus jamais rien réussi. Il avait eu son grand coup, il l'avait cherché toute sa vie, et il avait trente-deux ans. Son fils est devenu sculpteur. Il a fait un moulage de la tête de Ronnie Biggs.
+#Vingt-cinq livres
+>>> Jack Mills est resté chez lui quelques
+Il se levait la nuit et il descendait vérifier la porte. On lui avait dit de ne pas trop parler, pour ne pas s'attirer d'ennuis. Son fils a passé des années à écrire aux journaux, chaque fois que l'on y vantait l'élégance des voleurs.
+=== sv08
+>>> Il avait atteint le sommet à neuf heures
+Il avait levé les bras. Il avait parlé à la radio, et tout le monde avait crié, en bas. Vingt-deux ans plus tôt, il s'était arrêté à quelques centaines de mètres, il avait regardé ses amis continuer, et il était redescendu les attendre. Il ne s'était jamais plaint. Il s'était assis là-haut, enfin, à la place où ils s'étaient assis. Il avait enlevé son masque pour sentir l'air.
+~~~ Ils sont partis. Il faisait vingt degrés
+Ils lui ont parlé une dernière fois, l'un après l'autre. Ils l'ont couché sur le côté, le dos au vent.
+Ils sont partis. Il faisait vingt degrés au-dessous de zéro. Il n'avait ni tente, ni sac de couchage, ni oxygène, à huit mille six cents mètres.
+~~~ Ils approchent
+Sur cette montagne, on apprend à ne pas trop regarder les couleurs. Il y en a une verte, un peu plus bas, au pied d'un rocher, ce sont les chaussures d'un homme mort depuis dix ans. Tout le monde passe devant. On s'en sert pour savoir où l'on est.
+Ils approchent.
+>>> Ils sont restés là. Ils le retenaient
+De temps en temps, il se levait d'un bond, avec une force étonnante, et il fallait se jeter sur ses jambes. Il leur en voulait un peu. Il était en retard, on l'attendait quelque part. Dan Mazur lui montrait la corde, il lui répétait qu'on allait venir. L'eau gelait dans les gourdes. Ils avaient donné leur oxygène, et ils commençaient à ne plus sentir leurs propres pieds.
+~~~ Quand ils sont apparus sur l'arête
+Parmi ceux qui montaient, il y en avait deux qui l'avaient laissé la veille. Ils n'avaient pas dormi. On leur avait dit qu'ils avaient assez fait. Ils avaient repris des bouteilles, et ils étaient repartis.
+Quand ils sont apparus sur l'arête, quatre heures s'étaient écoulées. Des nuages arrivaient. Il était trop tard pour monter.
+~~~ Lincoln Hall est mort en 2012
+On demandait toujours à Mazur s'il regrettait. Il avait déjà fait ce sommet, répondait-il, et ses clients pourraient revenir. Et puis il posait à son tour une question. Comment aurait-il dormi ?
+Lincoln avait revu Lakcha et les autres. Ils baissaient la tête. Il leur a dit que sans eux, il serait mort l'après-midi, et non la nuit, et qu'il leur devait tout.
+Lincoln Hall est mort en 2012, à cinquante-six ans, d'un cancer dû à l'amiante. Enfant, il avait aidé son père à construire des cabanes au fond du jardin, avec des plaques que l'on trouvait partout à l'époque.
