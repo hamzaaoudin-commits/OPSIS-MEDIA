@@ -15,3 +15,4 @@ Méthode efficace : 8 histoires par tour, inserts >>> (~1000 mots chacune), puis
 i01–i05 : pt32 pt47 pt21 sc05 im01 im23 sc02 ar04 (124 finies)
 i06–i09 : pt45 ex19 ar10 pt11 es25 es21 sv18 ar28 (132 finies)
 i10–i14 : pt24 pn25 ar18 ar01 sc03 pt26 pt14 ld30 (140 finies)
+j01–j06 : sc10 vc01 es30 ar19 fa12 fa21 pt12 sp15 pt09 fa01 ar29 lc07 es29 lc02 tm06 du21 (156 commencées)
