@@ -1,0 +1,317 @@
+=== du21
+[all]
+Le 11 mai 1997, à New York, au trente-cinquième étage d'une tour, Garry Kasparov se lève au bout d'une heure de jeu, écarte les bras et s'en va. Il vient de perdre en dix-neuf coups. Il est champion du monde d'échecs depuis douze ans et n'a jamais perdu un match de sa vie. En face de lui, il y a un ingénieur qui déplace les pièces, et un écran.
+La machine est dans une autre pièce. Elle pèse plus d'une tonne.
+#Trente-deux ordinateurs
+En 1985, à Hambourg, il en avait affronté trente-deux à la fois et les avait tous battus. Il avait vingt-deux ans. Il disait qu'aucune machine ne le battrait jamais, et tout le monde était de cet avis.
+La même année, un étudiant taïwanais, Feng-hsiung Hsu, commence à dessiner à Pittsburgh une puce qui ne sait faire qu'une chose : chercher des coups. IBM l'engage avec son ami Murray Campbell. En 1989, leur programme joue deux parties contre Kasparov et se fait écraser.
+En février 1996, à Philadelphie, ils reviennent avec Deep Blue. La machine gagne la première partie. C'est la première fois qu'un champion du monde en perd une dans ces conditions. Kasparov passe la nuit à marcher dans la ville glacée avec un ami. Et si cette chose était invincible ? demande-t-il. Puis il se reprend, comprend ses faiblesses et l'emporte, quatre à deux.
+Il accorde aussitôt une revanche.
+#Deux cents millions
+IBM a un an. On double la vitesse : Deep Blue examine maintenant deux cents millions de positions par seconde. Un grand maître, Joel Benjamin, joue contre elle toute la journée et signale ses bêtises. On les corrige.
+Kasparov demande à voir les dernières parties de la machine, comme on étudie un adversaire. IBM refuse. Il arrive à New York sans savoir contre quoi il va jouer.
+Le 3 mai 1997, il gagne la première partie. Mais, juste avant la fin, Deep Blue a joué un coup absurde, une tour qui ne servait à rien. Le soir, dans sa chambre, il analyse avec son équipe. Une machine ne joue pas pour rien. Il en conclut qu'elle a vu, vingt coups plus loin, qu'elle était perdue de toute façon. Elle voit donc très loin.
+#La main de Dieu
+Le lendemain, il lui tend un piège. Il lui offre un pion. Toutes les machines du monde prennent un pion. Deep Blue réfléchit un quart d'heure. Elle ne le prend pas. Elle joue un petit coup tranquille qui lui ferme toutes les issues, un coup de grand maître.
+Kasparov se prend la tête. Au quarante-cinquième coup, il abandonne et quitte la salle.
+Dans la nuit, des amateurs, sur Internet, rejouent la fin. Ils découvrent qu'il pouvait encore arracher la nulle. Son équipe met une demi-journée à oser le lui dire. On le lui annonce dans la rue, en allant déjeuner. Il s'arrête net, les mains sur les tempes. De toute sa carrière, il n'a jamais abandonné une partie qui n'était pas perdue.
+Il pense que des hommes l'ont aidée. Il demande les relevés de la machine. En conférence de presse, il parle du but de Maradona contre l'Angleterre, en 1986, la main de Dieu. IBM répond qu'il les aura plus tard.
+#Dix-neuf coups
+Les trois parties suivantes sont nulles. Il domine et n'arrive pas à conclure. Il ne dort plus. Il ne joue plus aux échecs, dit un ami, il joue contre un fantôme.
+Tout se décide à la sixième. Il choisit une défense qu'il ne pratique jamais et se trompe dans l'ordre des coups, au septième. La machine sacrifie un cavalier. On avait ajouté cette variante à sa mémoire le matin même. Une heure plus tard, c'est fini.
+Devant la presse, il dit qu'il a honte. Il est un être humain, ajoute-t-il ; quand il voit une chose qui le dépasse, il a peur.
+>>FIN
+=== du23
+[all]
+En mars 2016, à Séoul, un homme quitte la table pour fumer une cigarette sur le toit de l'hôtel. Il s'appelle Lee Sedol. Il a trente-trois ans et dix-huit titres mondiaux de go. Quand il revient, son adversaire a joué. Il regarde la pierre noire. Il cligne des yeux, il se penche. Il reste immobile plus de douze minutes.
+Dans la salle des commentateurs, un maître américain a cru à une erreur en recopiant le coup. Aucun être humain n'aurait posé une pierre à cet endroit.
+#Le dernier jeu
+Le go a au moins deux mille cinq cents ans. On pose des pierres noires et blanches sur une grille, et l'on entoure des territoires. Les règles s'apprennent en dix minutes. Il y a plus de parties possibles que d'atomes dans l'Univers. Après la défaite de Kasparov aux échecs, les Asiatiques avaient souri : au go, le calcul ne suffit pas. Un maître ne sait pas toujours expliquer pourquoi un coup est bon. Il le trouve beau.
+À Londres, Demis Hassabis, un ancien enfant prodige des échecs, dirige DeepMind, que Google a rachetée. Son ami David Silver y travaille sur le go depuis des années. Au lieu d'enseigner des règles à la machine, ils lui montrent des milliers de parties humaines. Puis ils la font jouer contre elle-même, des millions de fois. Elle garde ce qui gagne.
+#Fan Hui
+En octobre 2015, ils invitent en secret le champion d'Europe, Fan Hui, un Chinois installé à Bordeaux. Il croit à une plaisanterie : ce n'est qu'un programme. Il perd cinq à zéro. Il sort marcher seul dans Londres. Il a l'impression de ne plus savoir qui il est. Puis il accepte de rester pour les aider à trouver les défauts de la machine.
+On annonce un match contre le plus grand joueur de la décennie. Lee Sedol vient d'une île de pêcheurs. Il est passé professionnel à douze ans. Il a un jeu violent, imprévisible, et une petite voix fluette, restée d'une maladie d'enfance. Il a regardé les parties contre Fan Hui. Il pense gagner cinq à zéro, peut-être quatre à un.
+#Le coup 37
+Le 9 mars, deux cents millions de personnes sont devant leur écran. En face de Lee, un ingénieur, Aja Huang, pose les pierres que lui dicte l'ordinateur. Il ne sourit pas, il ne boit pas, il ne va pas aux toilettes. Lee a l'habitude de lire dans les yeux de l'autre. Il n'y a rien à lire.
+Il perd la première partie. Il s'en amuse un peu, surpris.
+Le lendemain, il y a le trente-septième coup, celui de la cigarette. Fan Hui, dans la salle, se met à répéter que c'est magnifique. Les ingénieurs vérifient plus tard : AlphaGo savait qu'un humain n'aurait eu qu'une chance sur dix mille de jouer ainsi. Elle l'a fait quand même. Cent coups après, cette pierre isolée relie tout.
+Lee dit qu'il n'a rien à dire. À aucun moment, il n'a eu l'impression de mener.
+Il passe la nuit avec quatre amis à chercher une faille, jusqu'à six heures du matin. Le 12, il perd la troisième partie, et le match. Il demande pardon. C'est Lee Sedol qui a été battu, dit-il, ce n'est pas l'homme.
+#Le coup 78
+Il reste deux parties, pour rien. Le 13 mars, il est encore en train de perdre. Il n'a presque plus de temps. Il réfléchit longuement, puis glisse une pierre blanche entre deux noires, au milieu, là où elle paraît condamnée.
+Pendant quelques coups, il ne se passe rien. Puis AlphaGo se met à jouer n'importe comment. Elle pose des pierres inutiles, comme un débutant qui s'affole. Dans la salle technique, on voit ses chances s'effondrer. Elle avait calculé que personne ne jouerait là : une chance sur dix mille. Encore.
+Au cent quatre-vingtième coup, une petite fenêtre s'ouvre à l'écran. AlphaGo abandonne.
+Dans les couloirs, des journalistes crient et s'embrassent. Lee Sedol entre dans la salle de presse sous les applaudissements. Il n'a jamais été autant félicité, dit-il, pour avoir gagné une seule partie. Il ne l'échangerait contre rien au monde.
+Il a demandé une faveur pour la dernière : jouer avec les noirs, ce qui est plus difficile. Il a perdu, de très peu.
+>>FIN
+=== ld30
+[all]
+Le 27 janvier 1986 au soir, dans l'Utah, douze ingénieurs sont assis autour d'une table, devant un téléphone. Au bout du fil, il y a la NASA. Demain matin, en Floride, la navette Challenger doit décoller. On annonce moins huit degrés dans la nuit. Ils demandent qu'on attende.
+Leur société, Morton Thiokol, fabrique les deux grandes fusées d'appoint. Elles sont faites de tronçons empilés. Entre les tronçons, il y a des joints de caoutchouc, épais comme un crayon. Au froid, le caoutchouc durcit.
+#À l'aide
+Roger Boisjoly le sait depuis un an. En janvier 1985, après le vol le plus froid jamais effectué, il a examiné des fusées repêchées en mer. Entre deux joints, il y avait de la graisse noire. Des gaz brûlants étaient passés. Le premier joint avait cédé, le second avait tenu.
+Il a fait des essais. À vingt-quatre degrés, le joint reprend sa forme en deux secondes. À dix, il n'y arrive pas en dix minutes. En juillet, il a écrit à son directeur que, si l'on ne faisait rien, on risquait une catastrophe et la perte de vies humaines. On a créé un groupe de travail. Il manquait de tout. Un de ses collègues, Bob Ebeling, a commencé une note par ces mots : À l'aide.
+#La téléconférence
+Ils ont eu quelques heures pour préparer treize feuilles, à la main. Conclusion : ne pas lancer au-dessous de douze degrés.
+À l'autre bout, on s'irrite. Le vol a déjà été reporté plusieurs fois. À bord, il y a une institutrice, Christa McAuliffe, choisie parmi onze mille candidats ; elle doit faire la classe depuis l'espace. Un responsable de la NASA, George Hardy, se dit consterné par cette recommandation. Un autre, Lawrence Mulloy, demande : « Mon Dieu, Thiokol, quand voulez-vous que je lance ? En avril ? »
+La direction de Thiokol coupe le son et demande cinq minutes. Cela dure une demi-heure. Boisjoly et son collègue Arnie Thompson se lèvent, posent les photos des joints noircis devant leurs chefs et recommencent leurs explications. On les regarde fixement. Ils se rasseyent.
+Il y a quatre directeurs. Trois sont prêts à dire oui. Le quatrième, Bob Lund, dirige les ingénieurs. Le plus haut placé se tourne vers lui : enlevez votre casquette d'ingénieur, mettez celle de directeur.
+On rallume le son. Thiokol recommande le lancement. La NASA demande si quelqu'un a une objection. Personne, dans l'Utah, ne parle.
+En Floride, le représentant de la société, Allan McDonald, refuse de signer. On fait signer quelqu'un d'autre. Il prévient : s'il arrive quelque chose, je ne voudrais pas être celui qui expliquera pourquoi à une commission.
+#Soixante-treize secondes
+Au matin, la tour de lancement est couverte de glace. Des stalactites pendent partout. On envoie des équipes les casser à coups de balai.
+Les sept astronautes montent à bord vers huit heures et demie. Un technicien donne une pomme à l'institutrice. Dans son lycée du New Hampshire, les élèves ont des chapeaux en papier et des trompettes.
+À l'usine, dans l'Utah, Boisjoly ne veut pas voir. Ebeling l'entraîne devant l'écran. Il est onze heures trente-huit en Floride. Ils pensaient que la fusée exploserait sur le pas de tir. Elle s'élève. Ebeling lui serre la main : on l'a échappé belle. Il murmure une prière de remerciement.
+Sur les images au ralenti, on verra plus tard une bouffée de fumée noire, dès l'allumage, au bas de la fusée de droite. Des débris ont bouché la fuite. Puis, au bout d'une minute, un coup de vent secoue l'appareil et le bouchon saute. Une flamme sort sur le côté et perce le grand réservoir.
+À soixante-treize secondes, il n'y a plus qu'un nuage blanc d'où partent deux traînées. Dans les gradins, les parents de Christa McAuliffe regardent le ciel. Ils ne comprennent pas tout de suite. Un haut-parleur dit que, de toute évidence, il y a eu un problème majeur.
+#Le verre d'eau
+Une commission est nommée. La NASA explique, avec beaucoup de détails, que les joints sont un sujet complexe. Au fond de la salle, McDonald lève la main sans y être invité et raconte la téléconférence.
+L'un des commissaires est un physicien, prix Nobel, malade d'un cancer, Richard Feynman. Un général lui a glissé, comme par hasard, en lui montrant son carburateur, une question sur le froid et le caoutchouc. L'information venait d'une astronaute, Sally Ride, qui ne voulait pas être nommée.
+Le 11 février, devant les caméras, Feynman demande un verre d'eau avec de la glace. Il a acheté une petite pince dans une quincaillerie. Il y serre un morceau de joint, le trempe quelques minutes, desserre. Le caoutchouc reste écrasé. Je crois, dit-il, que cela n'est pas sans rapport avec notre problème.
+Il a demandé aux ingénieurs quel était le risque de perdre une navette. Un sur cent, ont-ils répondu. À leurs chefs : un sur cent mille. Il l'a écrit, en annexe du rapport, et a menacé de retirer son nom si on ne la publiait pas. Elle se termine par cette phrase : la réalité doit passer avant les relations publiques, car on ne peut pas tromper la nature.
+>>FIN
+=== pn25
+[all]
+Le 20 juillet 1969, à dix mille mètres au-dessus de la Lune, une sonnerie retentit dans la cabine du module Eagle. Sur un petit écran, un chiffre s'allume : 1202. Neil Armstrong demande à la Terre ce que c'est. Sa voix, toujours égale, est un peu plus rapide.
+Buzz Aldrin et lui sont debout, retenus par des sangles, les pieds en avant, au-dessus d'un sol où personne n'a jamais marché. Il leur reste sept minutes de carburant.
+À Houston, personne ne répond tout de suite.
+#La liste sous la vitre
+L'homme qui doit répondre s'appelle Steve Bales. Il a vingt-six ans et de grosses lunettes. Il est chargé du guidage. Il a deux voix possibles : on continue, ou l'on arrête tout. Il ne sait pas ce qu'est une alarme 1202.
+Dans une salle voisine, un garçon de vingt-quatre ans, Jack Garman, le sait. Deux semaines plus tôt, lors d'une répétition, on leur avait envoyé une alarme du même genre, au hasard, pour voir. Bales avait fait annuler l'atterrissage. À tort. Le directeur de vol, Gene Kranz, n'avait pas crié ; il leur avait demandé de dresser la liste de toutes les alarmes possibles et de ce qu'il fallait faire. Garman l'avait recopiée à la main et glissée sous la plaque de verre de son bureau.
+Il la suit du doigt. L'ordinateur a trop à faire. Il laisse tomber ce qui n'est pas urgent et recommence. Si cela ne sonne pas sans arrêt, c'est bon.
+« On y va », dit-il à Bales dans le casque. « On y va », dit Bales. Il s'est écoulé une quinzaine de secondes.
+#Des fils et des anneaux
+L'ordinateur de bord a la puissance d'une calculatrice. Des ouvrières ont tissé ses programmes à la main, fil par fil, autour de petits anneaux de métal. On ne peut plus rien y changer. Mais au MIT, un ingénieur, Hal Laning, a eu une idée des années plus tôt : donner un rang à chaque tâche. En cas d'embouteillage, la machine jette tout, redémarre en un clin d'œil et reprend le plus important. L'équipe du logiciel, que dirige Margaret Hamilton, a prévu qu'elle prévienne les astronautes.
+L'alarme sonne encore. 1202. Puis 1201. Bales n'attend plus Garman. « Même type. On y va. »
+Le module descend. À mille mètres, Armstrong regarde enfin par la fenêtre.
+#Le champ de rochers
+Les alarmes lui ont pris son attention pendant quatre minutes. Il aurait dû reconnaître le terrain. Il ne reconnaît rien : ils ont dépassé le site prévu de plusieurs kilomètres. Eagle se dirige droit vers un cratère grand comme un stade, bordé de rochers hauts comme des voitures.
+Il prend les commandes et vole à l'horizontale, au ras du sol, en cherchant une place. Aldrin lui lit les chiffres. À Houston, le cœur d'Armstrong s'affiche : cent cinquante battements par minute. On ne comprend pas ce qu'il fait. On se tait. Charlie Duke, qui parle aux astronautes, dit à ses voisins qu'il vaut mieux ne plus rien leur dire, à part le carburant.
+« Soixante secondes. »
+La poussière se lève et cache tout. Il ne voit plus que des rochers qui dépassent, comme dans un brouillard qui coule.
+« Trente secondes. »
+Une tige, sous un pied du module, touche le sol. Une lampe bleue s'allume. « Contact », dit Aldrin. Armstrong a oublié de couper le moteur à temps. Ils se posent si doucement qu'ils ne sentent rien.
+« Houston, ici la base de la Tranquillité. Eagle a atterri. »
+Il y a un silence, puis Charlie Duke bafouille le nom de la base. Vous avez ici, répond-il, un tas de types qui étaient en train de virer au bleu. On respire de nouveau.
+#Deux heures et demie
+On leur avait prévu une sieste. Ils n'en veulent pas. Six heures plus tard, Armstrong descend l'échelle. Ils restent deux heures et demie dehors, ramassent vingt et un kilos de cailloux, plantent un drapeau qui tombera au décollage.
+En remontant, l'un d'eux casse avec son sac le bouton qui commande le moteur du retour. Aldrin l'enfonce avec un feutre.
+Au-dessus d'eux, seul, Michael Collins fait le tour de la Lune. Toutes les deux heures, il passe derrière et n'entend plus personne. Il a noté dans son carnet que, si l'on faisait le compte, il y aurait trois milliards d'hommes plus deux d'un côté, et un de l'autre.
+#Le radar
+>>FIN
+=== lc02
+[all]
+En mars 1938, à Cleveland, deux garçons de vingt-trois ans reçoivent un chèque et un contrat. Jerry Siegel écrit, Joe Shuster dessine. Ils cèdent, pour cent trente dollars, un personnage et tout ce qu'on en fera, à jamais. Ils signent. Il y a six ans qu'ils essaient de le vendre.
+Le personnage porte une cape rouge et soulève une voiture.
+#Glenville
+Ils se sont connus au lycée. Tous deux sont fils d'immigrés juifs, timides, à lunettes. Joe est si pauvre qu'il dessine au dos du papier peint et garde ses gants l'hiver, faute de chauffage. Jerry lit des histoires de martiens et n'ose pas parler aux filles. Un soir de juin 1932, son père, qui tient un magasin de vêtements, est attaqué par des voleurs et meurt.
+Quelques mois plus tard, Jerry écrit l'histoire d'un surhomme. Celui-là est méchant. Il recommence. Une nuit d'été, il n'arrive pas à dormir, il se relève toutes les deux heures pour noter. Un enfant envoyé d'une planète qui explose. Un homme invincible, qui se cache sous l'apparence d'un journaliste maladroit, à lunettes, dont la fille qu'il aime ne veut pas. À l'aube, il court douze rues, réveille Joe, et ils dessinent toute la journée.
+Une lycéenne, Joanne, a passé une annonce pour poser. Elle sera Lois Lane.
+Tous les éditeurs refusent. Trop grossier, disent-ils. Une fois, Joe a brûlé les planches.
+#Action Comics
+Une petite maison de New York prépare un magazine et manque de matière. On y retrouve la bande dans une pile de refus. On la découpe, on la recolle. Le premier numéro sort au printemps 1938. L'éditeur trouve la couverture ridicule : un homme en collant qui brandit une auto. Au quatrième numéro, il fait demander aux marchands de journaux ce que les enfants achètent. Ils ne demandent pas Action Comics. Ils demandent le magazine avec Superman.
+Trois ans plus tard, il se vend par millions. Il y a la radio, les dessins animés, les poupées, les savons. L'éditeur gagne une fortune. Jerry et Joe sont bien payés, à la page. Ils engagent des assistants ; Joe voit de plus en plus mal. Un journal les présente comme deux jeunes gens qui ont réussi. Ils remarquent, eux, ce que gagnent les autres.
+#Superboy
+Jerry propose un Superman enfant. On n'en veut pas. En 1943, il est appelé sous les drapeaux. Pendant qu'il est à Hawaï, la maison sort Superboy, sans rien lui dire.
+En 1947, ils attaquent. Ils demandent cinq millions de dollars et la fin du contrat. Un juge estime que, pour Superman, la signature de 1938 est valable. Pour Superboy, ils ont raison. Épuisés, ils acceptent de tout abandonner contre environ cent mille dollars, dont les avocats prennent la plus grande part.
+Du jour au lendemain, on retire leurs noms des pages.
+#Le coursier
+Joe est presque aveugle. Il vit chez sa mère, puis chez son frère. Il fait des livraisons. On a raconté qu'un jour il avait porté un paquet au siège de l'éditeur, dans un manteau troué. Le patron lui aurait donné de quoi s'en acheter un autre et demandé de ne plus revenir. Pour gagner sa vie, il avait dessiné des histoires de fouets pour des revues vendues sous le comptoir. Les personnages avaient le visage de Clark Kent et de Lois Lane.
+Jerry a épousé Joanne, le modèle. Il a retrouvé du travail chez l'éditeur, sans signature, sous les ordres d'un homme qui l'humiliait. Puis on l'a renvoyé encore. En Californie, il trie le courrier pour sept mille dollars par an.
+#La malédiction
+En 1975, on annonce un grand film. Marlon Brando touchera plus de trois millions de dollars pour douze jours de tournage. Jerry Siegel s'assoit devant sa machine et écrit neuf pages. Il les envoie à mille journaux. Moi, Jerry Siegel, écrit-il, je jette une malédiction sur le film Superman. J'espère qu'il sera un échec retentissant.
+Presque personne ne répond. Puis un petit journal publie l'histoire, puis la télévision. Un dessinateur célèbre, Neal Adams, fait de son bureau un quartier général. On voit deux vieux messieurs polis raconter qu'ils n'ont pas les moyens d'aller chez le médecin. Le studio, qui a cinquante millions engagés, finit par céder, deux jours avant Noël. Ils auront vingt mille dollars par an, une assurance santé, et leurs noms.
+Au dernier moment, l'accord achoppe sur le crédit. Un dirigeant veut bien l'accorder pour les films, pas pour les jouets. Ils acceptent.
+Le film sort en 1978. Au générique, on lit : « Superman créé par Jerry Siegel et Joe Shuster ». Joe est mort en 1992, avec des dettes. Jerry l'a suivi en 1996.
+#Les familles
+>>FIN
+=== ar29
+[all]
+Le 27 avril 2017, au crépuscule, des bus scolaires jaunes déposent des centaines de jeunes gens sur un parking de gravier, aux Bahamas. On leur a promis une île privée qui avait appartenu à Pablo Escobar, des villas, des yachts, des mannequins. Certains ont payé des milliers de dollars. Devant eux, il y a des tentes de l'aide humanitaire, celles qu'on déploie après les ouragans. Il a plu le matin. Les matelas sont trempés.
+La nuit tombe et il n'y a pas de lumière. Un homme monte sur une table et leur crie de prendre une tente, celle qu'ils veulent.
+Il s'appelle Billy McFarland. Il a vingt-cinq ans.
+#Dix secondes
+À vingt-deux ans, il a lancé une carte de paiement en métal, lourde, noire, pour jeunes gens pressés. Il promettait des places de concert introuvables ; elles n'arrivaient pas toujours. Puis il a imaginé une application pour louer des célébrités, Fyre, avec le rappeur Ja Rule. Pour la faire connaître, il leur faut une fête.
+En décembre 2016, ils louent un bateau et invitent dix des mannequins les plus suivies du monde. Pendant quelques jours, elles nagent avec des cochons, courent sur le sable, rient. On les filme. Le soir, les deux associés trinquent devant la caméra : à ceux qui vivent comme des stars de cinéma, font la fête comme des rock stars.
+Le film dure une minute et demie. Au même instant, plusieurs centaines d'influenceurs publient un simple carré orange. Kendall Jenner a reçu plus de deux cent cinquante mille dollars pour le sien. En deux jours, presque tous les billets sont vendus.
+Il reste quatre mois pour inventer le reste.
+#Pas une île
+Le propriétaire de l'île leur avait posé une condition : ne jamais citer Escobar. Le film le cite dès la première phrase. Ils sont mis dehors.
+Ils se rabattent sur Great Exuma, un terrain à côté d'un hôtel. Sur les cartes qu'ils envoient aux clients, on a découpé la parcelle pour qu'elle ait l'air d'une île. Des professionnels, consultés, expliquent qu'il faut un an et cinquante millions. On les remercie. Un pilote engagé pour l'occasion suggère d'installer les gens sur un paquebot ; il a passé une nuit dans une tente, et il a vu les moustiques. On le remercie aussi. Il avait appris à voler sur un simulateur.
+Le traiteur demandait six millions. On en trouve un autre pour un. Chaque semaine, McFarland vend une nouvelle chose qui n'existe pas : des villas sur l'eau, des chasses au trésor, un bracelet électronique qu'il faut charger d'avance, en dollars. C'est avec l'argent des bracelets qu'on paie les ouvriers.
+Quelqu'un propose d'annuler. Une réponse est restée célèbre parmi les organisateurs : on va le faire, et on deviendra des légendes.
+#L'eau minérale
+Quatre semi-remorques d'eau minérale sont bloquées à la douane. Il manque cent soixante-quinze mille dollars. McFarland appelle Andy King, un organisateur de fêtes de cinquante-six ans, et lui demande un dernier effort pour l'équipe. Qu'il aille voir le chef des douanes et lui offre, eh bien, ses faveurs. Andy King rentre chez lui, se douche, se rince la bouche et y va. Il était prêt, a-t-il dit. Le douanier l'a reçu très poliment. Il a seulement demandé à être payé le premier.
+#Le sandwich
+Le jour venu, on fait attendre les premiers arrivés dans un restaurant, avec de la tequila à volonté, pendant six heures. Il manque la moitié des tentes. Le groupe vedette, Blink-182, vient d'annuler. Les bagages arrivent dans un conteneur et sont jetés dans le noir, au bout d'un parking.
+On se bat pour un matelas. Certains crèvent les tentes voisines pour ne pas avoir de voisins. D'autres veulent partir ; l'aéroport est plein, et l'on enferme un groupe à clé dans le terminal, pour la nuit.
+Quelqu'un photographie son dîner. Deux tranches de pain de mie, deux tranches de fromage, une feuille de salade, dans une boîte en polystyrène. L'image fait le tour du monde avant le matin. Le compte de cet inconnu n'avait que quelques centaines d'abonnés. Il venait de défaire ce qu'avaient fait dix mannequins.
+#Les poursuites
+>>FIN
+=== mq22
+[all]
+Le 29 septembre 1982, dans la banlieue de Chicago, Mary Kellerman a un rhume. Elle a douze ans. À l'aube, ses parents lui donnent une gélule de Tylenol. Son père entend la porte de la salle de bains, puis un bruit de chute.
+À midi, à quelques kilomètres, un postier de vingt-sept ans, Adam Janus, rentre chez lui avec une douleur dans la poitrine. Il prend deux gélules et s'effondre. Le soir, sa famille se réunit dans sa maison pour préparer les obsèques. Son frère Stanley a mal au dos. Sa belle-sœur Theresa a mal à la tête. Il y a un flacon sur la paillasse.
+Ils s'étaient mariés trois mois plus tôt.
+#Une odeur d'amande
+Une infirmière, Helen Jensen, entre dans la maison pour comprendre. Elle compte les gélules : il en manque six, et trois personnes sont mortes. Elle pose le flacon devant les enquêteurs et dit que c'est là. On ne l'écoute pas trop. Dans la nuit, deux pompiers comparent leurs notes au téléphone. L'un parle d'une petite fille, l'autre d'une famille. Dans les deux cas, il y a du Tylenol.
+Un légiste ouvre un flacon et demande à un collègue de sentir. Une odeur d'amande amère. Dans certaines gélules, la poudre blanche a été remplacée par du cyanure, des milliers de fois la dose qu'il faut.
+Trois autres femmes meurent, dont une jeune mère qui venait d'accoucher de son quatrième enfant et une hôtesse de l'air qu'on retrouve chez elle.
+#Les haut-parleurs
+Des voitures de police parcourent les rues avec des haut-parleurs : ne prenez pas de Tylenol. Les scouts frappent aux portes des personnes âgées. Dans tout le pays, les hôpitaux reçoivent des gens persuadés d'être empoisonnés.
+C'est le médicament le plus vendu d'Amérique. Un Américain sur trois en a chez lui. Johnson & Johnson en tire près d'un cinquième de ses bénéfices. Son patron, James Burke, a appris la nouvelle par un journaliste.
+Les flacons viennent de deux usines différentes. Le poison n'a donc pas été mis à la fabrication. Quelqu'un a acheté les boîtes dans des magasins, chez lui les a ouvertes une à une, puis est retourné les poser sur les rayons.
+La faute n'est pas celle de l'entreprise. Un publicitaire réputé annonce que, de toute façon, on ne vendra plus jamais rien sous ce nom.
+#Trente et un millions
+Burke veut tout retirer. La police fédérale le lui déconseille : ce serait montrer à n'importe quel fou qu'il peut mettre à genoux une grande société. Le 5 octobre, il rappelle trente et un millions de flacons, cent millions de dollars de marchandise. On n'avait jamais fait cela. Il installe un numéro d'appel gratuit, répond lui-même à la télévision. On détruit tout. En vérifiant des millions de gélules, on trouve deux autres flacons empoisonnés, avant que quelqu'un n'y touche.
+En novembre, Tylenol revient dans les magasins, avec une boîte collée, un anneau de plastique autour du bouchon, une feuille d'aluminium sur le goulot. N'achetez pas, dit l'étiquette, si l'un des sceaux est rompu. Un an plus tard, il est redevenu le premier.
+Depuis, tout ce que nous avalons porte ce sceau.
+#Un million de dollars
+Pendant l'automne, l'entreprise reçoit une lettre : pour arrêter la tuerie, versez un million de dollars. L'auteur est un comptable, James Lewis, arrêté à New York dans une bibliothèque. Il reconnaît la lettre. Il explique aux enquêteurs, dessins à l'appui, comment l'assassin a pu s'y prendre. Il affirme que ce n'est pas lui. On le condamne pour extorsion. Il fait douze ans de prison.
+Un autre homme, un manutentionnaire, avait été dénoncé par le patron d'un bar. Il gardait du cyanure chez lui. On l'a relâché. Quelques mois plus tard, il a voulu se venger de celui qui l'avait dénoncé et a tiré sur un passant qui lui ressemblait. L'homme avait trois filles. C'est la huitième victime de l'affaire, et la seule dont on connaisse le meurtrier.
+James Lewis est mort en juillet 2023, chez lui, près de Boston. Des policiers étaient encore venus l'interroger dix mois plus tôt.
+#Les tombes
+Personne n'a jamais été inculpé pour les sept morts de Chicago. Le dossier est ouvert. On garde des flacons de 1982 sous scellés, et on les soumet à de nouveaux tests d'ADN chaque fois que la technique progresse.
+Chuck Kramer était lieutenant de pompiers. Il est entré dans la maison des Janus ce jour-là. Il a plus de quatre-vingts ans. Il va encore se recueillir sur leurs tombes.
+=== fa01
+[all]
+En mai 1945, dans une mine de sel d'Autriche, des soldats américains trouvent les tableaux que Hermann Göring avait volés à l'Europe. Parmi eux, il y a un Vermeer, Le Christ et la femme adultère. On remonte la trace : Göring l'a obtenu en échange de plus de cent toiles, par l'intermédiaire d'un banquier. Au bout de la chaîne, il y a un peintre d'Amsterdam, Han van Meegeren.
+Deux hommes se présentent chez lui et demandent le nom du propriétaire. Il ne veut pas le donner. On l'arrête. Vendre un trésor national à l'ennemi, c'est la trahison, et cela peut coûter la vie.
+Il tient six semaines en cellule, sans morphine ni alcool. Puis il éclate. Vous êtes des imbéciles, dit-il. Je n'ai pas vendu un Vermeer. Je l'ai peint.
+#Le peintre démodé
+Il est né en 1889, à Deventer. Son père déchirait ses dessins. Il a du talent, et un siècle de retard : il peint des dames élégantes et une petite biche, que l'on reproduit partout sur des calendriers. Les critiques le disent sans originalité. Il en devient haineux. Il décide de leur faire admirer un Van Meegeren à genoux.
+Le meilleur historien d'art des Pays-Bas, Abraham Bredius, a une théorie. Entre ses premières toiles, religieuses, et ses intérieurs lumineux, Vermeer aurait peint d'autres tableaux bibliques, sous l'influence de l'Italie. Il n'en reste rien. Bredius espère qu'on en trouvera un.
+#Le four
+En 1932, Van Meegeren s'installe dans une villa sur la Côte d'Azur. Pendant quatre ans, il cherche. La peinture à l'huile met un siècle à durcir ; un coton d'alcool la dissout. Il essaie des mélanges, et trouve. Au lieu d'huile, il emploie de la bakélite, le plastique des téléphones. Il cuit le tableau deux heures, à un peu plus de cent degrés. C'est dur comme de la pierre.
+Il achète une vraie toile du XVIIe siècle, dont il gratte l'image. Il fabrique ses couleurs avec du lapis-lazuli, comme Vermeer, et des pinceaux en poil de blaireau. Il roule le tableau sur un cylindre pour le craqueler et frotte de l'encre dans les fentes, pour la poussière.
+Il ne copie rien. Il peint ce que Bredius attend : le Christ à table, à Emmaüs, les yeux baissés.
+#« Le chef-d'œuvre »
+En septembre 1937, un ami avocat, qui ne sait rien, porte la toile à Bredius. Le vieil homme a quatre-vingt-deux ans et la vue basse. Il écrit dans la plus grande revue d'art qu'il vient de vivre un moment merveilleux. C'est, affirme-t-il, le chef-d'œuvre de Johannes Vermeer de Delft.
+Le musée de Rotterdam l'achète plus d'un demi-million de florins. On l'expose au milieu de quatre cents tableaux anciens, et c'est lui que l'on vient voir. On pose un tapis pour étouffer les pas. Van Meegeren est dans la foule. Il dit à ses voisins qu'il s'agit d'un faux grossier. Ils protestent.
+Il avait prévu de tout révéler ce jour-là. Il ne le fait pas. Il en peint un autre.
+#La guerre
+Il boit, il se drogue, il bâcle. Ses Vermeer sont de plus en plus laids ; les visages, aux lourdes paupières, ressemblent à des actrices de l'époque. Personne ne le voit. Les vrais sont cachés dans des abris, on ne peut pas comparer. Les prix montent. Il possède des dizaines de maisons, des boîtes de nuit ; il enfouit des billets dans son jardin et oublie où.
+En 1943, l'un des tableaux aboutit chez Göring. Le maréchal en est fou.
+#Le septième
+On ne croit pas ses aveux. Il propose de le prouver. De juillet à décembre 1945, devant six témoins, sous garde, avec du whisky et des cigarettes, il peint Jésus parmi les docteurs. C'est un Vermeer de plus.
+L'accusation de trahison tombe. Le voilà héros. Un petit homme a roulé Göring. Dans un sondage, il arrive deuxième en popularité, juste derrière le Premier ministre. On a peu parlé du recueil de ses dessins, dédicacé de sa main, retrouvé dans la bibliothèque de Hitler.
+Au procès, en octobre 1947, on a accroché ses toiles aux murs. Le juge lui demande pourquoi il les a vendues si cher. Si je les avais vendues bon marché, répond-il, on aurait tout de suite vu qu'elles étaient fausses. Il est condamné à un an de prison.
+On avait dit la vérité à Göring, qui attendait d'être jugé à Nuremberg. Un témoin a raconté qu'il avait eu l'air, pour la première fois, de découvrir qu'il y avait du mal dans le monde.
+Van Meegeren meurt le 30 décembre 1947, avant d'avoir purgé sa peine.
+#Après lui
+Sa maison d'Amsterdam est vidée aux enchères en 1950. Jésus parmi les docteurs, le tableau qu'il avait peint devant témoins, part pour trois mille florins.
+Un collectionneur, D. G. van Beuningen, refuse d'admettre. Il a payé trop cher. Il poursuit en justice l'expert qui a déclaré faux son Vermeer et réclame réparation. Il meurt avant le jugement, qui lui donne tort.
+Van Meegeren avait un fils, Jacques. Il peignait, lui aussi. Il a fini par vendre des tableaux signés de son père. Ils étaient de sa main.
+=== fa03
+[all]
+En 1976, une journaliste du Times, Geraldine Norman, s'interroge sur treize aquarelles. Elles sont signées Samuel Palmer, un romantique anglais, et l'on n'en avait jamais entendu parler. Toutes représentent le même village. Toutes viennent de la même femme.
+Elle publie ses doutes. Le frère de cette femme lui téléphone. Il connaît le peintre. Elle va le voir. Tom Keating a cinquante-neuf ans, une barbe blanche, une toux terrible, et lui offre une tasse de thé. Il lui dit que oui, bien sûr, c'est lui.
+Il a écrit au journal pour s'excuser. Il ajoute qu'il y en a d'autres. Deux mille, peut-être. Il n'a pas compté.
+#Le peintre en bâtiment
+Il est né dans un quartier pauvre du sud de Londres. Son père peignait des maisons ; ils étaient sept enfants. À dix ans, il gagne une boîte de couleurs à l'école. À quatorze, il travaille. Pendant la guerre, il est chauffeur dans la soute des navires. Il en revient les nerfs brisés.
+On lui accorde une bourse pour étudier l'art. Deux fois, il échoue au diplôme. On salue sa technique et l'on regrette son manque d'invention.
+Il devient restaurateur. Un marchand lui demande de réparer des toiles, puis d'y ajouter un détail pour qu'elles se vendent mieux : un ballon rouge, un bateau, un enfant. Un jour, il retrouve l'une d'elles dans une galerie de Mayfair, au prix d'une maison. Il y reconnaît son travail. On l'avait payé cinq livres.
+Il en a gardé une rancune. Ces gens s'enrichissent, pense-t-il, avec des peintres morts dans la misère. Il va les venger.
+#Les bombes
+Il peint alors des Sexton Blakes. C'est de l'argot : *fakes*, des faux. Degas, Gainsborough, Renoir, Modigliani, Constable. Il dit que les maîtres descendent parfois lui prendre la main, et qu'il s'est réveillé un matin devant un autoportrait de Degas qu'il ne se souvenait pas d'avoir fait.
+Mais il laisse des indices. Il les appelle ses bombes. Avant de commencer, il écrit sur la toile, au blanc de plomb, « Ceci est un faux », ou un gros mot. Les rayons X le révéleraient. Parfois, il glisse sous la peinture une couche de glycérine : le jour où quelqu'un nettoiera le tableau, tout se dissoudra. Ou bien il ajoute, dans un coin du XVIIIe siècle, un objet du XXe.
+Personne ne regarde.
+Il en donne aux voisins, au laitier. Il en échange contre un verre.
+#Jane
+En 1963, il rencontre Jane Kelly, qui veut apprendre le métier. Elle devient son élève et, plus tard, sa compagne. Ils ouvrent un atelier de restauration dans le Suffolk, non loin du village qu'avait peint Samuel Palmer. Un soir, il prétend sentir le peintre auprès de lui. Il en fait une vingtaine en un week-end.
+Elle en porte à Londres. Elle invente une histoire : un ancêtre à Ceylan, une collection oubliée. Une galerie de Bond Street en achète un neuf mille quatre cents livres. Ils s'achètent une maison.
+Elle le quitte vers 1974, pour un autre homme.
+#Le procès
+Après les articles du Times, un enquêteur frappe à la porte. En 1979, à l'Old Bailey, il comparaît pour escroquerie. Jane plaide coupable et témoigne contre lui. On ne l'avait plus vue depuis des années.
+Il est le chouchou de la presse. Il explique que ces aquarelles ne valent rien et que n'importe quel expert aurait dû s'en rendre compte. On lui en montre une. Il dit qu'il a honte d'avoir signé une croûte pareille du nom de Palmer.
+Puis il a un accident de moto, attrape une bronchite. À l'hôpital, on lui trouve le cœur et les poumons détruits, par le tabac et les vapeurs d'ammoniaque de l'atelier. On le croit perdu. Le tribunal abandonne les poursuites. Peu après, il va mieux.
+#Dix-huit heures trente
+En 1982, une chaîne de télévision lui confie une émission. On y voit un vieux monsieur en blouse, essoufflé, qui explique pour la première fois au grand public comment peignait Titien, ou Rembrandt. Il le fait devant la caméra, en parlant d'eux comme de ses oncles. On lui donne un prix.
+En décembre 1983, Christie's met en vente cent trente-sept Keating, sous son nom à lui. Il espérait vingt mille livres. Il y en a pour soixante-douze mille. L'un d'eux représente La Charrette de foin de Constable, vue de derrière.
+Il meurt deux mois plus tard. Il a soixante-six ans.
+>>FIN
+=== fa11
+[all]
+Le 24 août 1770, dans une mansarde de Brook Street, à Londres, on force une porte. Un garçon est mort sur le lit. Par terre, il y a des papiers déchirés en tout petits morceaux. Il était arrivé quatre mois plus tôt pour devenir célèbre. Il avait dix-sept ans et neuf mois.
+On l'enterre dans le cimetière d'un hospice, parmi les pauvres. Le registre se trompe de prénom.
+À Bristol, au même moment, on commence à se passionner pour un moine du XVe siècle, Thomas Rowley, un poète admirable dont on vient de retrouver les manuscrits. Rowley n'a jamais existé. Le garçon s'appelait Thomas Chatterton, et il avait tout inventé.
+#Le coffre
+Il est né trois mois après la mort de son père, un maître d'école. Sa famille s'occupait depuis des générations de l'église St Mary Redcliffe. Au-dessus du porche, dans une petite salle, dormaient sept vieux coffres pleins d'actes du Moyen Âge. Son père en avait rapporté des brassées, pour couvrir des livres. Sa mère en faisait des patrons de couture.
+On le croit attardé. Il refuse d'apprendre à lire. Puis, un jour, il voit sur l'un de ces parchemins une lettrine en couleurs. Il apprend tout, d'un coup. À huit ans, il lit du matin au soir. Il demande à un potier de lui peindre sur un bol un ange avec une trompette, pour souffler mon nom dans le monde, dit-il.
+Il s'enferme dans le grenier avec du charbon, de l'ocre et des morceaux de parchemin. Il en ressort noir comme un ramoneur.
+#Rowley
+Il s'invente un pays : Bristol, au temps des Lancastre. Il y a un maire généreux, William Canynge, qui a vraiment existé, et, à ses côtés, un prêtre poète, qui écrit ce que son ami lui commande. Le maire l'écoute, le paie, l'aime. C'est le père qu'il n'a pas eu.
+À onze ou douze ans, il montre à un camarade un premier poème, en vieil anglais. Il dit l'avoir trouvé dans le coffre. Il a fabriqué la langue avec un dictionnaire. Les vers sont superbes.
+On le place chez un avoué. Il travaille douze heures par jour, dort avec le valet et mange à la cuisine. Quand l'avoué trouve un poème dans son tiroir, il le déchire. En 1768, un pont neuf est inauguré ; Chatterton envoie au journal la description de l'ouverture du pont précédent, au XIIIe siècle, par un témoin. La ville est enchantée. Des érudits locaux viennent lui demander d'autres trouvailles. L'un veut des ancêtres : il lui dresse un arbre généalogique qui remonte à la conquête normande. On lui donne quelques shillings.
+#Walpole
+En mars 1769, il écrit à Horace Walpole, l'un des hommes les plus riches et les plus cultivés d'Angleterre. Il lui propose un traité de Rowley sur la peinture. Walpole répond par retour, ravi, et parle de l'imprimer.
+Le garçon avoue alors qu'il a seize ans, que sa mère est veuve, qu'il est apprenti. Walpole montre les papiers à des amis. Des faux. Il lui conseille de rester chez son patron. Quand il aura fait fortune, il pourra s'amuser à écrire.
+Chatterton réclame ses manuscrits. Il lui faut trois lettres pour les ravoir. Walpole, quelques années plus tôt, avait publié un roman en le faisant passer pour la traduction d'un vieux manuscrit italien.
+#Le testament
+À Pâques 1770, l'avoué trouve sur son bureau un testament. Le garçon annonce qu'il sera mort le lendemain. C'est à moitié une plaisanterie : il lègue sa modestie à l'un, sa grammaire à un autre. L'avoué prend peur et le renvoie. C'est ce qu'il voulait.
+Des amis se cotisent pour la diligence. Le 24 avril, il est à Londres.
+Il écrit à sa mère qu'il connaît tous les gens de lettres et qu'ils le connaissent. Il place des satires, des chansons, dans une dizaine de journaux. Il écrit la nuit ; son compagnon de chambre croit qu'il ne dort jamais. Il envoie à sa mère et à sa sœur un service de porcelaine, des éventails, du tabac pour sa grand-mère. Il ne leur dit pas qu'on le paie un shilling l'article, et souvent pas du tout.
+En juin, l'homme sur qui il comptait, le maire de Londres, meurt. Les directeurs de journaux sont arrêtés. En juillet, il propose à une revue l'un des plus beaux poèmes de Rowley, une ballade sur un pèlerin affamé que tout le monde repousse, et qu'un pauvre prêtre finit par secourir. On le lui refuse.
+#Brook Street
+Sa logeuse s'aperçoit qu'il ne mange plus. Le 24, elle l'invite à dîner. Il dit qu'il n'a pas faim. Un pharmacien du quartier l'avait invité aussi. Il avait accepté une fois, et dévoré des huîtres.
+On ne sait pas avec certitude ce qui s'est passé cette nuit-là. On a toujours parlé d'un suicide. Certains pensent aujourd'hui qu'il se soignait, seul, et s'est trompé de dose.
+Quelques jours plus tard, un professeur d'Oxford arrivait à Bristol, dit-on, pour rencontrer le jeune homme qui avait découvert Rowley.
+#Rowley sans lui
+>>FIN
+=== tm17
+[all]
+En septembre 2000, dans un désert du nord de l'Espagne, Terry Gilliam filme Don Quichotte à cheval. Au-dessus de lui passe un avion de chasse, puis un autre. Le terrain est à côté d'une base de l'OTAN. On le lui avait dit. On avait ajouté que les pilotes ne volaient qu'une heure par jour.
+C'est le premier jour. Le lendemain, le ciel devient noir.
+#Moulins à vent
+Gilliam est l'Américain des Monty Python, celui qui faisait les dessins animés. Il a tourné Brazil. En 1989, il téléphone à un producteur : j'ai deux noms, dit-il, Quichotte et Gilliam, et il me faut vingt millions. L'autre répond que c'est d'accord. Gilliam ouvre alors le livre. Il fait mille pages. Il s'aperçoit qu'on ne peut pas le filmer.
+Avant lui, Orson Welles y avait travaillé trente ans, sans finir.
+Il lui faut dix ans pour trouver une idée. Un publicitaire d'aujourd'hui, cynique, tombe dans le XVIIe siècle, et le vieux chevalier le prend pour Sancho. Johnny Depp jouera le publicitaire. Pour Quichotte, il a découvert un Français long, maigre, triste et drôle, qui monte à cheval depuis l'enfance. Jean Rochefort a soixante-dix ans. Il apprend l'anglais pendant sept mois.
+Hollywood ne veut pas payer. On trouve l'argent en Europe, à peine : si une seule chose se passe mal, il n'y a pas un sou d'avance.
+#Six jours
+Le deuxième jour, un orage de grêle éclate. L'eau dévale les collines, emporte le matériel, renverse les tentes. Quand le soleil revient, le désert a changé de couleur. Il était ocre, il est brun. Rien ne raccorde plus avec ce qu'on a tourné la veille.
+Rochefort grimace en montant à cheval. Le cinquième jour, il lui faut deux hommes pour en descendre, et une heure pour marcher jusqu'à sa voiture. Il prend l'avion pour Paris. C'est une double hernie discale. Il reviendra dans une semaine, disent les médecins. Dans dix jours. Dans un mois.
+Le sixième jour, on arrête. Les assureurs discutent pour savoir si la grêle est un acte de Dieu. Ils ont payé. En échange, ils ont pris le scénario.
+Deux jeunes gens filmaient les coulisses pour le bonus du DVD. Il n'y aurait pas de DVD. Gilliam leur a dit de continuer : il faut bien que quelqu'un finisse un film. Lost in La Mancha est sorti en 2002, et on l'a vu dans le monde entier.
+#Les autres Quichotte
+Il rachète son scénario en 2006. Il recommence. Robert Duvall. Puis John Hurt. Ewan McGregor, puis Jack O'Connell. Il annonce des dates de tournage, neuf fois en tout. Chaque fois, un producteur disparaît, un financement s'évapore. En 2015, Hurt apprend qu'il a un cancer.
+Des amis le supplient d'abandonner. Il dit que c'est une tumeur, qu'il faut l'enlever. Il réécrit. Son héros ne voyage plus dans le temps. C'est un cinéaste qui, étudiant, a tourné un Don Quichotte dans un village d'Espagne. Dix ans après, il y retourne et retrouve le vieux cordonnier à qui il avait donné le rôle. L'homme se prend toujours pour Don Quichotte.
+En 2016, un producteur portugais, Paulo Branco, promet seize millions. L'argent ne vient pas. Ils se fâchent. Gilliam s'en va et tourne avec d'autres, au printemps 2017, avec Adam Driver et Jonathan Pryce. Pryce avait été le héros de Brazil, à trente-sept ans. Il réclamait le rôle depuis quinze ans. Il était enfin assez vieux.
+Il n'y a pas eu de grêle. Le 4 juin 2017, Gilliam a écrit qu'après dix-sept ans, le tournage était terminé. Il s'est excusé du long silence : il était occupé à charger le camion et rentrait à la maison.
+#La clôture
+Branco va en justice : le contrat, dit-il, tient toujours, le film est à lui. Il demande qu'on interdise la projection prévue à Cannes, en clôture du festival. Dix jours avant, Gilliam, soixante-dix-sept ans, est hospitalisé pour un accident vasculaire. Il publie une photo : il n'est pas encore mort.
+Le 9 mai 2018, le tribunal autorise la séance. Le 19, il monte les marches. La salle se lève.
+>>FIN
+=== pr13
+[all]
+Le 28 février 1895, vers cinq heures, Oscar Wilde entre dans son club, à Londres. Le portier lui remet une enveloppe. Dedans, il y a une carte de visite, déposée dix jours plus tôt. Quelques mots y sont griffonnés, avec une faute d'orthographe. L'auteur, le marquis de Queensberry, l'accuse de poser au sodomite.
+Le portier, Sidney Wright, l'a lue et n'a rien compris. Il l'a rangée.
+Wilde a deux pièces à l'affiche, une femme, deux fils. Il est l'homme le plus spirituel d'Angleterre. Il pourrait jeter la carte au feu. Ses amis le lui conseilleront. Il écrit à l'un d'eux que toute sa vie semble ruinée par cet homme, et que la tour d'ivoire est assaillie par la chose immonde.
+#Bosie
+Queensberry a donné son nom aux règles de la boxe. Il est violent, il insulte ses fils et les poursuit de restaurant en restaurant. Le troisième, lord Alfred Douglas, qu'on appelle Bosie, est poète, blond, dépensier, colérique. Wilde l'aime depuis 1892. L'amour entre hommes est puni de deux ans de travaux forcés.
+Le marquis a menacé Wilde chez lui. Le soir de la première de L'Importance d'être constant, il s'est présenté au théâtre avec un bouquet de légumes pourris ; on ne l'a pas laissé entrer.
+Bosie hait son père. Il pousse Wilde à porter plainte pour diffamation. Il paiera, dit-il. Le 1er mars, Queensberry est arrêté.
+Selon la loi, il doit prouver que c'est vrai.
+#Le 3 avril
+Il engage des détectives. Ils fouillent, interrogent, paient. Dans l'appartement d'un entremetteur, ils tombent sur des noms et des adresses. Des amis préviennent Wilde. Au café Royal, l'écrivain Frank Harris le supplie de prendre le train pour Paris. Bosie se lève, blême : ceux qui parlent ainsi ne sont pas des amis. Wilde le suit.
+Le 3 avril, la salle est pleine de messieurs. L'avocat du marquis, Edward Carson, a étudié avec lui à Dublin. Il s'acquittera de sa tâche, avait dit Wilde, avec toute l'amertume d'un vieil ami.
+Carson lui demande son âge. Trente-neuf ans, répond-il. Il en a quarante ; Carson a son acte de naissance. Pendant des heures, l'un pose des questions lourdes, l'autre fait rire. Il lit une phrase d'un livre : l'avez-vous éprouvé ? Jamais, dit Wilde, je n'ai admiré personne que moi-même.
+Puis Carson parle de garçons. Un vendeur de journaux, un valet. Pourquoi les emmener dîner ? Il cite un domestique, Walter Grainger. L'avez-vous embrassé ?
+« Oh, non, jamais, répond Wilde. C'était un garçon particulièrement quelconque. Il était, malheureusement, très laid. »
+Carson ne rit pas. Est-ce pour cette raison que vous ne l'avez pas embrassé ? Il répète la question, encore, encore. Wilde balbutie qu'on l'insulte. Il est au bord des larmes.
+#Le dernier train
+Le 5 avril, Carson annonce qu'il fera venir les jeunes gens. L'avocat de Wilde retire la plainte. Queensberry est acquitté sous les applaudissements. Il a déjà envoyé son dossier au procureur.
+Le mandat d'arrêt n'est signé qu'en fin d'après-midi. On a dit que le magistrat avait demandé l'heure du dernier bateau pour la France. Wilde est à l'hôtel Cadogan, un verre de vin blanc à la main. Ses amis ont fait sa valise. Le train est parti, dit-il. Il est trop tard.
+À six heures et quart, on frappe.
+Sa maison est vendue aux enchères pour payer les frais du marquis. Ses manuscrits disparaissent, avec les jouets de ses fils. Au théâtre, on joue encore ses pièces ; on a collé du papier sur son nom.
+#« L'amour qui n'ose pas dire son nom »
+Le premier procès s'ouvre le 26 avril. Le procureur lui lit un vers de Bosie : l'amour qui n'ose pas dire son nom. Qu'est-ce que cela ? Wilde répond d'une traite. C'est l'affection d'un aîné pour un plus jeune, celle de David et de Jonathan, celle de Platon et de Michel-Ange. Elle est belle, elle est noble. Le monde s'en moque, et met parfois quelqu'un au pilori pour elle. Dans les tribunes, on applaudit.
+Le jury ne parvient pas à se mettre d'accord. On le libère sous caution. Aucun hôtel ne veut de lui ; les hommes du marquis préviennent les patrons. Une fois de plus, on lui propose de fuir. Un yacht attend. Sa mère lui dit que, s'il reste, même s'il va en prison, il sera toujours son fils ; s'il part, elle ne lui parlera plus.
+Le 25 mai, il est condamné. Le juge regrette que la loi ne prévoie pas davantage. Deux ans de travaux forcés. Dehors, des prostituées dansent.
+#Trente minutes
+Il tourne une manivelle, démêle de vieilles cordes jusqu'à ce que ses doigts saignent. En novembre, on le transfère à Reading. À la gare de Clapham Junction, il attend une demi-heure sur le quai, menotté, en habit de forçat, sous la pluie. On le reconnaît. La foule rit. Il a écrit que, pendant un an, il a pleuré tous les jours, à la même heure, le même temps.
+Sa mère meurt. Constance, sa femme, fait le voyage depuis Gênes, malade, pour le lui annoncer elle-même. Elle a changé de nom. Il ne reverra jamais ses fils.
+Au début de 1897, un nouveau directeur lui permet d'avoir du papier, une feuille à la fois. Il écrit à Bosie la plus longue lettre de sa vie. Il ne pourra l'emporter qu'à sa libération.
+#Sebastian Melmoth
+Il sort le 19 mai 1897 et prend le bateau pour Dieppe le soir même. Il ne reviendra pas. Il se fait appeler Sebastian Melmoth. Il publie La Ballade de la geôle de Reading, l'histoire d'un pendu, signée du numéro de sa cellule : C.3.3.
+Il a revu Bosie. Ils ont vécu quelques mois à Naples, jusqu'à ce que les deux familles coupent les vivres. Puis il s'est installé à Paris, dans un petit hôtel de la rue des Beaux-Arts. Il emprunte de l'argent à des inconnus et leur raconte des histoires en échange. Il est mort le 30 novembre 1900, à quarante-six ans. Dans sa chambre, disait-il, il livrait un duel à mort avec le papier peint. L'un des deux devait partir.
+La carte de visite est conservée aux Archives nationales britanniques. Au dos, le portier avait noté l'heure à laquelle on la lui avait remise. Elle porte aussi une lettre, tracée par un greffier. C'est la pièce A.

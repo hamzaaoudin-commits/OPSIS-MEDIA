@@ -1,0 +1,116 @@
+=== pn25
+[34]
+Les compteurs de l'ordinateur sont donc modifiés presque en continu, jusqu'à 6 400 fois par seconde et par angle, pour un radar dont personne n'a besoin à ce moment-là. Chaque opération vole un cycle de mémoire. Don Eyles, l'un des programmeurs, estimera la perte à environ treize pour cent de la capacité de calcul. Or le programme d'atterrissage occupe déjà la machine à quatre-vingt-cinq pour cent.
+[48]
+Ce qu'Armstrong voit à travers sa fenêtre est une zone semée de rochers, près d'un cratère large d'environ quatre-vingt-dix mètres. Il prend les commandes et cherche un endroit dégagé. À soixante-seize mètres d'altitude, il trouve un cratère dans sa nouvelle cible et le franchit. À trente-trois mètres, il sait que le carburant diminue.
+[56]
+Armstrong devait couper le moteur dès le contact. Il n'y parvient pas à temps ; Eagle se pose trois secondes plus tard. « Shutdown », dit Armstrong. « Engine stop », répond Aldrin. Puis Armstrong appelle la Terre : « Houston, Tranquility Base here. The Eagle has landed. » Personne, au sol, n'avait été prévenu de ce nouvel indicatif.
+[61]
+Combien de carburant restait-il ? L'équipage avait été prévenu d'une marge d'environ vingt-cinq secondes. L'analyse, après la mission, l'estimera plutôt à cinquante : dans les réservoirs, le liquide ballottait, avait découvert un capteur et déclenché l'alerte trop tôt. Les missions suivantes recevront des chicanes pour le calmer.
+[67]
+En 2005, Eyles avance une autre cause. Un document d'interface exigeait que deux tensions électriques aient la même fréquence, sans préciser qu'elles devaient aussi être synchronisées. Le défaut avait été vu pendant des essais au sol, noté, et pas corrigé. Lui-même avait longtemps accusé une erreur de liste de contrôle.
+[68]
+George Silver, qui avait reconnu le motif du radar lors de ces essais, parvient à transmettre l'information aux représentants du MIT à Houston le matin du 21 juillet, moins d'une heure avant le décollage de la Lune. Si l'ordinateur avait tenu la veille, c'est grâce à une idée de Hal Laning, conçue des années plus tôt : un programme qui classe les tâches par priorité et abandonne les moins importantes.
+=== sc01
+[13]
+En 1833, le service est divisé en deux cliniques, qui admettent les femmes en alternance, par tranches de vingt-quatre heures. Quelques années plus tard, on y sépare les élèves. Les étudiants en médecine vont dans la première clinique, les élèves sages-femmes dans la seconde. Personne ne cherche alors à faire une expérience. C'en est pourtant une. En 1841, 7,8 % des accouchées meurent dans la première clinique, contre 3,5 % dans la seconde. En 1842, 15,8 % contre 7,6 %. En 1846, 459 femmes sur 4 010 meurent chez les médecins, 11,4 % ; chez les sages-femmes, 2,8 %. L'écart revient chaque année, toujours dans le même sens.
+Johann Klein, qui dirige le service, a fixé la routine des médecins : elle commence le matin à la morgue, dans la salle de dissection, avant de passer aux salles d'accouchement. Pour expliquer les morts, beaucoup de médecins viennois accusent alors la « fièvre de lait », ou des « miasmes » portés par l'air.
+[14]
+Les femmes le savent. Elles supplient qu'on les admette dans la seconde clinique. Certaines préfèrent accoucher dans la rue. Et celles qui accouchent dans la rue meurent moins.
+[22]
+La blessure a été reçue pendant l'autopsie d'une mère morte de fièvre puerpérale. Le rapport de l'autopsie de Kolletschka, que Semmelweis lit en rentrant de Venise, décrit des lésions semblables à celles des mortes de la maternité. Il en tire une hypothèse : une matière issue des cadavres, qu'il appelle des « particules cadavériques », passe des mains des médecins aux femmes qu'ils examinent. Dans la première clinique, les étudiants dissèquent les corps le matin, puis montent en salle. Les sages-femmes de la seconde n'ont pas ce contact.
+[26]
+Au printemps 1847, il impose le lavage des mains au chlorure de chaux entre les autopsies et les examens. Des bassins sont posés à l'entrée des salles. Il fait aussi afficher, au-dessus du lit de chaque mère, les noms de la sage-femme et de l'étudiant qui s'en occupent. En avril, avant la mesure, la mortalité de la première clinique est de 18,3 %. En juin, elle est de 2,2 %. En juillet, de 1,2 %. En 1848, les deux cliniques affichent le même taux : 1,3 %.
+[32]
+Les objections viennent vite. James Young Simpson, à Édimbourg, juge que Semmelweis n'a rien dit de nouveau : l'Américain Holmes écrivait dès 1843 que la fièvre puerpérale est contagieuse. Le malentendu tient en partie à Semmelweis. Il n'a rien publié lui-même, et l'on ne connaît ses idées que par des comptes rendus de seconde main.
+[36]
+Son poste d'assistant se termine le 20 mars 1849. Klein, conservateur, choisit Carl Braun pour le remplacer, malgré le soutien de Škoda, de Rokitansky et de la plupart de la faculté. Semmelweis demande un titre de docent ; Klein s'y oppose. Il l'obtient en octobre 1850, après plus de dix-huit mois, à une condition : il ne pourra pas utiliser de cadavres, seulement un mannequin. Quelques jours plus tard, il quitte Vienne sans dire au revoir. Vienne sort d'une révolution, et l'historien Waller le soupçonne d'avoir aussi payé ses sympathies républicaines. Lui écrira qu'il ne pouvait plus supporter ses rapports avec le milieu médical de la ville.
+[37]
+Carl Braun rejette la théorie, et le lavage des mains tombe en désuétude. La mortalité, descendue à 1,8 % en 1851, remonte à 4 % l'année suivante, et à 9,1 % en 1854. Semmelweis estimera à 1 035 le nombre de mortes en trop pendant les douze ans de Braun.
+[52]
+Il meurt le 13 août 1865, à quarante-sept ans, deux semaines après son internement. L'autopsie conclut à une infection du sang, partie d'une plaie gangréneuse à la main droite. C'est la mort de Kolletschka, et celle des accouchées de Vienne. Pour son biographe K. Codell Carter, les blessures viennent des gardiens qui l'ont maîtrisé : il le dit « battu à mort ».
+=== sc02
+[22]
+Les clients des deux compagnies sont mélangés, parfois d'une maison à l'autre : « trois cent mille personnes, de conditions et de professions variées, intimement mêlées ». Pour savoir qui boit quoi, Snow ne se fie pas à la parole des habitants. Il demande à voir la quittance de la taxe de l'eau, et fait un test chimique : l'eau de la Southwark and Vauxhall, puisée en aval des égouts, est quarante fois plus salée que celle de Lambeth. L'étude commence le 8 juillet 1854. Au bout de sept semaines, il compte trois cent quinze morts du choléra pour dix mille maisons desservies par la première compagnie, contre trente-sept pour dix mille par la seconde.
+[57]
+Le microbe, Vibrio cholerae, a été isolé en 1854, l'année même de l'épidémie, par un Italien, Filippo Pacini. Il ne sera accepté que des décennies plus tard. Quant à la poignée retirée, elle a peu changé le cours des choses : l'épidémie de Soho refluait déjà.
+=== sc03
+[6]
+Alfred Lothar Wegener naît à Berlin le 1er novembre 1880, le plus jeune de cinq enfants. Son père, Richard, est théologien et professeur de langues anciennes. La famille passe ses vacances à Zechlinerhütte, près de Rheinsberg, dans la maison d'un ancien directeur de verrerie. Son frère Kurt, de deux ans son aîné, deviendra lui aussi météorologue et spécialiste des régions polaires.
+[12]
+Il rentre en 1908 et enseigne à l'université de Marbourg la météorologie, l'astronomie pratique et la physique cosmique. Il y écrit une Thermodynamique de l'atmosphère, qui devient un manuel de référence en Allemagne.
+[33]
+L'expédition de 1930 est la quatrième de Wegener au Groenland, et la première qu'il dirige à cette échelle. Trois stations, d'une côte à l'autre, doivent mesurer le climat et la glace pendant une année entière. Celle du centre, à quatre cents kilomètres de chaque rivage, passera l'hiver. Il emmène une vingtaine d'hommes, vingt-cinq poneys islandais et quatre-vingt-dix-huit tonnes de matériel, que l'on hisse sur la calotte glaciaire.
+[38]
+Ils atteignent Eismitte le 30 octobre, après quarante jours de marche. Il fait autour de cinquante degrés sous zéro. Loewe a les orteils gelés. Georgi les lui coupe avec un couteau de poche, sans anesthésie. Loewe ne pourra plus marcher ; il reste.
+[43]
+Wegener et Villumsen partent avec deux traîneaux à chiens. Les vivres d'Eismitte ne suffiraient pas à cinq hommes, et Wegener a insisté pour faire lui-même le retour. Il meurt en route, vers la mi-novembre, dans sa tente. On croit à une insuffisance cardiaque due à l'effort. Il fumait beaucoup, et il venait d'avoir cinquante ans.
+[47]
+Le gouvernement allemand veut rapatrier le corps pour des funérailles nationales. Else Wegener refuse : son mari restera là où Villumsen l'a enterré. Les chercheurs construisent autour de lui un mausolée de blocs de glace, avec une croix de fer haute de six mètres. La neige a tout recouvert depuis. En juillet, à la demande d'Else, Kurt Wegener prend la tête de l'expédition de son frère. Elle s'achève le 1er août 1931.
+[53]
+En 1956, à Londres, P. M. S. Blackett met au point un magnétomètre très sensible, pour tester une idée qu'il abandonnera ensuite. L'instrument, lui, sert à lire l'aimantation fossile des roches. La même année, Keith Runcorn et Edward Irving reconstituent, l'un pour l'Europe, l'autre pour l'Amérique du Nord, le déplacement apparent des pôles au cours des âges. Les deux courbes divergent. Elles se superposent si l'on rapproche les deux continents. C'est le premier indice géophysique clair en faveur de la dérive.
+=== sc05
+[3]
+Le cliché porte le numéro 51, dans une série réalisée à des niveaux d’humidité différents. C’est la meilleure image de la forme « humide » de l’ADN, celle qu’on appellera la forme B. Raymond Gosling, le doctorant de Franklin, l’a pris sous sa direction.
+[16]
+À Newnham, elle étudie la chimie physique. Elle obtient son diplôme en 1941, puis reste une année à Cambridge dans le laboratoire de Ronald Norrish, un spécialiste de la photochimie. L’année est mauvaise, et l’entente avec Norrish aussi.
+[45]
+En novembre 1951, Franklin présente ses résultats lors d’un colloque : les deux formes de l’ADN, les groupes phosphate situés à l’extérieur, la quantité d’eau. Watson est dans la salle. Il ne prend pas de notes et retient mal un chiffre, la teneur en eau. Le modèle qu’il construit ensuite avec Crick a trois hélices et les phosphates à l’intérieur. Il est faux. Perutz soutiendra plus tard que tout ce qui comptait avait déjà été dit à ce colloque.
+[54]
+Au début de 1953, Watson et Crick reprennent leur travail. En janvier arrive un texte de Linus Pauling, qui propose à son tour une structure à trois hélices, avec une faute de chimie élémentaire. Pauling la verra vite. Bragg, qui n’a pas envie de se faire battre par lui, les autorise à construire de nouveaux modèles.
+[61]
+Le 28 février, Watson, en manipulant des découpes de carton, trouve comment les bases s’apparient. Le 7 mars, le modèle est debout.
+[62]
+Franklin, à ce moment, quitte le King’s College pour le laboratoire de Bernal, au Birkbeck College. Après le conflit avec Wilkins, Randall lui a suggéré de partir, bien que le travail ne soit pas fini. Il y met une condition : l’ADN reste au King’s.
+[63]
+Gosling, lui, doit encore finir sa thèse. Il raconte qu’il l’a rédigée au Birkbeck sous la direction de Franklin, ce qui agaçait Randall. L’examen oral dure tout un après-midi, essentiellement un débat entre Randall et Bernal, les deux examinateurs. Gosling, dit-il, était terrifié.
+[78]
+Elle ne retourne pas chez ses parents. Elle séjourne chez Anne Sayre, chez Francis et Odile Crick, puis chez son frère Roland et sa femme Nina. Et elle reprend le travail. Son groupe publie sept articles en 1956 et six en 1957.
+[80]
+Elle meurt le 16 avril 1958 à Chelsea, à trente-sept ans, d’un cancer de l’ovaire. Elle avait passé des années au milieu des rayons X, et l’on ignore quelle part ils y ont prise. Elle est enterrée le lendemain au cimetière juif de Willesden. Le même jour s’ouvre à Bruxelles l’exposition universelle où figure son modèle. Sa pierre tombale évoque son travail sur les virus, pas l’ADN.
+=== sc08
+[-4]
+[10]
+Elle va à l’école jusqu’en sixième, puis travaille avec sa famille dans une ferme de tabac. Le 10 avril 1941, dans le comté de Halifax, elle épouse Day. Elle a vingt ans. Le couple part s’installer à Turner Station, près de Baltimore, dans le Maryland, où Day a trouvé une place à l’aciérie Bethlehem Steel de Sparrows Point. Ils achètent une maison au 713 New Pittsburgh Avenue.
+[15]
+Elle se rend à l’hôpital le 29 janvier 1951. Son médecin, Howard W. Jones, un gynécologue réputé, trouve une tumeur sur le col de l’utérus et pratique une biopsie. C’est un cancer. En 1970, on s’apercevra que le type en avait été mal identifié ; le traitement aurait été le même.
+[17]
+Pendant une séance, sous anesthésie, un chirurgien prélève deux échantillons, l’un sur la tumeur, l’autre sur le tissu sain. On ne le lui dit pas. Les morceaux partent pour le laboratoire de George Gey.
+[37]
+Le 26 avril 1954, l’essai commence, sous la direction de Thomas Francis, de l’université du Michigan, dans une école élémentaire de McLean, en Virginie. Il finira par concerner 1,8 million d’enfants dans 44 États. Plus de 400 000 reçoivent le vaccin, environ 200 000 un placebo, les autres sont observés. Pour doser les anticorps dans leur sang, on expédie environ 400 000 tubes de cellules HeLa.
+[41]
+En 1955, les cellules HeLa sont les premières cellules humaines à être clonées. Au début des années 1960, on en envoie dans l’espace, où elles se divisent encore plus vite. Elles servent à étudier les toxines, les médicaments, les hormones, les virus, les radiations ; elles comptent dans l’histoire de la chimiothérapie, de la cartographie des gènes, de la fécondation in vitro. Une enzyme, la télomérase, leur permet de se diviser sans vieillir. En 2009, plus de 60 000 articles scientifiques leur devaient quelque chose, et il en paraissait plus de 300 par mois.
+[42]
+Elles ont aussi un défaut : elles envahissent les autres cultures. En 1966, le généticien Stanley Gartler montre que des lignées conservées sous d’autres noms, dans des laboratoires du monde entier, sont en réalité des HeLa. Des chercheurs croyaient travailler sur le sein ou la prostate ; ils travaillaient sur elle. On estime aujourd’hui que 10 à 20 % des lignées cultivées sont contaminées. Dans les années 1980, Harald zur Hausen trouve dans des cellules HeLa le virus HPV-18, une découverte qui lui vaudra le prix Nobel.
+[48]
+Le 25 mars 1976, le magazine Rolling Stone publie « The Double-Edged Helix », de Michael Rogers. Il a été mis sur la piste par un graffiti dans des toilettes : « Helen Lane Lives! » Helen Lane est le faux nom sous lequel on désigne la donneuse depuis des années. La famille comprend peu à peu que ces cellules se vendent, et cherche une compensation.
+[60]
+En octobre 2021, la succession de Henrietta Lacks poursuit Thermo Fisher Scientific. L’affaire se règle à l’amiable à l’été 2023, à des conditions non rendues publiques. Novartis conclut en février 2026. Des procédures contre d’autres entreprises sont encore en cours.
+=== sc10
+[6]
+Katalin Karikó naît le 17 janvier 1955 à Szolnok, en Hongrie, et grandit à Kisújszállás, dans une maison d’une seule pièce, sans eau courante ni télévision. Son père est boucher. Après le soulèvement de 1956, il perd son emploi et devient journalier. Il joue du violon et multiplie de tête des nombres à deux chiffres. Sa mère tient les comptes. La guerre les a empêchés l’un et l’autre d’aller plus loin que l’école primaire, et ils poussent leur fille à étudier. « Je voyais qu’il trouvait toujours une solution », dira-t-elle de son père.
+[9]
+Son nom figure, de 1978 à 1985, sur la liste des informateurs de la police secrète. Karikó dit avoir subi un chantage, et n’avoir jamais donné d’informations.
+[13]
+Les tentatives se suivent. En 1989, une équipe introduit dans une cellule un ARN enveloppé de graisse. En 1990, une autre injecte un ARN nu dans le muscle d’une souris, et le muscle fabrique la protéine demandée. En 1993, l’immunité de la souris répond. L’idée marche. Mais l’ARN est fragile, difficile à fabriquer, et il provoque une inflammation. Les laboratoires s’en détournent un à un.
+[17]
+La Hongrie communiste n’autorise à emporter que cent dollars. Katalin vend la voiture de la famille au marché noir, obtient un peu plus de mille dollars, et coud l’argent dans l’ours en peluche de sa fille Susan, qui a deux ans. Son mari, Béla Francia, ingénieur, gérera un immeuble d’appartements aux États-Unis. Susan, elle, gagnera deux médailles d’or olympiques en aviron, à Pékin et à Londres.
+[35]
+En 2006, ils fondent une entreprise, RNARx, et un premier brevet est déposé. Penn en est propriétaire, et vend la licence à une petite société de fournitures de laboratoire, qui deviendra CellScript. Karikó reste à l’université. Elle n’y retrouvera jamais le poste qu’elle avait avant d’être rétrogradée.
+[43]
+Uğur Şahin, le fondateur de BioNTech, l’invite alors à venir travailler sur l’ARN modifié. Elle a cinquante-huit ans. Moderna lui a aussi fait une offre. Elle choisit Mayence, comme vice-présidente d’une société allemande qui n’a même pas de site internet. Pendant une dizaine d’années, elle fait la navette entre l’Allemagne et la Pennsylvanie, où son mari est resté.
+[49]
+De son côté, Moderna développe son vaccin avec les Instituts nationaux de la santé américains, et près d’un milliard de dollars d’argent public. Les deux produits reposent sur la modification décrite par Karikó et Weissman en 2005.
+=== sc12
+[6]
+À huit ans, elle garde sous son oreiller un cahier d’expériences. Elle étudie les couleurs d’une tache d’huile. À quatorze ans, l’école s’arrête pour les filles. Elle se forme pour devenir professeure de français, parce que l’enseignement est alors la seule carrière ouverte aux femmes.
+[25]
+Le 30 janvier 1933, Hitler devient chancelier. Le 7 avril, une loi écarte les Juifs de la fonction publique. Le 6 septembre, Meitner perd son titre de professeure à l’université. Mais l’Institut Kaiser-Wilhelm est en partie privé, et elle est autrichienne. Son laboratoire et son salaire ne changent pas. Elle reste.
+[34]
+Le 12 juillet, elle travaille à l’institut jusqu’au soir, pour ne rien laisser voir, puis fait ses bagages en une heure et demie : deux petites valises, dix marks. Hahn lui donne une bague ornée d’un diamant, qui avait appartenu à sa mère, au cas où il faudrait soudoyer les gardes-frontières. Le lendemain, le physicien Dirk Coster l’accompagne dans le train. À Bad Nieuweschans, les gardes la laissent passer.
+[40]
+L’expérience décisive date des 16 et 17 décembre. Le 19, Hahn écrit à Meitner : ce qu’ils prenaient pour du radium se comporte comme du baryum. Peut-elle proposer une explication ? Le 22, sans attendre la réponse, Hahn et Strassmann envoient leur article à Naturwissenschaften. En chimistes, écrivent-ils, ils devraient parler de baryum ; en voisins de la physique, ils ne peuvent pas encore faire ce pas. Hahn comprend qu’un « éclatement » a eu lieu. Il ne sait pas l’interpréter.
+[59]
+Meitner a été proposée près de cinquante fois pour un prix Nobel, en chimie et en physique, entre 1924 et 1967. Elle ne l’a jamais reçu. À Stockholm, le physicien Siegbahn, qui l’avait accueillie, ne l’aimait pas ; un membre du comité de physique ne jugeait pas son travail révolutionnaire. En 1997, après l’ouverture des archives, trois historiens décrivent un mélange de « préjugés disciplinaires, d’aveuglement politique, d’ignorance et de précipitation ».
+[67]
+Hahn meurt le 28 juillet 1968. On ne le lui dit pas. Lise Meitner meurt dans son sommeil, à Cambridge, le 27 octobre, quelques jours avant ses quatre-vingt-dix ans. Elle est enterrée à Bramley, dans le Hampshire. Frisch a choisi l’épitaphe : « Une physicienne qui n’a jamais perdu son humanité. » L’élément 109 porte aujourd’hui son nom, le meitnérium.

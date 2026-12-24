@@ -1,0 +1,213 @@
+=== sc01
+[all]
+À Vienne, en 1846, des femmes enceintes supplient à genoux qu'on ne les envoie pas dans la première clinique. Certaines préfèrent accoucher dans la rue.
+L'hôpital général a deux maternités, dans le même bâtiment. On y est admis un jour sur deux, dans l'une ou dans l'autre. Toute la ville sait que, dans la première, on meurt. Une accouchée sur dix, parfois une sur six, y est emportée en quelques jours par une fièvre. Dans la seconde, trois fois moins.
+Un jeune médecin hongrois, Ignace Semmelweis, vient d'y être nommé assistant. Il écrit que ce chiffre lui rend la vie insupportable.
+#Le prêtre et la clochette
+Il compare. Même nourriture, même air, même linge. La seconde est même plus encombrée. Dans l'une, les femmes accouchent sur le dos ; dans l'autre, sur le côté. Il les fait toutes mettre sur le côté. Rien ne change.
+Il remarque que le prêtre, quand il apporte les derniers sacrements, traverse la première salle, précédé d'un enfant qui agite une clochette. Peut-être les malades meurent-elles de peur. Il obtient que le prêtre fasse un détour, sans clochette. Rien ne change.
+Il y a une autre différence. Dans la seconde clinique, on forme des sages-femmes. Dans la première, des étudiants en médecine.
+On décide qu'ils sont trop brutaux et l'on en renvoie la moitié. La mortalité baisse un peu, puis remonte.
+#Kolletschka
+En mars 1847, il part se reposer quelques jours à Venise. À son retour, il apprend la mort de son ami Jakob Kolletschka, professeur de médecine légale. Pendant une autopsie, un étudiant lui a entaillé le doigt avec son scalpel. La plaie s'est infectée.
+Semmelweis lit le compte rendu. Les lésions sont celles qu'il voit tous les jours, chez les accouchées et chez leurs nouveau-nés. Kolletschka est mort de leur maladie. Or, dans son sang, il est entré quelque chose qui venait du cadavre.
+Chaque matin, les étudiants commencent par la salle d'autopsie. Puis ils montent dans la première clinique, les mains à peine essuyées, et ils examinent les femmes. Les sages-femmes, elles, ne dissèquent pas.
+Il ne sait pas ce qu'est un microbe ; personne ne le sait encore. Il parle de « particules de cadavre ». Mais il a compris qui les transporte. Lui-même a fait plus d'autopsies que quiconque.
+Il écrira que Dieu seul connaît le nombre de celles qu'il a conduites à la tombe.
+#La cuvette
+À la mi-mai 1847, il fait poser à l'entrée de la salle une cuvette d'eau chlorée. Nul n'entre sans s'y être brossé les mains, jusqu'à ce que l'odeur ait disparu.
+En avril, dix-huit femmes sur cent étaient mortes. En juin, elles sont deux. En juillet, une. L'année suivante, il y a des mois entiers sans un seul décès.
+Des étudiants se plaignent : cela irrite la peau. Son chef, le professeur Klein, attribue les résultats au nouveau système d'aération.
+#Des gentlemen
+On pourrait croire que tout le monde l'imite. Mais ce qu'il dit revient à accuser les médecins d'avoir tué leurs patientes. Un professeur américain répond, à propos d'une idée semblable, que les médecins sont des gentlemen et que les mains des gentlemen sont propres.
+Semmelweis aggrave son cas. Il n'écrit presque rien. Ses amis publient à sa place, et mal. En 1849, on ne renouvelle pas son poste. L'année suivante, on lui en propose un autre, humiliant. Il quitte Vienne en quelques jours, sans dire au revoir à personne.
+À Pest, il dirige gratuitement une petite maternité et en chasse la fièvre. En 1861, il publie enfin son livre : cinq cents pages confuses, où il répond à ses ennemis un par un. On le critique. Il écrit alors des lettres ouvertes aux plus grands accoucheurs d'Europe. Il les traite d'assassins. À l'un d'eux, il annonce qu'il le dénoncera au monde entier comme un meurtrier.
+Un collègue allemand, Michaelis, l'avait cru tout de suite. Il venait d'accoucher sa propre cousine, et elle était morte. Il n'a pas supporté d'avoir compris.
+#L'asile
+Vers 1865, Semmelweis change. Il boit, il oublie, il ne parle plus que des mains. Dans la rue, il arrête des couples et leur fait promettre d'exiger que le médecin se lave.
+À la fin de juillet, sa femme et un ami l'emmènent à Vienne sous prétexte de lui faire visiter une nouvelle clinique. C'est un asile. Quand il s'en aperçoit, il veut sortir. Les gardiens le frappent, lui passent une camisole et l'enferment dans le noir.
+Il meurt deux semaines plus tard, le 13 août. Il avait quarante-sept ans. L'une de ses blessures s'était infectée. L'autopsie a montré les lésions qu'il connaissait par cœur.
+À Pest, on nomme un successeur. La mortalité est multipliée par six. Personne, en ville, ne s'en étonne.
+>>FIN
+=== sc02
+[all]
+Le 31 août 1854, dans le quartier de Soho, à Londres, le choléra entre dans une rue. En trois jours, il y tue cent vingt-sept personnes. On se sent bien au réveil et l'on est mort le soir, bleu, vidé de son eau. Des charrettes emportent les corps par piles. En une semaine, les trois quarts des habitants se sont enfuis.
+Un homme fait le chemin inverse. Il s'appelle John Snow. Il est médecin, végétarien, solitaire, et il parle d'une voix enrouée. Il frappe aux portes et pose à chacun la même question : où prenez-vous votre eau ?
+#L'odeur
+Tout le monde sait d'où vient le choléra. De l'air. Les savants, les ministres, Florence Nightingale en sont certains : la maladie naît de la puanteur, et Londres pue. Snow n'y croit pas. Il connaît les gaz ; il est le premier anesthésiste d'Angleterre et a endormi la reine Victoria pour un accouchement. Un gaz, pense-t-il, se dilue. Et une maladie qu'on respire devrait attaquer les poumons. Celle-ci attaque le ventre. On a donc avalé quelque chose.
+Il l'a écrit dès 1849. On l'a trouvé intéressant, sans plus.
+Cet été-là, au sud de la Tamise, il a commencé une enquête. Deux compagnies y vendent l'eau, parfois dans la même rue. L'une la puise en amont des égouts, l'autre en aval. Il va de maison en maison. Chez les clients de la seconde, on meurt huit fois plus. Il est au milieu de ce travail quand l'épidémie éclate à cinq minutes de chez lui.
+#La pompe
+Au centre de Soho, dans Broad Street, il y a une pompe. L'eau en est fraîche, un peu pétillante ; on vient la chercher de loin. Snow en regarde un échantillon au microscope. Il ne voit presque rien.
+Il se procure la liste des morts. Presque tous habitaient à côté. Restent dix cas qui n'ont rien à faire là. Il va voir les familles. Cinq envoyaient toujours chercher de l'eau à Broad Street, parce qu'elle avait meilleur goût. Trois étaient des enfants qui passaient devant pour aller à l'école.
+Puis il s'intéresse aux vivants. À l'hospice, juste derrière, il y a cinq cent trente-cinq pauvres et presque pas de morts : l'hospice a son propre puits. À la brasserie, soixante-dix ouvriers, aucun malade. Le patron pense qu'ils n'ont jamais bu d'eau. On leur donne de la bière.
+Il reste une veuve, à Hampstead, à des kilomètres. Elle est morte le 2 septembre, et sa nièce le lendemain. Son fils explique qu'elle avait habité le quartier. L'eau de la pompe lui manquait. Une charrette lui en apportait une grande bouteille tous les jours.
+#La poignée
+Le soir du 7 septembre, Snow se présente devant le conseil de la paroisse. Il demande qu'on enlève la poignée de la pompe. Ces messieurs ne croient pas un mot de sa théorie. Mais ils n'ont plus rien à essayer. Le lendemain matin, on la dévisse.
+L'épidémie s'arrête en quelques jours. Six cent seize personnes sont mortes.
+Il dessine ensuite une carte. À chaque adresse, autant de petits traits noirs que de morts. Ils s'empilent autour de la pompe.
+#Le vicaire
+Un jeune prêtre du quartier, Henry Whitehead, a enterré ses paroissiens par dizaines. Il est sûr que Snow se trompe. Il a vu des gens boire cette eau et guérir ; lui-même en a pris un verre, avec du cognac. Il décide de le prouver.
+Pendant des mois, il retourne voir les familles, quatre fois, cinq fois s'il le faut. Et plus il interroge, plus les chiffres donnent raison à Snow. Parmi ceux qui buvaient à la pompe, trois sur cinq sont tombés malades. Parmi les autres, un sur dix.
+Il manque le début. Whitehead relit les registres et s'arrête sur une ligne : au numéro 40 de Broad Street, un bébé de cinq mois, mort le 2 septembre après quatre jours de diarrhée. Il était donc malade avant tout le monde. Il court chez la mère. Sarah Lewis avait lavé les langes et vidé les seaux dans la fosse, devant la maison.
+On ouvre la rue. Les briques de la fosse sont pourries. Le puits est à moins d'un mètre.
+La commission officielle, malgré tout, maintient que c'était l'air. On remet la poignée.
+>>FIN
+=== sc03
+[all]
+Le 1er novembre 1930, au milieu du Groenland, Alfred Wegener fête ses cinquante ans dans un trou creusé dans la glace. Il y fait cinq degrés sous zéro. On trouve qu'il y fait bon : dehors, il en fait moins cinquante. Ils sont cinq, et il n'y a de vivres que pour trois. Il mange une pomme.
+Le matin même, il est reparti vers la côte, à quatre cents kilomètres.
+Il laisse derrière lui une idée dont tous les géologues se moquent depuis quinze ans.
+#La carte
+Il n'est pas géologue. Il a une thèse d'astronomie et travaille sur la météo. Avec son frère, il a battu le record du monde de vol en ballon, cinquante-deux heures. En décembre 1910, il feuillette l'atlas neuf d'un ami. Il écrit à sa fiancée : est-ce que la côte de l'Amérique du Sud ne s'emboîte pas exactement dans celle de l'Afrique, comme si elles avaient été unies autrefois ? Il faut que je suive cette idée.
+D'autres l'avaient remarqué. Lui va voir ce qu'il y a sur les bords.
+Il découvre qu'on a trouvé les os d'un même petit reptile d'eau douce, le mésosaure, au Brésil et en Afrique, et nulle part ailleurs. Que des montagnes s'arrêtent net sur la côte de l'Amérique et reprennent en face. Qu'il y a du charbon, donc des forêts, au Spitzberg, et des traces de glaciers en Afrique du Sud. Quand on déchire un journal, dit-il, et que les lignes se rejoignent d'un morceau à l'autre, c'est que les morceaux allaient ensemble.
+#Une idée de météorologue
+Le 6 janvier 1912, à Francfort, il expose que les continents se déplacent. On l'écoute avec gêne. À l'époque, on explique tout par des ponts de terre qui auraient relié les continents et se seraient ensuite effondrés dans la mer.
+La guerre l'envoie en Belgique, où il est blessé deux fois. Il en profite pour écrire. La Genèse des continents et des océans paraît en 1915, puis encore trois fois, augmentée. Il donne un nom au continent unique d'autrefois. Ce sera, plus tard, la Pangée.
+On lui demande ce qui les pousse. Il propose la rotation de la Terre, l'attraction de la Lune. Un physicien fait le calcul : il faudrait une force un million de fois plus grande, et elle arrêterait la planète en un an. En 1926, à New York, un congrès se réunit pour l'écraser. Il est dans la salle, il fume sa pipe et ne répond pas. L'un des orateurs prévient ses collègues : si l'on croit cet homme, il faut oublier tout ce qu'on a appris depuis soixante-dix ans et recommencer.
+Son beau-père, un climatologue illustre, lui avait conseillé de s'en tenir à la météo.
+#Station au centre
+Il ne cède pas. Il aime le Groenland, où il est allé deux fois dans sa jeunesse. S'il pouvait y mesurer que l'île s'éloigne de l'Europe, il aurait gagné.
+En avril 1930, il débarque avec vingt hommes. Il veut installer une station au milieu de la calotte et y passer un hiver entier, pour comprendre d'où vient le temps qu'il fait. La glace bloque le bateau pendant six semaines. Ils ont apporté des traîneaux à hélice, tout neufs ; ils s'enlisent dans la neige fraîche. À la fin de l'été, au centre, deux hommes, Georgi et Sorge, attendent leur cabane, leur pétrole et leurs vivres. Ils font passer un message : si rien n'arrive avant le 20 octobre, ils rentreront à pied.
+Ils mourraient en route. Wegener part lui-même, le 21 septembre, avec quinze traîneaux, un météorologue, Fritz Loewe, et treize Groenlandais.
+#Quarante jours
+La neige est profonde, le froid tombe à moins cinquante. Les Groenlandais s'en vont les uns après les autres ; il ne les retient pas. Il ne reste bientôt que Loewe et un jeune chasseur, Rasmus Villumsen. Ils abandonnent les caisses en chemin. Le 30 octobre, au bout de quarante jours, ils atteignent la station. Ils n'apportent rien.
+Georgi et Sorge ont renoncé à partir. Ils se sont creusé une caverne et comptent tenir avec ce qu'ils ont. Loewe a les pieds gelés. On lui coupera neuf orteils, avec un canif et une pince.
+Wegener, lui, est en pleine forme, ravi, il prend des notes toute la journée. Mais il ne peut pas rester : on manquerait de nourriture. Le 1er novembre, il se fait photographier avec Rasmus, qui a vingt-trois ans. On voit deux hommes en fourrure, l'air calme. Ils ont dix-sept chiens et partent dans la nuit polaire.
+#Les skis
+La côte pense qu'il est resté au centre. Le centre pense qu'il est rentré. On ne comprend qu'en avril.
+Le 12 mai 1931, à mi-chemin, on aperçoit une paire de skis plantés dans la neige. En dessous, il y a des peaux de renne, puis deux sacs de couchage cousus l'un à l'autre. Le visage de Wegener est paisible. Il n'est pas mort de froid ; son cœur a dû lâcher, sous la tente, après une étape trop dure. Rasmus l'a enseveli avec soin et a marqué l'endroit. Puis il a pris le journal de son chef et continué tout seul.
+On a cherché Rasmus Villumsen pendant des semaines. On n'a jamais retrouvé ni lui, ni les chiens, ni le journal.
+>>FIN
+=== sc05
+[all]
+Un vendredi de janvier 1953, à Londres, un jeune Américain passe la tête dans le laboratoire de Rosalind Franklin sans qu'elle l'ait entendu frapper. James Watson a vingt-quatre ans. Il vient lui parler de l'ADN. Elle lui répond qu'il se trompe. Le ton monte. Elle contourne la table, et il recule ; il écrira qu'il a cru qu'elle allait le frapper.
+Dans le couloir, il tombe sur un collègue de Franklin, Maurice Wilkins, qui ne s'entend pas avec elle. Wilkins le console. Il ouvre un tiroir et lui montre une photographie.
+Watson écrira que sa mâchoire est tombée et que son pouls s'est emballé.
+Elle n'en a rien su.
+#Le malentendu
+Rosalind Franklin a trente-deux ans. Elle a passé quatre ans à Paris à étudier le charbon avec des rayons X, et ç'a été la meilleure période de sa vie. On discutait fort, on déjeunait ensemble, on allait en montagne. En janvier 1951, elle arrive au King's College. Le directeur lui a écrit que le travail sur l'ADN lui revient, à elle et à un étudiant, Raymond Gosling.
+Il a oublié de prévenir Wilkins, qui travaillait sur le sujet et se trouvait en vacances. À son retour, il croit qu'on lui a donné une assistante. Elle croit qu'il se mêle de ce qui ne le regarde pas. Ils ne se parleront bientôt presque plus. Le salon où les professeurs prennent leur café est réservé aux hommes.
+#Cinquante et un
+Elle étire des fibres d'ADN plus fines qu'un cheveu, règle l'humidité goutte à goutte et découvre que la molécule a deux formes, l'une sèche, l'autre humide. Wilkins voudrait partager. On partage : elle garde la forme sèche, il prend l'autre.
+Au début de mai 1952, elle et Gosling posent une fibre humide devant le faisceau. Il faut plus de soixante heures. Sur la plaque, il y a une croix, nette, faite de taches noires. Une croix pareille, c'est la signature d'une hélice. Elle inscrit le numéro 51 et range le cliché. Elle a promis de s'occuper d'abord de l'autre forme, et n'aime pas conclure avant d'avoir calculé.
+#Le modèle à trois brins
+À Cambridge, James Watson et Francis Crick n'ont pas fait une seule expérience sur l'ADN. Ils construisent des maquettes. En 1951, Watson est venu écouter Franklin exposer ses résultats et n'a pas pris de notes. Une semaine plus tard, ils l'ont invitée à voir leur modèle : trois brins, les phosphates au centre. Elle l'a regardé quelques minutes. Il aurait fallu dix fois plus d'eau. Leur patron, vexé, leur a interdit de continuer.
+Mais en janvier 1953, on apprend qu'un géant américain, Linus Pauling, s'apprête à publier le sien. Il est faux, lui aussi. On leur rend la permission.
+Watson a vu la photo 51. Quelques semaines après, on leur passe un rapport destiné à un comité, où figurent les mesures de Franklin. Personne ne lui a demandé son avis. Crick y lit une phrase sur la symétrie du cristal et comprend ce qu'elle n'a pas encore vu : les deux brins vont en sens inverse.
+Le 28 février, tout s'emboîte. Au pub, à l'heure du déjeuner, Crick annonce qu'ils ont trouvé le secret de la vie.
+#Un brouillon du 17 mars
+Que savait-elle ? On a relu ses cahiers. Le 24 février, elle avait établi que les deux formes étaient des hélices à deux brins. Un brouillon d'article est daté du 17 mars. Il lui manquait l'appariement des bases. Elle avait deux pas à faire.
+Quand elle a vu leur modèle, elle a dit qu'il était beau. Elle ne s'est pas sentie volée : elle ignorait d'où venaient leurs chiffres. Le 25 avril 1953, Nature publie trois articles à la suite. Celui de Watson et Crick, puis celui de Wilkins, puis le sien, qui a l'air d'une confirmation. Une phrase, à la fin du premier, reconnaît qu'ils ont été « stimulés » par la connaissance générale de ses résultats inédits.
+Elle avait déjà quitté le King's College. On lui avait demandé de ne plus penser à l'ADN.
+#Les virus
+Elle s'installe dans une maison délabrée, avec un parapluie au-dessus de son bureau les jours de pluie. Elle étudie le virus du tabac, puis celui de la polio. Elle dirige une petite équipe ; elle est heureuse. Elle devient l'amie de Crick et de sa femme.
+En 1956, en voyage aux États-Unis, elle remarque que ses jupes ne ferment plus. C'est un cancer des ovaires. Elle avait passé des années sans trop se protéger des rayons. Entre trois opérations, elle publie plus de dix articles. Elle fait sa convalescence chez les Crick et ne leur dit pas de quoi elle souffre.
+Elle meurt le 16 avril 1958, à trente-sept ans. Le lendemain, à Bruxelles, l'Exposition universelle ouvrait ses portes. On pouvait y voir son modèle de virus, haut d'un mètre cinquante.
+>>FIN
+=== sc08
+[all]
+Le 29 janvier 1951, à Baltimore, une femme de trente ans dit à la réception de l'hôpital Johns Hopkins qu'elle a un nœud dans le ventre. Elle s'appelle Henrietta Lacks. Elle a cinq enfants ; le dernier a quatre mois. Elle vient dans cet hôpital parce qu'il est l'un des rares à soigner les Noirs, dans des salles à part.
+Le médecin trouve une tumeur au col de l'utérus, violette, brillante, de la taille d'une pièce de monnaie. Quelques jours plus tard, on l'endort pour y coudre du radium. Avant de commencer, le chirurgien prélève deux petits morceaux de chair, l'un sain, l'autre malade. On ne le lui a pas dit. À l'époque, on ne le demandait pas.
+#Dans un tube
+Les morceaux partent chez George Gey, un biologiste qui essaie depuis trente ans de faire vivre des cellules humaines hors du corps. Elles meurent toujours. Son assistante, Mary Kubicek, finit son sandwich avant de s'en occuper : à quoi bon se presser ? Elle les pose dans du plasma de poulet et écrit sur le tube les deux premières lettres du prénom et du nom. HeLa.
+Les cellules saines meurent. Les autres doublent chaque jour. Il faut leur donner plus de place, puis encore plus. Gey n'a jamais vu cela. Il en envoie à qui en demande, dans sa poche, par avion, gratuitement.
+Au printemps, à la télévision, il montre un flacon. Il ne dit pas le nom de la femme.
+#Les ongles rouges
+Henrietta a repris le ménage et la cuisine. Elle n'a prévenu que deux cousines. En août, elle a si mal qu'elle demande à rester à l'hôpital. Les tumeurs sont partout. Son mari amène les enfants sur la pelouse, sous sa fenêtre ; elle se lève pour les regarder jouer. Elle demande à sa famille de veiller sur Deborah, qui n'a pas deux ans.
+Elle meurt le 4 octobre 1951. À la morgue, Mary Kubicek vient aider à prélever d'autres tissus. Elle n'ose pas regarder le visage. Elle baisse les yeux et voit les pieds. Le vernis des ongles, rouge vif, est écaillé. Elle a raconté que c'est à cet instant qu'elle s'est dit : ces cellules viennent d'une femme vivante. Elle l'imagine assise au bord du lit, en train de se peindre les orteils.
+On l'enterre en Virginie, près de la plantation où avaient vécu ses ancêtres, sans pierre.
+#Partout
+En 1952, on s'en sert pour tester le vaccin contre la polio. Une usine en produit des milliards par semaine. On les envoie dans l'espace, on les expose à des bombes atomiques, on leur donne la tuberculose. On s'en sert pour compter les chromosomes, étudier le cancer, le sida, les virus. Des sociétés les vendent, quelques dizaines de dollars le tube. Elles sont si vigoureuses qu'elles envahissent les autres cultures, portées par une poussière ou un gant mal lavé : pendant des années, des laboratoires ont cru étudier du foie ou du sein, et étudiaient Henrietta.
+Un médecin, dans les années 1950, en a injecté à des détenus et à des malades, pour voir si le cancer prenait. Il ne les avait pas tous prévenus.
+Dans les livres, on dit qu'elles viennent d'une certaine Helen Lane.
+#Le coup de téléphone
+En 1973, la belle-fille de Henrietta déjeune chez une amie. Le mari de l'amie travaille dans un laboratoire. Lacks ? dit-il. C'est drôle. J'utilise tous les jours des cellules d'une femme qui s'appelait comme cela. Elle est morte à Hopkins, d'un cancer.
+Elle court prévenir son mari. Une partie de sa mère est vivante.
+Peu après, des chercheurs appellent la famille. Ils voudraient du sang. Pour démêler les cultures contaminées, ils ont besoin de comparer. On l'explique mal. Le mari, qui a quitté l'école à neuf ans, comprend qu'on tient sa femme enfermée dans un laboratoire et qu'on va vérifier si ses enfants ont le cancer. Deborah attend pendant des années le résultat d'un examen qui n'existe pas. Elle va bientôt avoir l'âge de sa mère. Elle ne dort plus. Elle se demande si cela lui fait mal, quand on envoie ses cellules sur la Lune.
+Les fils, eux, comptent. On vend leur mère, et ils n'ont pas de quoi se payer une assurance maladie.
+#Rebecca
+À seize ans, dans un cours de biologie, une élève blanche, Rebecca Skloot, avait demandé qui était cette femme dont le professeur venait d'écrire le nom au tableau. Il avait répondu qu'elle était noire, et qu'on n'en savait pas plus.
+Elle a mis dix ans à écrire le livre. Pendant la première année, Deborah lui raccrochait au nez. Puis elles sont parties ensemble, en voiture, chercher les dossiers. Elles ont trouvé une photo d'Elsie, la fille aînée, internée toute petite dans un asile et morte à quinze ans. Personne ne l'avait jamais montrée à Deborah.
+Le livre est sorti en 2010. Trois ans plus tard, des chercheurs allemands ont mis en ligne le génome complet des cellules, sans rien demander. C'était légal. Cette fois, la famille a protesté, et on l'a reçue. Deux de ses membres siègent aujourd'hui au comité qui décide qui peut le lire.
+>>FIN
+=== sc10
+[all]
+En 1985, à Budapest, une jeune femme découd le ventre d'un ours en peluche. Elle y glisse neuf cents livres sterling, tout ce qu'elle possède, le prix d'une voiture vendue au noir. La Hongrie n'autorise à sortir que cent dollars. Elle recoud l'ours et le donne à sa fille, qui a deux ans. Puis la famille prend l'avion pour Philadelphie, un aller simple.
+Katalin Karikó est biochimiste. Son laboratoire vient de la renvoyer, faute de crédits. En Amérique, quelqu'un veut bien d'elle. Elle travaille sur une molécule dont personne n'attend rien.
+#Le messager
+Dans chaque cellule, l'ADN garde les plans. L'ARN messager en porte une copie jusqu'à l'atelier, où l'on fabrique les protéines, puis disparaît. Karikó pense qu'on pourrait écrire soi-même le message. On demanderait au corps de fabriquer son propre médicament.
+On lui oppose deux choses. L'ARN se détruit si on le regarde de travers : il y a des enzymes pour cela sur la peau, dans l'air, partout. Et quand on en injecte à une souris, elle tombe malade.
+À l'université de Pennsylvanie, elle demande des bourses. Elle en demande chaque mois. Non. Non. Non.
+#1995
+Au bout de six ans, on la convoque. Elle n'apporte pas d'argent ; elle peut partir, ou rester avec un titre inférieur et un salaire plus bas. La même semaine, on lui annonce qu'elle a peut-être un cancer. Son mari est bloqué en Hongrie par un problème de visa.
+Elle se dit qu'elle n'est pas assez intelligente. Puis qu'il suffit de faire de meilleures expériences. Elle reste.
+Pendant des années, elle s'installe chez des chercheurs qui veulent bien d'elle. Elle est au laboratoire à six heures du matin, le week-end aussi, parfois elle dort sous son bureau. Son mari a calculé ce que cela lui rapportait : un dollar de l'heure.
+#La photocopieuse
+En 1997, elle attend son tour devant la photocopieuse. Elle a l'habitude d'être la seule à copier autant d'articles. Un nouveau venu lui fait concurrence. Il est immunologiste, il ne parle presque pas, il s'appelle Drew Weissman. Il cherche un vaccin contre le sida.
+Elle lui dit qu'elle sait fabriquer n'importe quel ARN messager. Il lui dit d'essayer.
+Il constate la même chose que tout le monde : les cellules le prennent pour un virus et s'enflamment. Pourtant, nos corps en sont pleins et ne réagissent pas. Il doit y avoir une différence. Ils mettent des années à la trouver. L'ARN naturel porte de petites retouches chimiques. Ils changent une seule lettre, l'uridine, pour une version à peine modifiée. Les cellules ne s'enflamment plus. Elles se mettent à travailler.
+En 2005, une grande revue leur répond que c'est un progrès mineur. Une autre accepte l'article. Karikó prévient Weissman : demain, le téléphone n'arrêtera pas de sonner. Il ne sonne pas une seule fois.
+#Mayence
+L'université vend le brevet pour trois cent mille dollars. En 2013, Karikó rentre un jour et trouve ses affaires dans le couloir. On a besoin de la place. Elle dit à celui qui la remplace qu'un jour, il y aura un musée dans cette pièce.
+Elle a cinquante-huit ans. Elle accepte un poste en Allemagne, à Mayence, dans une petite entreprise qui n'a jamais vendu un médicament et n'a même pas de site Internet. On se moque d'elle. L'entreprise s'appelle BioNTech.
+Son mari et sa fille restent aux États-Unis. Pendant neuf ans, elle fera l'aller et retour.
+#Un sachet de cacahuètes
+En janvier 2020, un chercheur chinois publie le code génétique d'un nouveau virus. BioNTech conçoit un vaccin en quelques heures. C'est un message, avec la lettre modifiée.
+Le 8 novembre, un dimanche soir, Karikó est chez elle. On l'appelle : l'essai a été dépouillé, le vaccin marche, à plus de quatre-vingt-dix pour cent. Elle se tourne vers son mari. Elle va fêter cela. Elle ouvre un sachet de cacahuètes au chocolat et le mange toute seule.
+Le 18 décembre, elle se fait vacciner avec Weissman, dans les murs de l'université qui l'avait rétrogradée. En sortant, des soignants qui faisaient la queue l'applaudissent. Elle se met à pleurer.
+>>FIN
+=== sc12
+[all]
+Un matin de décembre 1938, dans une forêt enneigée de Suède, une femme de soixante ans marche à côté de son neveu, qui est à skis. Elle le suit sans peine. Elle a une lettre dans la poche.
+La lettre vient de Berlin. Son vieil ami Otto Hahn a bombardé de l'uranium et trouvé du baryum, un élément deux fois plus léger. C'est impossible. Un noyau perd des éclats, il ne se casse pas en deux. Hahn est un grand chimiste ; il n'a pas pu se tromper. Il lui demande si elle voit une explication.
+Lise Meitner s'assoit sur un tronc d'arbre et sort un bout de papier.
+#La menuiserie
+À Vienne, les filles quittaient l'école à quatorze ans. Elle avait attendu qu'on change la loi, rattrapé huit ans de cours en deux ans, et était devenue la deuxième femme docteur en physique de l'université. En 1907, elle va écouter Max Planck à Berlin. Elle pense y rester quelques mois.
+Un chimiste de son âge, gai, qui sifflote du Beethoven, cherche quelqu'un pour étudier la radioactivité avec lui. L'institut où il travaille est interdit aux femmes. On l'autorise à s'installer au sous-sol, dans une ancienne menuiserie, à condition qu'elle ne monte jamais. Pour les toilettes, elle va au restaurant d'en face. Dans la rue, des collègues saluent bien fort : « Bonjour, monsieur Hahn. »
+Ils vont travailler ensemble trente ans. Lui trouve les éléments, elle explique ce qu'ils font. Ils ne se tutoieront qu'au bout de seize ans. Elle devient professeur, dirige son propre laboratoire. Einstein l'appelle notre Marie Curie.
+#Dix marks
+Elle est née juive, et baptisée protestante. En 1933, on lui retire le droit d'enseigner. Elle reste : elle est autrichienne, et elle est au milieu d'une expérience. Depuis 1934, avec Hahn et un jeune chimiste, Fritz Strassmann, elle bombarde l'uranium de neutrons. On obtient des choses incompréhensibles.
+En mars 1938, Hitler annexe l'Autriche. Du jour au lendemain, elle est allemande, et juive. Un collègue nazi fait remarquer qu'elle met l'institut en danger. Hahn prend peur et lui demande de ne plus venir. On lui refuse un passeport : il ne faut pas que des savants juifs voyagent et parlent.
+Le 12 juillet, elle travaille jusqu'à huit heures du soir, corrige l'article d'un étudiant et met quelques vêtements d'été dans deux petites valises. Hahn lui donne une bague de sa mère, un diamant, au cas où il faudrait acheter quelqu'un. Un ami néerlandais, Dirk Coster, l'attend dans le train et a prévenu les gardes, de l'autre côté. À la frontière, une patrouille prend son passeport autrichien, périmé. Elle attend dix minutes. On le lui rend sans un mot.
+Elle a cinquante-neuf ans et dix marks dans son porte-monnaie.
+#Le baryum
+À Stockholm, on lui prête une pièce, sans clé, sans assistant. Elle écrit à Hahn presque tous les jours. En novembre, ils se retrouvent à Copenhague, en secret. Elle lui dit de recommencer ses mesures, que quelque chose ne va pas. Hahn et Strassmann recommencent. C'est du baryum.
+Il lui écrit le 19 décembre, tard dans la nuit, avant même de prévenir les physiciens de son institut.
+Sur le tronc d'arbre, son neveu, Otto Frisch, pense à une image de Niels Bohr : un noyau n'est pas un caillou, c'est une goutte. Une grosse goutte tremble. Si on la touche, elle peut s'étirer, se pincer au milieu et se diviser. Meitner fait le calcul. Les deux moitiés se repoussent avec une énergie énorme. D'où vient-elle ? Elle se rappelle une conférence d'Einstein, trente ans plus tôt. Les deux morceaux pèsent un peu moins que le tout. Un cinquième de la masse d'un proton a disparu. Elle multiplie par le carré de la vitesse de la lumière. Les deux chiffres tombent juste.
+Frisch rentre à Copenhague. Bohr se frappe le front : quels idiots nous avons été. Frisch demande à un biologiste comment on appelle une cellule qui se divise. Fission.
+#La chimie seule
+Hahn a déjà publié. Il ne mentionne pas Meitner. En 1938, il ne pouvait pas : écrire qu'il travaillait avec une Juive en fuite l'aurait perdu. Elle le comprend. Mais, avec les années, il s'y habitue. La découverte, dit-il, relève uniquement de la chimie. La physique n'a fait que la retarder.
+En novembre 1945, on lui attribue le prix Nobel de chimie, à lui seul. Il est alors prisonnier dans un manoir anglais, et l'apprend par le journal. L'année suivante, elle va l'accueillir à la gare de Stockholm. Dans les interviews, il ne parle pas d'elle. Il lui donne une partie de l'argent. Elle l'envoie à un comité de savants pour la paix.
+Elle lui avait écrit, à la fin de la guerre, une lettre qu'il n'a jamais reçue. Vous avez tous travaillé pour l'Allemagne nazie, disait-elle. Vous n'avez même pas essayé de résister. Elle ajoutait qu'elle-même aurait dû partir dès 1933.
+>>FIN
+=== sc13
+[all]
+Le 22 avril 1915, à cinq heures de l'après-midi, près d'Ypres, en Belgique, le vent tourne enfin. Un homme au crâne rasé, une cicatrice au visage, un pince-nez, regarde la ligne française. Il attend ce moment depuis des semaines. Il n'est pas soldat. C'est un chimiste, Fritz Haber.
+On ouvre près de six mille bouteilles d'acier. Un nuage vert jaune, haut comme un homme, avance sur l'herbe. Les oiseaux tombent. Dans les tranchées d'en face, des Algériens et des Bretons le regardent venir.
+La moitié de l'humanité, aujourd'hui, mange grâce à cet homme.
+#Du pain avec de l'air
+À la fin du XIXe siècle, on sait la famine inévitable. Les plantes ont besoin d'azote, et les sols s'épuisent. On rapporte du Chili des bateaux entiers de fiente et de salpêtre ; dans trente ans, il n'y en aura plus. Or l'azote est partout. Il forme les quatre cinquièmes de l'air. Mais ses atomes sont si solidement liés deux à deux que rien ne les sépare, sauf la foudre.
+Haber vient d'une famille juive de Breslau. Il s'est fait baptiser à vingt-quatre ans, pour être un Allemand comme les autres. En juillet 1909, à Karlsruhe, il invite deux ingénieurs de la firme BASF. Dans un tube d'acier, à deux cents fois la pression de l'atmosphère et plus de cinq cents degrés, il fait passer de l'air et de l'hydrogène sur un métal rare. Un boulon casse ; l'un des visiteurs s'en va. L'autre reste et voit des gouttes tomber, une par une. De l'ammoniac. On peut en faire de l'engrais.
+Carl Bosch, un ingénieur de BASF, met quatre ans à transformer le tube en usine. Haber devient riche et célèbre. On crée pour lui un institut à Berlin. L'empereur vient l'inaugurer.
+#Clara
+Sa femme s'appelle Clara Immerwahr. Elle est la première à avoir obtenu un doctorat de chimie à l'université de Breslau. Depuis leur mariage, elle tient la maison et relit ses articles. À un ancien professeur, elle a écrit que ce que Fritz avait gagné pendant ces huit années, elle l'avait perdu, et davantage encore.
+En 1914, il se porte volontaire. L'ammoniac sert aussi à fabriquer des explosifs ; sans lui, l'Allemagne aurait manqué de munitions au bout de quelques mois. Puis il propose de vider les tranchées ennemies avec un gaz. Les conventions l'interdisent. Il fait valoir qu'elles parlent d'obus, pas de bouteilles. Des officiers trouvent le procédé déshonorant. Il recrute une équipe de jeunes savants ; trois d'entre eux auront le prix Nobel.
+#Ypres
+Le chlore brûle les poumons, qui se remplissent d'eau. On se noie debout. Ceux qui courent courent avec le nuage. Une brèche de six kilomètres s'ouvre dans le front. L'état-major allemand, qui n'y croyait pas, n'a pas prévu assez de réserves pour en profiter. On discute encore du nombre des morts, plus de mille sans doute.
+Haber est furieux de l'occasion manquée. L'empereur le nomme capitaine. Il en pleure de joie.
+Le soir du 1er mai, il reçoit quelques amis dans sa villa de Berlin, pour fêter son grade. Dans la nuit, Clara met fin à ses jours, dans le jardin. Leur fils, Hermann, a douze ans. C'est lui qui la trouve. On n'a pas conservé de lettre d'adieu. Des voisins ont dit qu'ils s'étaient disputés à propos des gaz.
+Le lendemain, comme prévu, Haber part pour le front de l'Est.
+#Stockholm
+À la fin de 1918, son nom figure sur des listes de criminels de guerre. Il se laisse pousser la barbe et passe en Suisse. Au même moment, l'Académie suédoise lui décerne le prix Nobel de chimie, pour le pain. Des lauréats français et anglais refusent de s'y rendre.
+Il ne regrette rien. Mourir par le gaz ou par un éclat d'obus, dit-il, c'est toujours mourir. Il essaie, pendant des années, de rembourser les dettes de l'Allemagne en tirant de l'or de l'eau de mer. Il a mal lu les analyses : il y en a mille fois moins que prévu.
+Son institut met au point des insecticides pour protéger les récoltes. L'un d'eux, à base d'acide cyanhydrique, s'appelle le Zyklon.
+#Le Juif Haber
+En avril 1933, le nouveau régime ordonne aux instituts de renvoyer leurs employés juifs. Haber pourrait garder sa place : il a fait la guerre. On lui demande de choisir parmi les siens. Il répond que, pendant quarante ans, il a recruté ses collaborateurs pour leur intelligence et leur caractère, et non d'après leur grand-mère. Il démissionne.
+Il n'a plus de pays. À Cambridge, on l'accueille quelques mois. Ernest Rutherford refuse de lui serrer la main. Il écrit à Einstein, avec qui il s'était tant disputé, qu'il n'a jamais été aussi juif. Il accepte de partir pour la Palestine. Son cœur lâche dans un hôtel de Bâle, le 29 janvier 1934.
+Il avait demandé qu'on transporte auprès de lui les cendres de Clara. Leur fils s'en est chargé.
+#Après
+Hermann avait émigré en Amérique. Il a mis fin à ses jours en 1946.
+Au cours de la guerre suivante, les nazis ont repris l'insecticide. Ils ont fait supprimer le produit qui lui donnait son odeur d'avertissement. Des parents de Fritz Haber sont morts dans les chambres à gaz.
+Ses usines tournent toujours. Près de la moitié de l'azote contenu dans un corps humain, dans le vôtre aussi, est passée par l'une d'elles.

@@ -1,0 +1,212 @@
+=== du21
+[all]
+Garry Kasparov a gagné, et il n'arrive pas à dormir. Il est tard, il est dans un hôtel de New York, au début du mois de mai 1997, et il pense à un coup que son adversaire a joué quelques heures plus tôt. Un coup sans aucun sens.
+Il est champion du monde d'échecs depuis douze ans. Il est brun, nerveux, il a un visage qui ne sait rien cacher, et ses rivaux racontent que c'est déjà une épreuve de rester assis devant lui. Ce soir, il a remporté la première partie d'un match qui en compte six.
+Son adversaire est enfermé dans une pièce voisine. C'est une armoire noire de plus d'une tonne, avec des ventilateurs. IBM l'a construite, et elle s'appelle Deep Blue. Devant Kasparov, il y a un ingénieur silencieux qui lit un écran, avance les pièces à sa place et note.
+Tout à la fin, alors que la partie était perdue, la machine a avancé une tour. Cela ne servait à rien. Un enfant ne l'aurait pas joué.
+Or une machine n'est pas un enfant, se dit-il. Elle ne se décourage pas, elle ne se trompe pas de case. Si elle a fait cela, c'est qu'elle avait vu ce qui arriverait autrement, dans vingt coups, dans trente coups. Elle a regardé si loin qu'elle a trouvé que tout était égal.
+Il ne savait pas que c'était possible. Il commence à avoir peur.
+#Trente-deux ordinateurs
+Douze ans plus tôt, dans une salle de Hambourg, on avait disposé des ordinateurs en rectangle. Il y en avait trente-deux. Kasparov marchait de l'un à l'autre, il regardait un instant, il jouait, il passait au suivant. Il les avait tous battus. Il avait trouvé cela normal. Aucune machine, disait-il en riant, ne le battrait jamais.
+La même année, à Pittsburgh, un étudiant taïwanais, Feng-hsiung Hsu, dessinait une puce qui ne saurait faire qu'une chose dans la vie, chercher des coups d'échecs. IBM l'a engagé avec ses amis. Ils ont présenté leur programme à Kasparov, qui l'a écrasé. Hsu est retourné à ses circuits.
+Ils reviennent en février 1996, à Philadelphie. Et dès la première partie, la machine gagne. Cela n'était jamais arrivé à un champion du monde. Ce soir-là, il sort marcher avec un ami. Il fait glacial. Ils marchent longtemps, et il pose une question qu'il ne s'était jamais posée.
+— Et si cette chose était invincible ?
+Il s'est repris. Il a découvert ce qu'elle ne comprenait pas, et il a fini par gagner le match assez facilement. IBM a demandé une revanche. Il a dit oui tout de suite, et il n'a pas posé assez de questions.
+#Le pion
+Pendant un an, les ingénieurs ont doublé sa vitesse. Elle examine maintenant deux cents millions de positions par seconde. Ils ont fait venir un grand maître qui joue contre elle toute la journée, et chaque fois qu'elle fait une bêtise, il appelle quelqu'un, et on la corrige.
+Quand un champion prépare un match, il étudie les dernières parties de l'autre. C'est la politesse du métier. Kasparov a demandé celles de la machine, et IBM a refusé de les lui donner. Il est donc arrivé à New York sans savoir à quoi il allait jouer. Il a gagné la première partie. Il a vu la tour avancer pour rien.
+Le lendemain, il lui tend un piège. Il connaît les machines, elles sont gourmandes. Si on leur offre un pion, elles le prennent, même quand il ne le faut pas. Il lui en offre un.
+L'ingénieur regarde son écran. Il attend. Une minute passe, puis cinq. Dans la salle, on commence à se pencher en avant. Au bout d'un quart d'heure, il tend la main.
+Elle n'a pas pris le pion.
+Elle a joué autre chose, un petit coup discret, presque rien, qui ferme une porte. Puis elle en a fermé une deuxième. Ce n'est pas le coup d'une calculatrice, c'est celui d'un très grand joueur, de quelqu'un qui aurait senti ce que Kasparov voulait et qui le lui refuserait calmement.
+Il se prend la tête dans les mains. À partir de ce moment, ceux qui l'observent voient qu'il ne se bat plus. Une heure plus tard, il abandonne et sort sans dire un mot.
+#Le trottoir
+Pendant la nuit, dans le monde entier, des amateurs rejouent la partie sur Internet. Au matin, ils ont trouvé quelque chose, et la nouvelle remonte jusqu'à l'équipe de Kasparov.
+On se regarde. Qui va le lui dire ? On décide d'attendre qu'il ait dormi. À midi, on marche vers le restaurant, dans la foule de New York, et l'un d'eux finit par se lancer. Hier, quand tu as abandonné, tu n'étais pas perdu. Il y avait un chemin. Tu pouvais faire match nul.
+Il s'arrête au milieu du trottoir, les deux mains sur les tempes. Il ne bouge plus.
+Dans toute sa carrière, il n'avait jamais abandonné une partie qu'il pouvait sauver. Il avait cru la machine sur parole. Il s'était dit que, si une chose pareille était possible, elle l'aurait vue.
+Alors il lui faut une explication, et il n'en trouve qu'une. On l'a aidée. Il y avait un homme, derrière la cloison, et c'est cet homme qui a joué le petit coup tranquille. Il exige les relevés de l'ordinateur. Devant les journalistes, il parle du but que Maradona avait marqué de la main, en 1986. IBM lui répond qu'il aura les relevés, mais plus tard.
+Il y a encore trois parties. Trois fois, il est mieux placé, et trois fois, cela lui échappe. Il ne regarde plus l'échiquier, dit un de ses amis. Il joue contre un fantôme.
+#Une heure
+Le 11 mai, ils sont à égalité. Il reste une partie.
+Kasparov choisit une ouverture qu'il ne joue jamais, pour dérouter l'autre. Il va trop vite, il inverse deux coups. Au septième, c'est une faute que l'on trouve dans tous les manuels, avec un point d'interrogation.
+La machine répond immédiatement. Elle sacrifie un cavalier et casse tout. C'était l'une des réponses que l'on avait entrées dans sa mémoire le matin même.
+Il regarde la position, il secoue la tête, il regarde l'homme en face, qui n'y est pour rien. Au bout d'une heure à peine, il se lève, il écarte les bras et s'en va. Le meilleur joueur du monde n'avait jamais perdu un match de sa vie.
+On l'a fait asseoir devant des centaines de journalistes. Il a dit qu'il avait honte. Puis il a essayé d'expliquer.
+— Je suis un être humain. Quand je vois quelque chose qui dépasse de loin ce que je peux comprendre, j'ai peur.
+Il voulait une revanche. IBM n'en avait plus besoin. Son action avait grimpé, on parlait d'elle sur toute la planète. L'entreprise a débranché Deep Blue et en a donné les morceaux à deux musées. Elle n'a jamais rejoué.
+#La tour
+Il a mis près de vingt ans à pouvoir rouvrir ces parties sans colère. Il les a reprises une à une, avec les logiciels d'aujourd'hui, bien plus forts que l'armoire noire. Il a découvert qu'elle n'avait pas si bien joué que cela, et lui non plus. Il a reconnu qu'on n'avait sans doute pas triché.
+Restait le premier soir. Cette tour avancée pour rien, qui l'avait tenu éveillé, et derrière laquelle il avait senti une intelligence immense.
+Un des ingénieurs, Murray Campbell, a fini par en parler. C'était un bogue. Le programme n'avait pas réussi à choisir, et dans ce cas-là, il était prévu qu'il joue n'importe quoi.
+Dans la nuit, ils avaient corrigé l'erreur. Ils ne savaient pas que, dans un hôtel de la même ville, un homme était en train de perdre à cause d'elle.
+=== cs05
+[all]
+Un gardien arrive en retard à son travail, à l'aéroport de Heathrow, le samedi 26 novembre 1983. Il n'est pas encore sept heures. Dans l'entrepôt de la société Brink's-Mat, les quatre autres sont déjà là. Tony Black s'excuse, il ne s'est pas réveillé. Il a une drôle de mine. Puis il dit qu'il redescend une minute.
+Quand la porte se rouvre, il n'est pas seul. Derrière lui, il y a six hommes en cagoule, avec des pistolets.
+— Par terre, ou vous êtes morts.
+On leur passe un sac de toile sur la tête. On leur attache les pieds. Le visage contre le sol, ils entendent marcher autour d'eux. Et l'un des gardiens entend une voix prononcer son prénom.
+Ces gens savent qui ils sont. Ils savent que, pour ouvrir la chambre forte, il faut deux hommes, parce que chacun ne connaît que la moitié du code. Ils savent lesquels. On les relève, on leur déboutonne le pantalon, et on verse dessus quelque chose de froid. Ils reconnaissent l'odeur, c'est de l'essence. Un briquet claque.
+Le premier donne ses chiffres. Le second ouvre la bouche, et rien ne vient. Il les compose tous les jours. Il est si terrifié qu'il ne les retrouve plus.
+#Les petites boîtes grises
+On leur avait parlé de trois millions en billets. Ils sont là, derrière l'acier, dans le dernier coffre, et le coffre ne s'ouvrira pas. Les hommes sont fous de rage. Il n'y a rien à faire.
+C'est alors que l'un d'eux remarque ce qui encombre le passage. Des petites boîtes grises, en carton, avec des sangles de métal, empilées par terre comme si quelqu'un les avait oubliées là. Il en ouvre une.
+C'est de l'or.
+Il y a soixante-seize boîtes, et dedans, six mille huit cents barres. Elles étaient arrivées la veille au soir, elles devaient repartir le matin même pour Hong Kong. Trois tonnes. Vingt-six millions de livres. C'est le plus grand vol qui ait jamais été commis dans ce pays, et ils sont venus avec une camionnette.
+Ils chargent pendant une heure et demie. Quand ils démarrent, l'arrière frotte presque la route.
+— Joyeux Noël, dit l'un d'eux en refermant la porte.
+Il n'y avait plus qu'un problème, et aucun des six n'en avait la solution. Ils étaient braqueurs. Ils savaient prendre. Personne ne leur avait jamais appris ce que l'on fait de trois tonnes d'or.
+#Le retardataire
+Aux policiers, tout paraissait très simple. Les voleurs connaissaient les prénoms, ils connaissaient les codes, et sur cinq gardiens, il y en avait un qui n'était pas là quand il aurait dû l'être. On a regardé la famille de Tony Black. Sa sœur vivait avec Brian Robinson, un homme que l'on surnommait le Colonel, et qui braquait des banques.
+Tony a tenu une dizaine de jours. Puis il a tout raconté.
+Robinson et son associé, Micky McAvoy, venaient de quitter leurs logements sociaux pour de grandes maisons à la campagne, payées comptant. Toute l'Angleterre a ri d'un détail, vrai ou inventé. McAvoy se serait acheté deux gros chiens de garde. Il les aurait appelés Brinks et Mat.
+Ils ont eu vingt-cinq ans chacun. On tenait les voleurs, et il ne restait plus un gramme d'or.
+Avant d'être arrêté, McAvoy l'avait confié à des amis. Et ces amis connaissaient quelqu'un.
+#Le four
+Kenneth Noye habitait une grande propriété, dans le Kent, derrière un portail électrique, avec un parc et trois rottweilers. Il avait commencé par vendre des journaux au coin d'une rue. Il connaissait des voyous, et il connaissait aussi des policiers. C'était un homme qui savait à qui s'adresser.
+Il faut effacer un lingot. Il porte un numéro, et surtout il est trop pur, n'importe quel bijoutier devinerait d'où il sort. On le portait donc, dans des coffres de voiture, jusque dans l'ouest de l'Angleterre, chez un négociant de Bath, John Palmer. Il avait installé un four au fond de son jardin. On y jetait l'or avec de vieilles pièces de cuivre, pour qu'il devienne un peu sale et qu'il ait l'air de provenir de bagues et de chaînes fondues. Puis on le vendait, avec une facture. Des bijoutiers l'achetaient. Des fiancés, sans le savoir, se le passaient au doigt.
+Des voisins de Palmer, un couple, voyaient une lueur, le soir, et sentaient la chaleur. Ils ont appelé la police. On les a remerciés, on leur a dit qu'on transmettrait.
+Dans une petite banque de Bristol, un homme venait retirer des sommes de plus en plus grosses. Il les emportait dans des sacs-poubelle. Il y en avait tant que l'agence a dû se faire livrer des billets de Londres.
+#La haie
+Le 26 janvier 1985, il gèle. Le soir, deux hommes vêtus de noir, une cagoule de laine sur la tête, passent par-dessus le mur de Kenneth Noye. Ce sont des policiers. Ils veulent observer la maison de plus près.
+John Fordham a quarante-cinq ans. C'est le meilleur de son service. Il est capable de rester couché dans un fossé pendant des jours, sans que personne le devine. Son collègue est à quelques mètres de lui.
+Un aboiement. Les chiens les ont sentis.
+Les trois rottweilers arrivent en courant. Le collègue recule vers le mur, comme on le leur a appris, et il attend. Dans l'oreillette, il entend une voix très basse.
+— Les chiens. Hostiles.
+Puis il ne l'entend plus.
+Dans la maison, Noye avait pris une torche et un couteau de cuisine, et il était sorti voir. Quand les renforts ont défoncé la grille, John Fordham était étendu sur l'herbe gelée. Il avait dix coups de couteau. Il est mort à l'hôpital.
+Je suis tombé, la nuit, dans mon jardin, sur un homme masqué, a expliqué Noye aux jurés. J'ai cru que j'allais mourir. Ils ont délibéré longtemps, et ils l'ont acquitté.
+Mais dans une rigole, à côté du garage, on avait trouvé un paquet enveloppé dans un torchon rouge et blanc. C'étaient onze barres d'or. Pour celles-là, il a pris quatorze ans. En entendant la sentence, il a souhaité aux jurés de mourir d'un cancer.
+Palmer, lui, a juré qu'il ne savait pas ce qu'il fondait. On l'a cru. En sortant du tribunal, il a envoyé un baiser aux enquêteurs. On l'appelait Goldfinger.
+#Ceux qui y ont touché
+L'or était devenu des maisons, des terrains au bord de la Tamise, des comptes en Suisse. McAvoy et Robinson, dans leurs cellules, apprenaient que l'on dépensait leur part. Quand ils sont sortis, il n'y avait plus de part.
+Et l'on s'est mis à mourir. Un homme à qui l'on avait confié de l'argent a été abattu dans un pub, un autre au bord de sa piscine, en Espagne, un autre devant chez lui. On a compté une vingtaine de morts autour de cet or, et l'on a commencé à parler de malédiction.
+Noye était sorti. En 1996, au bord d'une route, il s'est disputé avec un garçon de vingt et un ans, Stephen Cameron, à propos d'une manœuvre. Il avait un couteau. Cette fois, il n'y a pas eu d'homme masqué à invoquer.
+Palmer avait fait fortune en vendant à des retraités des appartements de vacances qui n'existaient pas. En juin 2015, on l'a trouvé mort dans son jardin. Il venait d'être opéré, et en voyant le sang, les policiers ont conclu que la cicatrice s'était rouverte. Il a fallu six jours pour que quelqu'un s'aperçoive qu'il avait reçu six balles.
+On n'a jamais retrouvé que les onze barres du torchon. Les policiers anglais ont une plaisanterie là-dessus, et ils la font sans beaucoup rire. Si vous avez acheté un bijou en or, chez nous, après 1983, vous en portez sans doute un peu.
+=== es01
+[all]
+Une femme demande un laissez-passer. Elle est assise très droite dans un bureau du boulevard Saint-Germain, à Paris, pendant l'été 1916, et l'homme qui la reçoit allume une cigarette au bout de la précédente. L'officier qu'elle aime est soigné à Vittel, tout près du front, dans une zone interdite aux civils. Elle voudrait aller le voir.
+Elle a quarante ans. Elle porte un chapeau magnifique. Autrefois, l'Europe entière payait pour la regarder danser.
+Le capitaine Georges Ladoux dirige le contre-espionnage. Voilà des mois qu'il la fait suivre. Ses hommes ont noté les couturiers, les hôtels, les amants, et ils n'ont rien trouvé d'autre. Il est pourtant persuadé qu'elle est une espionne allemande. Il ne le lui dit pas. Il lui sourit, il parle de choses et d'autres, puis il lui demande si elle n'aimerait pas rendre des services à la France.
+Elle réfléchit. Elle vient pour un laissez-passer, et on lui propose un métier.
+Elle s'appelle Margaretha Zelle. Personne ne l'appelle ainsi. On dit Mata Hari.
+#Un chapelier de Frise
+Elle était née aux Pays-Bas. Son père vendait des chapeaux et la traitait en princesse. Il lui avait offert une petite voiture tirée par des chèvres, et toute la ville se retournait. Puis il avait fait faillite, du jour au lendemain, et sa mère était morte.
+À dix-huit ans, elle avait lu dans le journal qu'un officier rentré des colonies cherchait une épouse. Elle lui avait envoyé sa photographie. Il avait vingt ans de plus qu'elle, il buvait, il la battait. Il l'avait emmenée à Java. Ils y avaient eu deux enfants, et un soir, le garçon et la fille s'étaient mis à vomir. On a dit qu'une servante les avait empoisonnés. Le petit était mort, il avait deux ans. La fille, Non, avait survécu. Quand ils s'étaient séparés, le mari l'avait gardée, et la mère ne la revoyait plus.
+Elle était arrivée à Paris en 1903 avec presque rien. On lui a demandé un jour pourquoi Paris.
+— Je croyais, a-t-elle répondu, que toutes les femmes qui quittaient leur mari allaient à Paris.
+À Java, elle avait regardé danser les femmes, le soir. Elle s'en est souvenue. Elle s'est inventé un nom, qui veut dire l'œil du jour en malais, le soleil. Elle s'est inventé une mère, danseuse sacrée dans un temple de l'Inde, morte en lui donnant la vie. Le 13 mars 1905, dans un musée plein de statues d'Asie, on avait éteint les lampes et allumé des bougies. Elle est apparue sous des voiles, et elle les a laissés tomber un à un. Le lendemain, tout le monde en parlait. Aucun de ceux qui étaient là n'avait jamais vu une danse de l'Inde.
+Cela avait duré une dizaine d'années. Puis d'autres étaient venues, plus jeunes, qui osaient davantage. Elle avait vécu de ses amants. Elle aimait surtout les officiers, et peu lui importait l'uniforme.
+#Vingt mille francs
+Au début de la guerre, elle était rentrée en Hollande. Un soir, un monsieur du consulat allemand était venu la voir. Il savait qu'elle allait souvent à Paris. Il lui offrait vingt mille francs pour rapporter ce qu'elle y entendrait. Il lui avait donné un numéro, H-21, et trois petits flacons d'encre invisible.
+Elle avait pris l'argent. À Berlin, on lui avait confisqué ses fourrures, et elle estimait que l'on était quitte. Sur le bateau, elle avait débouché les flacons et les avait vidés dans le canal.
+C'est ce qu'elle a raconté. Elle n'en a pas dit un mot au capitaine Ladoux, et lui, ce jour-là, a bien vu qu'elle ne lui disait pas tout.
+L'homme de Vittel s'appelait Vadim. C'était un capitaine russe de vingt et un ans, et les gaz lui avaient brûlé un œil. Peut-être deviendrait-il aveugle. Elle était allée le voir, elle s'était assise près de son lit. Pour la première fois, elle voulait n'être qu'à un seul homme. Il fallait pour cela beaucoup d'argent, une fois pour toutes, et elle ne connaissait qu'un moyen. Elle est retournée voir Ladoux, et elle lui a demandé un million.
+Il ne lui a rien donné. Il l'a laissée partir pour l'étranger. Il était curieux de voir ce qu'elle ferait.
+#Madrid
+Elle se retrouve à Madrid, sans argent, sans instructions, sans personne à qui écrire. Une autre serait rentrée. Elle cherche dans l'annuaire l'adresse de l'attaché militaire allemand et va sonner chez lui.
+Le major Kalle la reçoit. Il est galant. Entre deux confidences, il lui parle d'un sous-marin qui doit déposer des hommes sur la côte du Maroc. Elle rentre à son hôtel et court le raconter à un officier français. Elle est ravie. Elle a réussi toute seule. Quand elle arrive à Paris, en janvier, elle demande à voir Ladoux, pour qu'il la félicite et qu'il la paie. On lui répond qu'il est absent. Elle revient. Il est absent.
+Le major l'avait trouvée bien curieuse. Il avait envoyé à Berlin des messages au sujet de l'agent H-21, avec tant de précisions, le nom de sa bonne, sa banque, sa fille, que n'importe qui l'aurait reconnue. Pour les envoyer, il se servait d'un code que les Français savaient lire depuis longtemps. Bien des historiens pensent qu'il ne l'ignorait pas.
+Le 13 février 1917, au matin, on a frappé à la porte de sa chambre d'hôtel.
+#Saint-Lazare
+On l'a mise dans une cellule où il y avait des rats. Le capitaine Bouchardon, qui l'interrogeait, était un homme qui se rongeait les ongles et ne supportait pas les femmes de son espèce. Il l'a fait amener dix-sept fois. Dans l'intervalle, elle lui écrivait. Elle demandait qu'on lui rende son linge, elle demandait des nouvelles de Vadim. J'ai peur de devenir folle, écrivait-elle.
+Au mois de mai, elle a tout dit, le monsieur du consulat, les vingt mille francs, le numéro, l'encre.
+— Une courtisane, je l'admets. Une espionne, jamais.
+C'était la pire année de la guerre. Des régiments entiers refusaient de monter à l'assaut. On avait perdu des dizaines de milliers d'hommes pour quelques champs de boue, et on fusillait des mutins. Il aurait été bien commode que ce soit la faute d'une femme.
+Le procès a duré moins de deux jours, à huis clos. On lui a attribué la mort de cinquante mille soldats, et personne n'a pu en nommer un. Le tribunal avait écrit à Vadim. Il avait répondu que cette liaison n'avait pas compté pour lui.
+Les sept juges sont restés trois quarts d'heure dans la pièce voisine.
+— C'est impossible, répétait-elle quand on lui a lu la sentence. C'est impossible.
+#Les gants
+On ne lui a pas annoncé le jour. Dans la nuit du 14 au 15 octobre, la porte s'ouvre et des hommes entrent. Elle dormait. Elle s'assoit au bord du lit. L'une des religieuses qui la gardaient, sœur Léonide, s'est mise à pleurer, et c'est elle qui la console.
+— N'ayez pas peur, ma sœur. Je saurai mourir.
+Elle prend son temps. Elle met des bas, une robe gris perle, un grand chapeau. Elle boutonne ses gants, un bouton après l'autre. Elle écrit trois lettres, dont une pour Non, et les confie au directeur. Personne ne les a jamais envoyées.
+Il y a de la brume dans les fossés de Vincennes. Elle marche à côté de la sœur en lui tenant la main. On veut l'attacher au poteau, elle fait signe que ce n'est pas la peine. On lui tend le bandeau, elle le refuse. Elle regarde les douze soldats. Elle incline la tête vers la religieuse, puis vers son vieil avocat, qui l'avait aimée autrefois.
+Personne n'a réclamé le corps. On l'a donné à la faculté de médecine, pour les étudiants.
+Quatre jours après, le capitaine Ladoux était arrêté à son tour, soupçonné d'espionnage. On l'a acquitté. Quarante ans plus tard, l'un de ceux qui avaient requis contre elle a reconnu qu'il n'y avait pas dans ce dossier de quoi fouetter un chat.
+Et Non, à qui l'on n'avait pas remis la lettre, avait grandi. Elle voulait être institutrice, et elle avait obtenu un poste à Java, là où elle avait passé ses premières années. Elle est morte à vingt et un ans, peu avant de s'embarquer.
+=== ev23
+[all]
+Robert Smalls prend le grand chapeau de paille du capitaine, le pose sur sa tête et croise les bras. Un matelot éclate de rire. C'est tout à fait lui ! La même taille, la même façon de se tenir, le chapeau enfoncé sur les yeux. Les autres se retournent et rient aussi.
+Robert ne rit plus. Il enlève le chapeau très vite. Il leur demande de ne plus jamais faire cette plaisanterie devant personne.
+Il vient d'avoir une idée.
+C'est au printemps 1862, dans le port de Charleston, en Caroline du Sud, et c'est la guerre. Il a vingt-trois ans. Il tient la barre du Planter, un vapeur de l'armée du Sud, et il est esclave. Presque tout l'équipage l'est. Quand le temps est clair, au large, à une dizaine de kilomètres, on aperçoit les navires du Nord qui bloquent le port. Là-bas, ils seraient libres. Il les voit tous les jours, et tous les jours, il fait demi-tour.
+#Huit cents dollars
+Il était né dans une cabane, au fond du jardin de son maître. On l'aimait bien, dans cette maison, on lui permettait ce que l'on ne permettait pas aux autres, et c'est ce qui avait fait peur à sa mère. Un jour, elle l'a emmené regarder un homme attaché à un poteau, que l'on fouettait. Un autre jour, elle l'a emmené sur une place où l'on vendait des familles en morceaux. Elle voulait qu'il sache.
+À douze ans, on l'a loué à des patrons de Charleston. Il a travaillé sur les quais, puis sur les voiles, puis sur les bateaux. Il connaissait chaque courant, chaque banc de sable, mieux que ceux qui commandaient. Un Noir n'avait pas le droit de s'appeler pilote. On disait timonier.
+Il avait épousé Hannah, une femme de chambre d'hôtel. Ils avaient une petite fille et un bébé. Tous les trois appartenaient à un autre maître, qui pouvait les vendre quand il lui plairait. Robert était allé le voir et lui avait demandé son prix. L'homme en voulait huit cents dollars, pour elle et pour l'enfant. Robert avait mis de côté cent dollars. Il lui avait fallu des années.
+Il a parlé à Hannah de ce qu'il voulait faire. Elle a demandé ce qui arriverait si on les prenait.
+— On me fusillera, a-t-il répondu.
+Elle est restée longtemps sans rien dire. Puis elle a dit que c'était un risque, mais qu'eux et leurs petits devaient être libres. Elle partirait avec lui. Là où il mourrait, elle mourrait.
+#Trois heures du matin
+Le Planter a trois officiers blancs. Le règlement les oblige à dormir à bord, et ils n'aiment pas cela. Le 12 mai, on charge sur le pont quatre gros canons et des caisses de munitions, qu'il faudra livrer à un fort le lendemain matin. Le soir, les officiers descendent à terre retrouver leur famille. Ils recommandent à Robert que tout soit prêt à l'aube.
+Robert dit que tout sera prêt.
+Les hommes se réunissent en bas. Ils se sont mis d'accord depuis plusieurs jours. On ne se rendra pas. Si l'on est pris, on ouvrira les vannes, ou l'on fera sauter les munitions. Et s'il ne reste plus que cela, ils se prendront tous par la main et sauteront ensemble.
+À trois heures, Robert allume les chaudières. Il enfile la veste du capitaine, il met le chapeau de paille. Le bateau est amarré devant la maison du général qui commande la ville. Une sentinelle le voit partir. Elle a vu ce vapeur s'en aller avant le jour des dizaines de fois.
+Un peu plus loin, le long d'un autre quai, il ralentit. Des femmes et des enfants attendent dans l'ombre. On les fait monter sans un mot, on les fait descendre dans la cale. Hannah est là, avec les deux petits. On repart, lentement, comme tous les matins.
+Entre eux et la mer, il y a cinq forts.
+#Le balancement
+Devant chacun, il faut donner le bon signal au sifflet, sinon l'on tire. Robert les connaît tous. Il s'accoude à la fenêtre de la timonerie, le chapeau baissé, et il se balance d'un pied sur l'autre, exactement comme fait le capitaine. De la rive, dans l'obscurité, on ne voit que cela.
+Le premier fort répond. Le deuxième répond.
+Le dernier, c'est Fort Sumter. Il se dresse au milieu de l'eau, avec des murs hauts comme un immeuble. C'est là que la guerre a commencé. Le ciel pâlit. Les hommes supplient Robert de passer au large. Mais d'habitude, le Planter passe au pied des murailles, et s'il s'écarte, quelqu'un se demandera pourquoi. Il avance.
+Dans la timonerie, l'un des hommes s'est agenouillé. En bas, dans le noir, les femmes prient.
+Il tire sur la corde du sifflet. Deux coups longs, un coup bref.
+On attend.
+Là-haut, une sentinelle se penche. Elle leur crie d'envoyer ces maudits Yankees en enfer.
+— Entendu ! répond Robert.
+Et on les laisse passer.
+Il ne change pas d'allure. Il attend d'être hors de portée des canons. À cet endroit, le bateau tourne toujours à droite, vers l'autre fort. Il ne tourne pas. Il va tout droit, vers la mer, et il demande toute la vapeur. Derrière eux, sur le rempart, on commence à courir. C'est trop tard.
+#Le drap
+Il reste ceux d'en face.
+Il y a de la brume. Un navire du Nord, l'Onward, voit surgir un vapeur ennemi qui fonce sur lui. Le capitaine fait pointer ses canons. Sur le Planter, on se dépêche d'abaisser le drapeau du Sud et de hisser autre chose. Hannah avait pris un drap blanc à l'hôtel où elle travaillait. On l'accroche au mât. Mais il n'y a pas de vent, il pend, et il fait encore sombre.
+À bord de l'Onward, on allait faire feu. À ce moment-là, le soleil s'est levé, et un marin a crié qu'il voyait quelque chose de blanc.
+Les deux coques se touchent presque. Alors les gens sortent de la cale. Il en sort de partout, des hommes, des femmes, des enfants, et ils dansent sur le pont, ils chantent, ils lèvent les bras, d'autres se tournent vers Charleston et maudissent la ville. Robert Smalls s'avance, avec la veste du capitaine. Il soulève le chapeau de paille.
+— Bonjour, monsieur ! Je vous apporte quelques-uns des vieux canons des États-Unis !
+#La maison du maître
+Il avait aussi apporté le livre des signaux et la carte des mines. Le Nord lui a versé quinze cents dollars. Le Sud en offrait quatre mille pour sa tête. Il est allé trouver le président Lincoln et l'a pressé d'accepter des soldats noirs. Puis il est retourné sur le Planter. Un jour, sous le feu, le capitaine, qui était blanc, a voulu se rendre et s'est caché dans la soute à charbon. Robert a pris la barre et a ramené tout le monde. On lui a donné le commandement. Cette fois, le chapeau était à lui.
+Après la guerre, il a été élu au Congrès. Trente ans plus tard, quand son État a écrit une nouvelle loi pour empêcher les Noirs de voter, il s'est levé pour parler contre, avec cinq autres, au milieu d'une salle hostile. Les siens, a-t-il dit, n'avaient pas besoin qu'on les défende. Il leur fallait seulement une chance égale. Il a perdu.
+Avec l'argent du bateau, il avait acheté une maison à Beaufort, la ville de son enfance. C'était celle de son ancien maître. Il était né derrière, dans la cabane.
+Dans sa famille, on raconte qu'un jour, une vieille femme a poussé la porte. Elle n'avait plus toute sa tête. Elle est entrée comme on rentre chez soi, parce qu'elle se croyait chez elle. C'était la veuve du maître. Robert aurait pu la reconduire jusqu'à la rue. Il l'a installée dans son ancienne chambre, et il lui a fait monter ses repas.
+=== es17
+[all]
+Aldrich Ames commande une vodka, puis une deuxième, puis une troisième. Il est assis au bar de l'hôtel Mayflower, à Washington, l'après-midi du 16 avril 1985. L'homme avec qui il a rendez-vous ne viendra pas. Il paie. Il sort dans la rue, et il marche jusqu'à l'ambassade soviétique.
+Il connaît l'endroit par cœur. Il sait où sont les caméras du FBI. Il a le droit d'être là, il fait partie de ceux que la CIA paie pour approcher des Russes.
+Il entre, il s'avance vers le guichet et tend une enveloppe au réceptionniste. Puis il ressort, avec sa petite moustache, ses mauvaises dents et ses quarante-trois ans.
+Dans l'enveloppe, il y a deux ou trois noms. Il y a une page de l'annuaire de l'agence, où il a souligné le sien. Et il y a une demande. Cinquante mille dollars.
+C'était, a-t-il expliqué, le montant exact de ses dettes.
+#Rick
+Tout le monde l'appelait Rick. Son père avait travaillé pour la CIA, lui aussi, et bu lui aussi. À l'agence, on le trouvait cultivé, un peu négligé, assez drôle. Il ne rendait jamais un rapport à l'heure. Après le déjeuner, il lui arrivait de dormir à son bureau. Un jour, à New York, il avait oublié dans le métro une serviette contenant de quoi identifier un espion polonais. Ses chefs écrivaient qu'il était médiocre, et pour s'en débarrasser, ils le mutaient.
+En 1983, on l'avait ainsi muté à la section qui surveille les espions soviétiques. C'était l'un des endroits les plus secrets de la maison. Dans les armoires se trouvaient les dossiers de tous les hommes qui, à Moscou, au fond d'un laboratoire ou d'un ministère, travaillaient pour l'Amérique et risquaient d'être fusillés. Rick avait la clé.
+Il était en train de divorcer. À Mexico, il avait rencontré une Colombienne, Rosario, brillante, cultivée, qui aimait les belles choses et téléphonait à sa mère tous les jours. Il ne savait plus comment payer.
+Les Russes ont versé les cinquante mille dollars. Il s'est dit qu'il en resterait là. C'était une petite escroquerie, au fond, les noms qu'il avait donnés ne valaient pas grand-chose.
+Puis, en mai, on a arrêté un Américain de la marine qui espionnait pour Moscou. Rick a lu cela, et il a eu peur. Si celui-là avait été vendu, il pouvait l'être aussi. Il suffisait qu'un des hommes des armoires entende parler de lui. Il n'y avait qu'une façon d'être tranquille.
+Le 13 juin, il a rempli des sacs en plastique avec les dossiers posés sur son bureau. Il y en avait trois kilos. Personne ne fouillait à la sortie. Il a retrouvé un diplomate russe dans un restaurant de hamburgers, au bord de l'eau, il a commandé, il a mangé, et il est parti en laissant les sacs.
+Ce jour-là, il n'a pas demandé d'argent.
+#Les hommes des armoires
+Adolf Tolkatchev était ingénieur, à Moscou. C'était un petit homme voûté. Les parents de sa femme avaient été broyés sous Staline, et il ne l'avait jamais pardonné. Depuis six ans, il emportait des plans de radars sous son manteau, à l'heure du déjeuner, et les photographiait en cachette. En échange, il demandait des médicaments, des livres, des disques de rock pour son fils. Il avait demandé aussi une pilule de poison, au cas où. Un dimanche de juin, il rentrait de la campagne en voiture avec sa femme. Des miliciens lui ont fait signe de s'arrêter, pour un contrôle. Il est descendu avec ses papiers. On lui a immobilisé les bras pour qu'il ne puisse rien porter à sa bouche.
+Dmitri Poliakov était général. Il renseignait les Américains depuis plus de vingt ans, et il n'avait jamais voulu être payé. Il acceptait des outils de menuiserie, une paire de cannes à pêche. Il était grand-père. On l'a invité à une cérémonie pour d'anciens combattants. Il a mis ses décorations.
+Ils ont été fusillés tous les deux. Il y en a eu dix.
+À la CIA, on ne comprenait pas. Un homme ne venait pas à un rendez-vous. Un autre rentrait précipitamment à Moscou, et l'on n'avait plus de nouvelles. Les lampes s'éteignaient l'une après l'autre. On a cherché un micro, un code percé. On s'est réuni pour en parler, et Rick était assis à la table avec les autres.
+#Deux femmes
+Jeanne Vertefeuille rentrait d'Afrique. C'était une petite dame aux cheveux gris, qui avait commencé comme dactylo. On lui a donné une pièce, quelques collègues et presque aucun moyen, et on lui a demandé de trouver ce qui avait tué ces gens. Sandy Grimes l'a rejointe. Elle avait suivi pendant des années le dossier du général Poliakov. Elle ne l'avait jamais rencontré, et elle l'aimait beaucoup.
+Elles ont dressé la liste de ceux qui avaient pu lire les dossiers. Il y avait cent quatre-vingt-dix-huit noms.
+L'un d'eux, pendant ce temps, revenait d'un poste à Rome, et Sandy Grimes ne l'avait pas reconnu. Rick se tenait droit. Il portait des costumes de soie et des chaussures italiennes, il avait des dents toutes neuves. Il avait acheté une maison de cinq cent quarante mille dollars, sans emprunter. Il garait une Jaguar rouge sur le parking de l'agence, et il gagnait moins de soixante-dix mille dollars par an.
+— La famille de ma femme est riche, disait-il.
+Une collègue avait fait un rapport, on avait vérifié, un peu. Deux fois, on lui avait passé le détecteur de mensonges. Il avait demandé conseil aux Russes. Dormez bien la veille, lui avaient-ils répondu, et soyez aimable avec l'examinateur. Il avait bien dormi. Il avait réussi les deux fois.
+Un jour d'août 1992, Sandy Grimes est à son bureau avec deux listes. Sur l'une, elle a noté tous les déjeuners de Rick avec le diplomate russe. Sur l'autre, ses dépôts à la banque. Elle les pose côte à côte. 17 mai, déjeuner. 18 mai, neuf mille dollars. 2 juillet, déjeuner. 5 juillet, cinq mille dollars. 31 juillet, déjeuner.
+Elle s'est levée, elle est allée droit dans le bureau de son chef.
+— Pas besoin d'être un génie, a-t-elle dit à peu près, pour voir ce qui se passe ici. Rick est un foutu espion russe.
+#Le papier jaune
+Il fallait une preuve. Le FBI l'a suivi pendant des mois, on a caché un micro dans la Jaguar, on a écouté ses disputes avec Rosario au sujet de l'argent.
+Une nuit de septembre, une camionnette remonte sa rue, tous feux éteints, au pas. Un homme saute, prend la poubelle devant la maison, en met une identique à la place, et la camionnette s'en va. Un peu plus loin, on fouille. Au milieu des restes de repas, il y a des petits morceaux de papier jaune, déchirés à la main. On les rapproche. C'est l'écriture de Rick. Il y prépare un rendez-vous à Bogota.
+Le 21 février 1994 est un jour férié. On lui téléphone chez lui, il faudrait qu'il passe au bureau, quelques minutes seulement. Il monte dans la Jaguar, une cigarette aux lèvres. Au bout de la rue, au stop, deux voitures ne démarrent pas. Une troisième se colle derrière lui.
+— Vous faites une grosse erreur ! crie-t-il. Vous devez vous tromper d'homme !
+On l'a emmené. Sur la banquette arrière, les agents l'entendaient se parler tout bas.
+— Réfléchis. Réfléchis. Réfléchis.
+#Votre nom
+Il avait reçu deux millions et demi de dollars. Aucun espion n'avait jamais été aussi bien payé. Il a tout avoué, pour que Rosario ne reste pas trop longtemps en prison, à cause de leur petit garçon. Lui n'en sortirait plus.
+Jeanne Vertefeuille et Sandy Grimes sont allées l'interroger. Elles l'ont trouvé détendu, presque content de revoir des têtes connues. Il a bavardé. Il s'est souvenu qu'un jour, les Russes lui avaient demandé de leur suggérer quelqu'un à la CIA, sur qui l'on pourrait faire tomber les soupçons à sa place. Il s'est tourné vers la petite dame aux cheveux gris.
+— J'ai donné votre nom, Jeanne.
+Elle a éclaté de rire. Quand elle y a repensé, plus tard, elle riait beaucoup moins.
+On lui a demandé aussi ce qu'il pensait des dix hommes. Ils connaissaient les risques, a-t-il répondu, les mêmes que moi. Et la nuit ? Il dormait très bien.
+Il est mort en prison en janvier 2026, à quatre-vingt-quatre ans. Le général Poliakov, à qui l'on envoyait des cannes à pêche, en avait eu soixante-six.

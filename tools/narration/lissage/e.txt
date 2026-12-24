@@ -1,0 +1,59 @@
+@lc02
+Ils envoient leur héros partout.…mal dessiné.|Ils envoient leur héros partout, et on le leur renvoie. Il est trop naïf, trop mal dessiné.
+@pn25
+Le bout entre juste dans le trou.…s'allume.|Le bout entre juste dans le trou. Au moment du départ, il appuie, et le moteur s'allume.
+@sc12
+Elle additionne le poids des deux morceaux.…mêmes.|Elle additionne le poids des deux morceaux, et il en manque un tout petit peu. Elle multiplie, comme le veut la formule d'Einstein, et les deux nombres sont les mêmes.
+Elle l'accompagne partout. Il donne…d'elle.|Elle l'accompagne partout. Il donne des entretiens aux journaux, elle les lit, et il n'y parle pas d'elle.
+@tm17
+Le cordonnier est toujours là.…Quichotte.|Le cordonnier est toujours là, mais il n'est jamais sorti du rôle, et il est persuadé d'être Don Quichotte.
+@pt03
+Les questions sur ses seins. La vitre…honte.|On y revoit les questions sur ses seins, la vitre du salon de coiffure, et beaucoup de ceux qui regardent ont honte.
+@pt18
+L'argent rentre moins. Ses conseillers…fait pas.|L'argent rentre moins, et ses conseillers lui montrent les chiffres. Il faudrait renvoyer presque tout le monde. Mais il les connaît tous, il sait de quoi ils vivaient avant, et il ne le fait pas.
+@pt37
+Il y a de la fumée. La porte est fermée…connaissance.|Il y a de la fumée, et la porte est fermée de l'intérieur. Quand les pompiers l'ont enfoncée, il était sans connaissance.
+@pt41
+Et Bernie refuse. Il n'a plus de place. On le supplie.|Et Bernie refuse, en disant qu'il n'a plus de place, et on le supplie.
+Il lui a fallu cinq minutes. Cela n'existe pas dans la nature.|Il lui a fallu cinq minutes pour comprendre qu'une chose pareille n'existe pas dans la nature.
+@pt48
+Ce n'était pas dans le scénario. On l'a gardé.|Ce n'était pas dans le scénario, et on l'a gardé.
+@ar01
+Il n'y a rien. Le lendemain non plus. Une semaine, un mois. Toujours rien.|Il n'y a rien, et le lendemain non plus. Une semaine passe, puis un mois, et il n'y a toujours rien.
+@ar06
+Les Crawford écrivaient, perdaient, faisaient appel. On les…hôtel.|Les Crawford écrivaient, perdaient, faisaient appel, et on les apercevait quelquefois dans un hôtel.
+@ar24
+Il fume une pipe. L'avocat…R. C. T.|Il fume une pipe, où l'avocat voit trois initiales gravées. R. C. T.
+@pr22
+Ils m'ont attaqué. Puis il raconte. Il était allé faire un tour.|Ils m'ont attaqué. Puis il raconte qu'il était allé faire un tour.
+@pr25
+L'enregistrement d'un appel de 1993…derrière elle.|L'enregistrement d'un appel de 1993 existe encore, et l'on y entend Simpson hurler derrière elle.
+@im30
+En Amérique, il passe presque inaperçu.…langues.|En Amérique, il passe presque inaperçu, mais en Europe, il devient un triomphe et on le traduit dans dix-huit langues.
+@fa21
+Les autres comprennent ce qu'il fait. Certains ont peur, et le lui disent.|Les autres comprennent ce qu'il fait, et certains ont peur et le lui disent.
+@ld23
+Elle entend les coups de feu. Elle court. La porte de l'école est ouverte.|Elle entend les coups de feu, elle court, et la porte de l'école est ouverte.
+@ce06
+Cela ressemble à un soleil. Il connaît…rê.|Cela ressemble à un soleil. Le mot pour dire soleil, il le connaît, il le dit tous les jours en copte, c'est rê.
+@ex24
+C'est une usine, sans doute. Il va plus loin…bloquées.|C'est une usine, sans doute. Il va plus loin, il revient, et il comprend que ce sont des voitures. Toutes les routes sont bloquées.
+@es02
+Il continue. Alors une main s'abat sur lui.|Il continue d'écrire, et une main s'abat sur lui.
+@es03
+On lui a tout expliqué. Il n'a pas dormi de la nuit.|On lui a tout expliqué, et il n'a pas dormi de la nuit.
+@es06
+On appelle. Personne ne répond. L'opérateur, à Madrid, est allé se coucher.|On appelle, et personne ne répond, parce que l'opérateur, à Madrid, est allé se coucher.
+@es09
+Il n'y a encore personne. Elle loge…amis.|Il n'y a encore personne. Elle loge d'abord dans un couvent, où elle se fait des amis.
+@es14
+Ce n'était pas son nom. C'était celui d'un ami mort.|Ce n'était pas son nom, c'était celui d'un ami mort.
+@es29
+La tôle est pliée vers l'intérieur.…bombes.|La tôle est pliée vers l'intérieur, ce qui veut dire que cela ne vient pas du bateau. Quelqu'un a collé deux bombes.
+@ev24
+Elle avait à peu près neuf ans. Elle ne reconnaissait pas cette femme.|Elle avait à peu près neuf ans, et elle ne reconnaissait pas cette femme.
+@pr01
+On a apporté la coupe. Il l'a vidée d'un trait. Alors ils n'ont plus pu se retenir.|On a apporté la coupe, il l'a vidée d'un trait, et alors ils n'ont plus pu se retenir.
+@pr05
+Puis vient Tituba. Son maître l'a battue. Elle dit…oui.|Puis vient Tituba, que son maître a battue. Elle dit d'abord non, elle aussi, et ensuite, elle dit oui.
+Elle ne répond pas. Elle n'avait pas entendu. Ils ressortent, ils rentrent. Coupable.|Elle ne répond pas, parce qu'elle n'avait pas entendu. Ils ressortent, ils rentrent, et cette fois, ils la déclarent coupable.

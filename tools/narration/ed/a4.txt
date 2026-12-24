@@ -1,0 +1,104 @@
+=== sc13
+[1]
+Le 2 juillet 1909, à Karlsruhe, une machine de laboratoire tourne devant des visiteurs venus de l’entreprise BASF. Elle fait circuler en continu un mélange d’azote et d’hydrogène, sous près de deux cents fois la pression de l’air, à 500 ou 600 degrés, sur de l’osmium. Au bout du circuit, un liquide tombe goutte à goutte. C’est de l’ammoniac, tiré de l’air. Il y en aura quelques centaines de grammes à la fin de la démonstration. BASF est convaincue.
+[7]
+Entre 1892 et 1894, à Iéna, il se convertit du judaïsme au luthéranisme. Dans l’université allemande de l’époque, un Juif non baptisé a peu de chances de devenir professeur.
+[11]
+Le 3 août 1901, il épouse Clara Immerwahr. Elle est née en 1870 dans une ferme près de Breslau, et elle est chimiste, elle aussi. En 1900, elle a obtenu à l’université de Breslau, avec mention, un doctorat sur la solubilité des sels de métaux. Aucune femme n’en avait reçu avant elle dans cette université. On lui avait demandé deux semestres de plus qu’aux hommes. Haber l’avait déjà demandée en mariage ; elle avait refusé, pour rester financièrement indépendante.
+[24]
+L’osmium est rare, et l’hydrogène pur de Haber trop cher. Chez BASF, l’ingénieur Carl Bosch doit tout reprendre. En 1909, son collègue Alwin Mittasch trouve un catalyseur à base de fer, bien moins coûteux, qu’on utilise encore. Il faut aussi inventer des réacteurs capables de supporter la pression sans éclater, et nettoyer un hydrogène industriel plein d’impuretés.
+[25]
+En 1913, la première usine ouvre à Oppau. Un an plus tard, elle produit vingt tonnes d’ammoniac par jour.
+[31]
+« En temps de paix, un scientifique appartient au monde, mais en temps de guerre, il appartient à son pays », dit-il.
+[38]
+Personne ne sait combien d’hommes sont morts ce soir-là. Sur le moment, les Alliés parlent de 5 000 morts et de 15 000 blessés. L’historien Olivier Lepick descend, pour les Français, à 800 ou 1 400 tués. Un survivant canadien, le sergent Elmer Cotton, décrira cette mort comme l’équivalent d’une noyade, sur la terre ferme.
+[39]
+Les Allemands font 2 000 prisonniers et prennent 51 canons. La route d’Ypres est ouverte. Mais peu de soldats avancent, par crainte du chlore, et ils s’enterrent à Langemark. Les Canadiens et les Britanniques ont le temps de refermer la brèche. Deux jours plus tard, les Allemands lâchent de nouveau le gaz, sur les Canadiens cette fois, qui respirent à travers des linges mouillés.
+[43]
+Haber rentre à Berlin, promu capitaine. Dans la nuit du 1er au 2 mai 1915, après une dispute, Clara se tire une balle dans le jardin avec le revolver d’ordonnance de son mari. Leur fils Hermann, douze ans, la trouve. Elle avait quarante-quatre ans.
+[45]
+Elle n’a pas laissé d’explication connue. Elle aurait qualifié le travail sur les gaz de « perversion des idéaux de la science », et supplié son mari d’arrêter. Mais les témoignages sont tardifs. Ses proches évoquaient aussi un mariage malheureux, les absences de Haber, ses liaisons, et une carrière de chimiste abandonnée depuis des années pour tenir une maison.
+[46]
+Le lendemain, Haber part pour le front de l’Est, où il doit superviser une attaque au gaz contre les Russes. Seul le journal local, le Grunewald-Zeitung, annonce la mort de Clara, six jours plus tard.
+[49]
+De 1919 à 1923, Haber poursuit en secret des recherches sur les armes chimiques avec Hugo Stoltzenberg, et aide l’Espagne et la Russie. Au même moment, des chimistes passés par son institut travaillent sur des pesticides à base de cyanure. L’un de ces produits, le Zyklon A, sert à désinfecter les cales des navires et les silos. Son successeur, mis au point à partir de 1922 par d’autres que Haber, s’appelle Zyklon B.
+[52]
+Le 21 septembre 1921, à 7 h 32, un silo de l’usine BASF d’Oppau explose, là même où l’on fabriquait l’ammoniac de Haber. L’explosion fait au moins 560 morts, environ 2 000 blessés, et laisse 6 500 personnes sans abri. Pour décoller un engrais qui durcissait en masse, on avait l’habitude d’utiliser de la dynamite.
+[61]
+Le procédé Haber-Bosch fonctionne toujours. Il consomme de 1 à 2 % de l’énergie mondiale et cause environ 3 % des émissions de CO₂. La population est passée de 1,6 milliard en 1900 à plus de huit milliards. Près de la moitié de l’azote présent dans un corps humain sort aujourd’hui d’une de ces usines.
+=== sp09
+[15]
+En 1904, à seize ans, il entre à l’école indienne de Carlisle, en Pennsylvanie. Son père meurt cette année-là, de la gangrène, après un accident de chasse. Thorpe quitte de nouveau l’école, travaille la terre quelques années, puis revient à Carlisle en 1907.
+=== sp15
+[-86]
+=== sp19
+[105]
+À Clarksville, on prépare une fête. Le gouverneur du Tennessee, Buford Ellington, élu sur un programme ségrégationniste, doit être à sa tête.
+=== ld30
+[52]
+Au moment du lancement, l'air est à 2 degrés Celsius. Le vol le plus froid, jusque-là, avait eu lieu à 12.
+=== vc06
+[44]
+Le chanteur Bobby Brown racontera dans son autobiographie que Tyson a fait la fête à Tokyo la veille du combat. Il battrait Douglas, aurait-il dit, même sans dormir pendant cinq semaines.
+[53]
+Lula Pearl Douglas meurt d’un accident vasculaire cérébral, vingt-trois jours avant le combat. Elle a quarante-six ans.
+[-89]
+=== du21
+[34]
+Le 3 mai, dans la première partie, Kasparov gagne en quarante-cinq coups avec les blancs. Mais au quarante-quatrième, Deep Blue a joué une tour d'une façon qui ne sert à rien. Kasparov cherche le sens de ce coup et n'en trouve qu'un : la machine a vu si loin qu'elle a renoncé à toutes les autres défenses. Des années plus tard, Murray Campbell, l'un des ingénieurs, donnera l'explication. Le programme n'arrivait pas à choisir, et un dispositif de secours avait joué presque au hasard. C'était une panne.
+[44]
+Les trois parties suivantes sont nulles. Le 6 mai, la troisième, en quarante-huit coups. Le 7, la quatrième, en cinquante-six : Kasparov manque de temps, et ses coups précipités lui ont peut-être coûté une victoire. Le 10, la cinquième, en quarante-neuf. Trois fois, il a eu l'avantage. Trois fois, la machine s'en est sortie. Le score est de deux points et demi partout.
+[48]
+Tous les joueurs de ce niveau connaissent la suite normale, et Kasparov l'avait lui-même jouée. Feng-hsiung Hsu, le père de Deep Blue, suggère un coup « anti-ordinateur » délibéré : un humain, devant le sacrifice qui suit, peut se défendre ; une machine, pensait-on, n'oserait pas sacrifier. Celle-ci ose. La position qui en découle est presque impossible à tenir pour un humain.
+[56]
+Il demande une revanche. IBM refuse et arrête le projet. La machine est démantelée. L'une de ses deux armoires est au National Museum of American History, à Washington, l'autre au Computer History Museum, en Californie.
+[59]
+Il lui faudra des années pour en parler avec calme. En 2003, il joue contre deux programmes du commerce, Deep Junior et X3D Fritz, et les deux matchs se terminent par une égalité. En 2010, dans la New York Review of Books, il écrit que Deep Blue « n'était intelligent que comme votre réveil programmable ». Perdre contre « un réveil à dix millions de dollars » ne le consolait pas.
+=== du23
+[9]
+Le premier programme de go est écrit à la fin des années 1960 par Albert Zobrist, pour une thèse. En 1983, les meilleurs ne dépassent pas le niveau d'un débutant. Un industriel, Ing Chang-ki, promet alors une fortune à la machine qui battra un professionnel. En 1997, un programme nommé Handtalk gagne contre trois enfants, avec onze pierres d'avance. L'année suivante, la joueuse Janice Kim lui en donne vingt-cinq, un avantage énorme, et le bat quand même. En 2000, le prix expire. Personne n'est venu le réclamer.
+[24]
+En octobre 2015, il bat Fan Hui, champion d'Europe et professionnel, par cinq victoires à zéro. C'est la première fois qu'un programme bat un professionnel sur un plateau de taille normale, sans handicap. La nouvelle est tenue secrète jusqu'au 27 janvier 2016, jour où paraît dans Nature l'article qui décrit la méthode. Les joueurs asiatiques haussent les épaules. Fan Hui est 2 dan. Lee Sedol est 9 dan.
+[35]
+La machine n'est pas dans la salle. Elle tourne sur plus d'un millier de processeurs, dans un centre de données, et ses coups arrivent sur l'écran d'un ingénieur, Aja Huang, qui pose les pierres à sa place.
+[43]
+Lee dit après la partie qu'AlphaGo « a joué une partie presque parfaite ». Selon Hassabis, la machine se sentait sûre de gagner depuis le milieu de la partie, quand les commentateurs ne savaient pas encore qui était devant. Elle ne cherche pas à gagner largement. Elle cherche à gagner, fût-ce d'un demi-point.
+[50]
+Lee joue les blancs. Il laisse à la machine presque tout le bord du plateau et mise tout sur le centre : ou il y détruit la position noire, ou il perd. Les joueurs japonais appellent cela un amashi.
+[51]
+Au soixante-dix-huitième coup, Lee pose une pierre blanche entre deux pierres noires, là où personne ne regardait. Gu Li, professionnel 9 dan, commente la partie en Chine. Il parle d'un « coup divin », et reconnaît qu'il ne l'avait pas vu.
+=== tm06
+[19]
+Le tournage commence en mars 1976. Il doit durer quelques mois, dans un pays chaud, avec les hélicoptères d'une armée alliée.
+[21]
+Très vite, Keitel ne convient pas. Coppola regarde les images tournées et ne trouve pas ce qu'il cherche : son capitaine Willard doit observer, Keitel agit. Il le renvoie. Il faut tout recommencer avec un autre. Martin Sheen rencontre Coppola le Vendredi saint, apprend le samedi qu'il a le rôle, lit le scénario le dimanche de Pâques. Le 24 avril, il est aux Philippines.
+[34]
+Il arrive en retard. Dennis Hopper, qui joue le photographe, l'attend dans la jungle depuis des semaines. Brando est bien plus gros que l'officier affûté décrit dans le scénario. Il ne sait pas son texte. Et il n'a pas lu Au cœur des ténèbres, le roman de Conrad dont le film est tiré.
+[41]
+Autour de Willard et de Kurtz, la distribution se compose au fil du tournage. Hopper devait jouer un soldat ; Coppola lui invente un photographe exalté, inspiré de Sean Flynn, disparu au Cambodge en 1970. Un acteur encore peu connu, Harrison Ford, apparaît quelques minutes en colonel. L'année suivante, il sera Han Solo.
+[67]
+Le budget final dépasse trente millions de dollars. Coppola en a garanti une grande partie sur ses propres biens. Il rapporte plus de deux cents heures de pellicule.
+=== tm07
+[9]
+Trouver l'argent est difficile. La 20th Century Fox se retire, et Lloyd's refuse d'assurer le tournage. Un groupe de petits assureurs britanniques accepte ; ils y perdront environ 1,5 million de dollars. Le reste vient de Gaumont, de Filmverlag der Autoren et de subventions allemandes.
+[19]
+Robards tombe malade : une dysenterie amibienne. Près de 40 % du film est tourné. Il rentre aux États-Unis, et son médecin lui interdit de revenir. Tout ce qu'on a filmé avec lui est inutilisable. Herzog doit renégocier son financement et tout reprendre depuis la première scène.
+=== tm17
+[7]
+Gilliam pense à Quichotte dès 1989, avant même d'avoir lu le roman de Cervantès jusqu'au bout. Il ébauche un scénario avec Charles McKeown, son coscénariste du Baron de Münchhausen. Il songe à Sean Connery, puis renonce : « Quichotte est l'air et Sean est la terre. » L'argent proposé ne suffit pas. Gilliam passe à un autre film, Fisher King.
+[20]
+On parle d'une infection, puis d'une semaine de repos, puis d'un mois. À la fin d'octobre tombe le diagnostic : une double hernie discale. Le film de Fulton et Pepe montre Rochefort après une scène à cheval. Il faut deux hommes et près d'une heure pour le faire descendre de sa monture.
+[59]
+Le mercredi 9 mai, le tribunal de Paris rejette sa demande d'interdiction. Le festival publie un communiqué intitulé « Le tribunal a tranché ». La semaine n'est pas pour autant une fête : Amazon vient de renoncer à distribuer le film en Amérique du Nord, et Gilliam, quelques jours plus tôt, a fait un petit accident vasculaire cérébral. Il sera à Cannes.
+[67]
+Deux des acteurs associés au rôle de Quichotte sont morts avant la sortie : John Hurt en janvier 2017, et Jean Rochefort le 9 octobre 2017, à 87 ans. Gilliam décrit Rochefort comme « le premier et furieusement iconique Don Quichotte », et conclut : « Adieu, Jean. » Le film en était aux dernières étapes du montage.
+=== tm18
+[7]
+Le projet vient de loin. À la fin des années 1950, Welles écrit une histoire de corrida, Sacred Beasts, autour d'un homme qui ressemble à Hemingway, avec qui il s'était battu en 1937. Dans les années 1960, il transporte le personnage à Hollywood. Le torero vieillissant devient un cinéaste sur le déclin, Jake Hannaford, fait de morceaux de John Ford, de Raoul Walsh et d'autres. Welles insiste : ce n'est pas lui. Le film règle pourtant des comptes bien personnels, notamment avec la critique Pauline Kael.
+[11]
+Le tournage débute à Los Angeles à la fin du mois d'août 1970, avec un budget de deux millions de dollars.
+[43]
+Le 28 octobre 2014, Royal Road Entertainment, la société de Filip Rymsza, annonce un accord pour racheter les droits, avec l'appui de Frank Marshall, qui avait travaillé sur le tournage à vingt ans. Il a fallu s'entendre avec la société iranienne L'Astrophore, avec Oja Kodar, avec Beatrice Welles. On promet le film pour 2015, l'année du centenaire de Welles. Une campagne de financement participatif demande deux millions de dollars et en récolte 406 405. L'anniversaire passe. Le film n'est pas prêt.
+[48]
+Le monteur Bob Murawski, oscarisé pour Démineurs, est engagé en 2017 pour terminer le film. Il avait habité à trois portes de Gary Graver, le chef opérateur, qui avait passé des années à protéger les éléments. Il a devant lui une centaine d'heures d'images, et les notes de Welles.

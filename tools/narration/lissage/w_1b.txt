@@ -1,0 +1,14 @@
+@ar19
+Il est mort en 2000, et il s'était bien amusé.|Il est mort en 2000.
+@im23
+On l'a transporté à l'hôpital, où une pneumonie l'a emporté en quelques heures.|On l'a transporté à l'hôpital, où une pneumonie l'a emporté le 13.
+@im16
+À San Marino, quelques années plus tôt,|À San Marino, quatorze ans plus tôt,
+@im25
+L'auteur de Fragments n'est pas né à Riga ni en Pologne, mais en Suisse,|L'auteur de Fragments est né en Suisse,
+@cs04
+Elles ont mené la police au Monstre, puis au Génie et à Speedy, que l'on a pris tous les trois à Turin et condamnés à cinq ans.|Elles ont désigné le Monstre. On l'a pris à Turin, avec le Génie et Speedy, et tous les trois ont eu cinq ans.
+@di23
+Elle écrivait à tous les ministres. Le soir, il recopiait|Ils écrivaient à tous les ministres. Le soir, après le travail, Fredrik recopiait
+@ex09
+le Broad Peak. Il en voulait encore. Dix-huit|le Broad Peak. Dix-huit
