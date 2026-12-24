@@ -1,0 +1,15 @@
+=== sc02
+>>> Il a un avantage. Tout le monde
+On lui fait une place près du feu.
+=== ar04
+>>> Le bateau de Londres avait débarqué
+Ils n'avaient pas trouvé de gouverneur. Au bout de plusieurs jours, ils étaient revenus, et ils n'osaient plus se regarder.
+=== im01
+>>> On l'a condamné à mort. Il a fait appel
+La route est longue, et on l'a emmené avec des fers.
+=== im23
+>>> Elles sont rentrées chez elles
+Il aurait suffi d'un mot, le lendemain, au journal de la ville.
+=== pt21
+>>> Tous ses amis, a-t-il raconté
+Avant la loterie, il avait déjà beaucoup d'argent, et personne n'y pensait. On le voyait en bottes, on lui parlait de travail. Il avait seulement gagné ce jour-là quelque chose que tout le monde savait compter. On ne voyait plus que cela, posé au milieu de la table, entre lui et les autres. Il n'avait pas changé de visage. C'étaient les visages d'en face qui changeaient, un par un, et il ne se trompait presque jamais.
