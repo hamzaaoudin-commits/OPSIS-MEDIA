@@ -18,3 +18,11 @@ i10–i14 : pt24 pn25 ar18 ar01 sc03 pt26 pt14 ld30 (140 finies)
 j01–j06 : sc10 vc01 es30 ar19 fa12 fa21 pt12 sp15 pt09 fa01 ar29 lc07 es29 lc02 tm06 du21 (156 commencées)
 k01–k03 : es09 tm18 tm16 pe01 ar13 pt51 es08 pt40 (164 commencées)
 k04–k06 : es07 pt04 pt49 es18 pt48 cs05 pt42 sv30 ; l01–l12 : ar15 ev08 fa03 im10 lc14 ev02 pt50 sc08 sp09 im02 pt10 im27 pt46 pt23 pt34 du23 fa15 pt18 (190 commencées)
+m01–m04 : ar25 pt17 tm07 mq22 cs21 fa22 im25 pr22 pt25 ; n01–n02 : lc06 lc05 pr29 pt36 pt22 pt38 (205 commencées, 194 finies)
+Reste : compléter pr29 144, mq22 1, lc05 126, lc06 113, pt22 205, pt25 21, pt36 96, pt38 153, cs21 3, pr22 23, fa22 2 (+20 de marge) ;
+puis pt00 im30 fa18 pt35 tm17 pt39 ; enfin vh01 vh11 vh17.
+vh01 vh11 vh17 = témoignages de vraies personnes à la 1re personne : NE RIEN INVENTER, n'ajouter que des faits lus dans les sources.
+Sources à lire (WebFetch) : vh17 backpacker.com/survival/i-survived-being-lost-for-nine-days/?scope=anon ; backpacker.com/survival/out-alive-podcast/finding-life-on-the-edge-of-death/?scope=anon ; kuow.org/stories/this-hiker-survived-9-days-with-a-can-of-spaghettios-his-account ; kiro7
+vh11 ahoy.tk-jk.net/Letters/EricDixonThirdOfficerdied.html ; uboat.net (Rio Azul, U-123)
+vh01 cbsnews.com/amp/news/tiger-shark-attacks-paddleboarder-hawaii-big-island ; newser.com/story/257334 ; Slate (via recherche)
+Limite de session atteinte le 24/12 vers 16 h, remise à zéro 17 h 20 (Paris).
