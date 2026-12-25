@@ -954,6 +954,7 @@
   .fontgrid button{padding:11px 10px;border-radius:12px;background:var(--ash);color:var(--faint);font-size:17px;text-align:left;line-height:1.2}
   .fontgrid button small{display:block;font-family:var(--ui);font-size:11px;opacity:.7;margin-top:3px}
   .fontgrid button[aria-pressed="true"]{background:var(--bone);color:#111}
+  .phone.light .fontgrid button[aria-pressed="true"]{color:var(--black)}
   .phone.lh-l .rtext{line-height:1.95}.phone.lh-s .rtext{line-height:1.5}
   /* mise en page : marges, largeur de colonne (tablettes), alignement */
   .phone.mg-s{--rpad:14px}.phone.mg-l{--rpad:38px}
@@ -975,6 +976,7 @@
   .onb h2{font-family:var(--disp);font-weight:900;font-size:38px;line-height:1.04;text-transform:uppercase;color:var(--bone);padding-top:2px}
   .onb h2 em{font-style:normal;color:var(--red-type)}
   .onb .ob-sub{font-family:var(--disp);font-weight:900;text-transform:uppercase;letter-spacing:.18em;font-size:17px;line-height:1.4;color:var(--dim);margin-top:14px}
+  .onb .ob-txt{margin-top:10px;font-size:15.5px;line-height:1.5;color:var(--dim)}
   .onb .ob-orb{flex:none;width:108px;height:108px;margin:6px auto 22px;border-radius:50%;position:relative;background:radial-gradient(circle,#000 0 23%,#5e0b10 24% 33%,#b81d23 34% 46%,#e2474c 47% 50%,rgba(226,71,76,0) 52%);box-shadow:0 0 70px 6px rgba(200,30,36,.5),0 0 0 1px rgba(237,230,218,.16),inset 0 0 0 10px rgba(0,0,0,.35);animation:obPulse 4.5s ease-in-out infinite}
   .onb .ob-orb::before{content:"";position:absolute;inset:-18px;border-radius:50%;border:1px solid rgba(237,230,218,.10)}
   .onb .ob-orb::after{content:"";position:absolute;left:58%;top:30%;width:15px;height:15px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.9),rgba(255,255,255,0) 70%)}
@@ -5014,7 +5016,7 @@ function onbRender(partial){
       '<p class="ob-cnt" style="margin-top:16px">Prenez l\'app en main en '+GUIDE.length+' cartes, et réglez-la à votre goût au passage.</p>';
   }else if(g<GUIDE.length){
     var c=GUIDE[g],set=onbSet(g);
-    h+='<div class="gfc cur ob-gfc"><div class="gill"><div class="gx">'+gdIll(g)+'</div></div></div><div class="ob-kick" style="margin:18px 0 8px">'+(g+1)+' / '+GUIDE.length+'</div><h2 class="ob-h3">'+c[0]+'</h2><p class="ob-sub" style="margin-top:10px;font-size:17px">'+c[1]+'</p>'+(set?'<div class="ob-set">'+set+'</div>':'');
+    h+='<div class="gfc cur ob-gfc"><div class="gill"><div class="gx">'+gdIll(g)+'</div></div></div><div class="ob-kick" style="margin:18px 0 8px">'+(g+1)+' / '+GUIDE.length+'</div><h2 class="ob-h3">'+c[0]+'</h2><p class="ob-txt">'+c[1]+'</p>'+(set?'<div class="ob-set">'+set+'</div>':'');
   }else{
     var id=OPSIS.ui.daily(),sd=STORIES[id];
     h+='<div class="ob-kick">C\'est parti</div><h2>Tout est <em>prêt</em></h2>'+
