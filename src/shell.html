@@ -3063,7 +3063,7 @@ function homeDeck(){
   if(d.c.ti!==undefined&&!X.byT[d.c.ti].length)return thEmpty(d.c.ti);
   if(!id)return '<div class="swk"><div class="swk-end"><b>Vous avez fait le tour</b><p>Plus aucune histoire à proposer'+(d.c.k==='mix'?'':' dans « '+esc(d.c.n)+' »')+' pour l\'instant.</p><button class="btn light" data-deckreset="1" style="margin:0 auto">Recommencer</button></div>'+all+'</div>';
   var nx=d.q[d.i+1];
-  return '<div class="swk">'+(d.c.ti!==undefined?'<p class="thline">'+esc(THEMES[d.c.ti].s)+'</p>':'')+'<div class="swk-stack"><div class="swk-back">'+(nx&&STORIES[nx]?poster(STORIES[nx].p):'')+'</div>'+swkCard(id,swkId())+'</div>'+all+'</div>';
+  return '<div class="swk">'+'<div class="swk-stack"><div class="swk-back">'+(nx&&STORIES[nx]?poster(STORIES[nx].p):'')+'</div>'+swkCard(id,swkId())+'</div>'+all+'</div>';
 }
 function swkCard(id,cid){
   var st=STORIES[id],pd=pickData(id),h=hashN(id),cg=coverGrad(pd.p);
