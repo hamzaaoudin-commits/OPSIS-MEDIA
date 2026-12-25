@@ -1,0 +1,6 @@
+// planche avec titre et voile, comme dans l'app
+const {chromium}=require('playwright'),fs=require('fs');const [,,f,ids,out,w='190',cols='10',ti='1']=process.argv;const c=JSON.parse(fs.readFileSync(f)),t=JSON.parse(fs.readFileSync('/tmp/fz/titres.json'));
+(async()=>{const b=await chromium.launch();const W=+w,p=await b.newPage({viewport:{width:(W+6)*cols+6,height:800}});let n=0;
+const h=ids.split(',').map(k=>{n++;const s=c[k].replace(/(id="|url\(#|href="#)([gz]\w)(\d*)/g,(m,a,q,r)=>a+q+r+'_'+n);return `<div class=c><div class=p>${s}${ti=='1'?`<i></i><b>${t[k]||''}</b>`:''}</div><u>${k}</u></div>`}).join('');
+await p.setContent(`<style>body{margin:3px;background:#222;font-family:"DejaVu Sans Condensed",sans-serif}.c{display:inline-block;margin:3px;vertical-align:top}.p{position:relative;width:${W}px;height:${W*1.5}px;overflow:hidden;border-radius:6px}.p svg{position:absolute;inset:0;width:100%;height:100%}.p i{position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.85))}.p b{position:absolute;left:6px;right:6px;bottom:6px;color:#fff;font-size:${W*.083}px;line-height:.95;text-transform:uppercase}u{color:#ccc;font-size:11px;text-decoration:none}</style>${h}`);
+await p.screenshot({path:out,fullPage:true});await b.close()})()
