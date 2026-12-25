@@ -925,6 +925,9 @@
   @media (max-width:520px),(min-width:521px) and (pointer:coarse),(min-width:521px) and (hover:none){
     .view.focus.bookmode .bkwrap{top:max(54px,calc(env(safe-area-inset-top,0px) + 50px));bottom:max(22px,calc(env(safe-area-inset-bottom,0px) + 8px))}
     .view.focus.bookmode .rbar.bkr{padding-top:max(6px,calc(env(safe-area-inset-top,0px) + 2px));padding-bottom:6px}
+    .view.focus .rbar.rd>*:not(.prog){margin-top:max(6px,calc(env(safe-area-inset-top,0px) + 2px))}
+    .view.focus .rbar.rd::before{height:max(50px,calc(env(safe-area-inset-top,0px) + 46px))}
+    .view.focus .rbar.rd .prog{top:max(48px,calc(env(safe-area-inset-top,0px) + 44px))}
   }
   .view.focus:not(.peek) .rbar{opacity:0;pointer-events:none;transform:translateY(-100%)}
   .view.focus .rbar{transition:opacity .25s,transform .25s,background .3s}
@@ -991,9 +994,6 @@
   .onb .ob-orb::after{content:"";position:absolute;left:58%;top:30%;width:15px;height:15px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.9),rgba(255,255,255,0) 70%)}
   .onb .ob-orb.sm{width:92px;height:92px;margin-bottom:22px}.onb .ob-orb::before{inset:-14px!important}.onb .ob-orb.sm::before{inset:-12px}.onb .ob-orb.sm::after{width:10px;height:10px}
   @keyframes obPulse{0%,100%{box-shadow:0 0 56px 2px rgba(200,30,36,.40),0 0 0 1px rgba(237,230,218,.16),inset 0 0 0 10px rgba(0,0,0,.35)}50%{box-shadow:0 0 90px 12px rgba(200,30,36,.62),0 0 0 1px rgba(237,230,218,.2),inset 0 0 0 10px rgba(0,0,0,.35)}}
-  .onb .ob-durs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
-  .onb .ob-durs div{padding:12px 0 10px;text-align:center;border-radius:16px;border:1px solid rgba(237,230,218,.12);background:linear-gradient(rgba(255,255,255,.05),rgba(255,255,255,.015))}
-  .onb .ob-durs b{display:block;font-family:var(--disp);font-weight:900;font-size:32px;line-height:1;color:var(--bone)}.onb .ob-durs small{display:block;margin-top:5px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
   .onb .ob-list{margin-top:24px;display:flex;flex-direction:column}
   .onb .ob-row{display:flex;gap:14px;align-items:baseline;padding:14px 0;border-top:1px solid rgba(237,230,218,.09)}.onb .ob-row b{flex:none;width:22px;font-family:var(--disp);font-weight:800;font-size:15px;color:var(--red-type)}
   .onb .ob-row span{font-size:15.5px;line-height:1.45;color:var(--bone)}.onb .ob-row small{display:block;font-size:13.5px;color:var(--dim);margin-top:2px}
@@ -4706,7 +4706,7 @@ function setLayer(k){
       '<div class="opt"><span>Récap du mois<small class="os">Le 1er du mois, si vous avez lu au moins une histoire le mois précédent.</small></span><button class="tog" role="switch" aria-checked="'+(S.nRecap!==false)+'" data-toggle2="nRecap" aria-label="Récap du mois"></button></div></div>';
   }else if(k==='abo'){
     var wp=!!S.x.plusWish;
-    b='<div class="plan"><p class="pkick" style="padding:0">Votre offre</p><h3>OPSIS</h3><p>Toutes les histoires et tous les thèmes, en 3, 7 ou 12 minutes. <b>3,99 € par mois</b>, résiliable à tout moment.</p></div>'+
+    b='<div class="plan"><p class="pkick" style="padding:0">Votre offre</p><h3>OPSIS</h3><p>Toutes les histoires et tous les thèmes. <b>3,99 € par mois</b>, résiliable à tout moment.</p></div>'+
       '<div class="sbox"><div class="opt" style="border-top:0"><span>Abonnement<small class="os">'+aboStatus()+'</small></span><span class="pill">3,99 €/mois</span></div>'+
       '<div class="opt"><span>Moyen de paiement<small class="os">Aucun moyen de paiement enregistré.</small></span></div>'+
       '<div class="opt"><span>Factures<small class="os">Aucune facture : rien ne vous a été prélevé.</small></span></div>'+
@@ -4818,7 +4818,7 @@ var PW={el:null,busy:false};
 function pwHtml(){
   var bl=OPSIS.billing||{},pr=bl.price||'3,99 €',w=billWhere();
   return '<div class="pwi"><span class="pwk">OPSIS ORIGINALS</span><h1>The world is<br>made of stories.</h1>'+
-    '<p class="pwp">Des histoires vraies, à lire en 3, 7 ou 12 minutes. Sans publicité, et de nouvelles qui arrivent sans cesse.</p>'+
+    '<p class="pwp">Des histoires vraies, sans publicité, et de nouvelles qui arrivent sans cesse.</p>'+
     '<div class="pwprice"><b>'+esc(pr)+' <small>/ mois</small></b><span>Abonnement mensuel, renouvelé automatiquement jusqu\'à sa résiliation. Résiliable à tout moment.</span></div>'+
     '<button class="btn red" id="pwgo">S\'abonner</button><button class="pwr" id="pwrs">Restaurer mes achats</button>'+
     '<p class="pwt">'+esc(w.renew)+'</p>'+
@@ -5025,7 +5025,6 @@ function onbRender(partial){
   h+='<div class="ob-top">'+(st>0?'<button class="ob-back" data-onb="prev" aria-label="Précédent">'+IC.back+'</button>':'')+'<span class="ob-bar"><i style="width:'+Math.round((st+1)/N*100)+'%"></i></span>'+(st<N-1?'<button class="ob-skip" data-onb="skip">Passer</button>':'<span></span>')+'</div><div class="ob-body" id="obbody">';
   if(st===0){
     h+='<div class="ob-orb"></div><div class="ob-kick">Bienvenue dans OPSIS</div><h2>Des histoires <em>vraies</em>, jusqu\'au bout</h2><p class="ob-sub" style="margin-top:10px">The world is made of stories.</p>'+
-      '<div class="ob-durs"><div><b>3</b><small>minutes</small></div><div><b>7</b><small>minutes</small></div><div><b>12</b><small>minutes</small></div></div>'+
       '<p class="ob-cnt" style="margin-top:16px">Prenez l\'app en main en '+GUIDE.length+' cartes, et réglez-la à votre goût au passage.</p>';
   }else if(g<GUIDE.length){
     var c=GUIDE[g],set=onbSet(g);
