@@ -97,6 +97,15 @@ OVL.forEach((n,i)=>{if(ovl[i])wr('app/data/'+n,JSON.stringify(ovl[i]));});
   const m={schema:1,t:old.v===v?old.t:Math.max(Date.now(),(old.t||0)+1),v,covers:cv,n};p.v=v;
   wr('data/version.json',JSON.stringify(m));wr('app/data/version.json',JSON.stringify(m));wr('app/data/pack.json',JSON.stringify(p));
 })();
+/* mise à jour du design dans l'app native : shell.txt (la page) + shell.json (t ne change que si la page change).
+   api = version des fonctions natives nécessaires (native.config.json : shellApi) : une app plus ancienne ignore une page qui en demande davantage. */
+(function(){
+  const html=rd('app/index.html'),v=crypto.createHash('sha1').update(html).digest('hex').slice(0,12);
+  let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<html.length;i++){const c=html.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677);}
+  let old={},api=1;try{old=JSON.parse(rd('data/shell.json'));}catch(e){}try{api=JSON.parse(rd('native/native.config.json')).shellApi||1;}catch(e){}
+  const m=JSON.stringify({schema:1,api,t:old.v===v?old.t:Math.max(Date.now(),(old.t||0)+1),v,len:html.length,h:(a>>>0).toString(16)+'-'+(b>>>0).toString(16)});
+  wr('data/shell.json',m);wr('app/data/shell.json',m);wr('app/data/shell.txt',html);
+})();
 let feed='{"rows":[]}';try{feed=rd('data/feed.json');JSON.parse(feed);}catch(e){feed='{"rows":[]}';}
 wr('app/data/feed.json',feed);   /* histoires publiées après l'instantané : voir tools/publish.js */
 wr('app/manifest.webmanifest',JSON.stringify({name:'OPSIS',short_name:'OPSIS',description:'The world is made of stories.',start_url:'./',scope:'./',display:'standalone',orientation:'portrait',background_color:'#09090A',theme_color:'#09090A',lang:'fr',shortcuts:[{name:"L'histoire du jour",short_name:'Du jour',url:'./?go=jour'},{name:'Une histoire au hasard',short_name:'Au hasard',url:'./?go=hasard'}],icons:[{src:'icons/icon-192.png',sizes:'192x192',type:'image/png',purpose:'any maskable'},{src:'icons/icon-512.png',sizes:'512x512',type:'image/png',purpose:'any maskable'}]},null,2));

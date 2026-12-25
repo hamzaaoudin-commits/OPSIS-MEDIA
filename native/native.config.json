@@ -8,6 +8,7 @@
   "googleIosClientId": "",
   "launchDate": "2027-01-04",
   "serviceWorker": false,
+  "shellApi": 1,
   "feedUrl": "https://opsis-alpha.vercel.app/data/feed.json",
   "packUrl": "https://opsis-alpha.vercel.app/data/",
   "siteUrl": "https://opsis-alpha.vercel.app"

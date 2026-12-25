@@ -3,7 +3,7 @@
 Le code de l'application est le même que celui du site (`app/`). Ce dossier l'enveloppe dans deux vraies applications.
 
 ## Nouvelles histoires : aucune mise à jour d'app
-Les stores ne sont jamais à repasser pour ajouter une histoire. L'app embarque un instantané (lisible hors ligne dès l'installation), puis lit au démarrage le flux `data/feed.json` hébergé avec le site (`feedUrl` dans `native.config.json`) et en garde une copie sur le téléphone. Publier = `node tools/publish.js histoire.json`, reconstruire, déployer le site : l'histoire apparaît dans l'app à sa date de publication. Voir `docs/PUBLISH.md`. On ne republie l'app dans les stores que pour changer son code ou son design.
+Les stores ne sont jamais à repasser pour ajouter une histoire. L'app embarque un instantané (lisible hors ligne dès l'installation), puis lit au démarrage le flux `data/feed.json` hébergé avec le site (`feedUrl` dans `native.config.json`) et en garde une copie sur le téléphone. Publier = `node tools/publish.js histoire.json`, reconstruire, déployer le site : l'histoire apparaît dans l'app à sa date de publication. Voir `docs/PUBLISH.md`. Le design se met à jour de la même façon (voir plus bas).
 
 ## Comptes à ouvrir (une seule fois)
 | Service | Prix | Pour quoi |
@@ -58,4 +58,8 @@ npm run sync                   # copie le web dans www/ et synchronise iOS/Andro
 Modifier le web → `node tools/build.js` → `cd native && npm run sync` → ré-archiver, incrémenter la version/build.
 
 ## Mise à jour des histoires sans passer par les stores
-Après toute modification d'histoire : `npm run pack` à la racine (textes et widget), puis publier `app/widget/*`, `app/index.html`, `app/sw.js` et `app/data/*.json` (dont `version.json` et `pack.json`) sur opsis-alpha.vercel.app. Les apps téléchargent le paquet à l'ouverture et l'affichent à l'ouverture suivante. Seuls les textes et couvertures passent par là : le design et les fonctions demandent une mise à jour par les stores.
+Après toute modification d'histoire : `npm run pack` à la racine (textes et widget), puis publier `app/widget/*`, `app/index.html`, `app/sw.js` et `app/data/*.json` (dont `version.json` et `pack.json`) sur opsis-alpha.vercel.app. Les apps téléchargent le paquet à l'ouverture et l'affichent à l'ouverture suivante. 
+
+## Mise à jour du design sans passer par les stores
+La page (`app/index.html`) est publiée aussi en `app/data/shell.txt`, avec sa version `app/data/shell.json` (générées par le build). L'app la télécharge à l'ouverture et l'affiche à l'ouverture suivante. Une page qui n'arrive pas à démarrer est écartée et l'app revient à la version précédente, sinon à celle livrée (`native/scripts/shell-boot.js`).
+Il faut repasser par les stores seulement pour : une nouvelle fonction native (nouveau plugin, widget, icône, autorisation ; augmenter alors `shellApi` dans `native.config.json`), un nouveau fichier de police, ou un changement de prix ou de nature de l'app (règles d'Apple et de Google).
