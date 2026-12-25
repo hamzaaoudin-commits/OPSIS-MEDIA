@@ -107,3 +107,5 @@ add('tm16',at(100,214,1.150,E(0,2,30,4,'#000',.5),G('translate(-28 -34) rotate(-
 add('vc17',*[q(x,y,h,l,c,'walk',-1,hat=ha,hc='#120A08',rim='#FFD98A',big=False,sk='#2A160E',hair='#120A08') for x,y,h,l,c,ha in((26,226,58,'coat','#1E1418','f'),(56,222,54,'coat','#4A1E2A',None),(88,227,59,'suit','#1A2030','f'),(120,223,55,'coat','#5A3A14',None),(152,227,58,'suit','#241A16','f'),(182,222,54,'coat','#1E3A3A',None))])
 
 e('cs21',rm=[12],end=at(70,134,1.1,glow(0,-14,44,'#C9D9F0',.3),P('M-30 0 Q-30 -30 0 -33 Q30 -30 30 0 Q20 -7 10 0 Q0 -7 -10 0 Q-20 -7 -30 0Z','#F4ECD6'),P('M5 -32.500 Q30 -30 30 0 Q20 -7 10 0 Q14 -20 5 -32.500Z','#C9BE9E'),P('M-10 0 Q-12 -22 -4 -33 L4 -33 Q12 -22 10 0 Q0 -7 -10 0Z','#E8783A'),L('M-30 0 L0 36 M-10 0 L0 36 M10 0 L0 36 M30 0 L0 36','#E9EEF4',.9),fig(0,68,38,'suit','#566690','up',view='b',rim='#F0F4FF',big=False,sk='#C99A78',hair='#1A1420',shirt='#566690',pants='#46547A'),R(4,45,9,7,'#C98A3A',1)))
+
+OUT['pn28']=A['pn28~0'] # le radar : version préférée par Hamza
