@@ -279,7 +279,7 @@ struct VueWidget: View {
         }
     }
 
-    /// large : la vraie couverture (titre et durée dessus) et tout le synopsis à côté, sur les couleurs de la quatrième
+    /// large : la vraie couverture (titre et durée dessus) et le début du synopsis à côté, sur les couleurs de la quatrième
     private var moyen: some View {
         let encreTexte = e.histoire?.clair == true ? Color(red: 20 / 255, green: 18 / 255, blue: 16 / 255) : os
         return GeometryReader { g in
@@ -291,7 +291,8 @@ struct VueWidget: View {
                 VStack(alignment: .leading, spacing: 4) {
                     Text("HISTOIRE DU JOUR").font(texte(9.5)).kerning(0.6).foregroundColor(encreTexte.opacity(0.75)).lineLimit(1)
                     Text(e.histoire?.synopsis ?? e.histoire?.titre ?? "Votre histoire du jour").font(lecture(17)).lineSpacing(1.5).foregroundColor(encreTexte)
-                        .minimumScaleFactor(0.5)
+                        // 7 lignes au plus, jamais sous 13,6 pt : au-delà, « … »
+                        .lineLimit(7).truncationMode(.tail).minimumScaleFactor(0.8)
                         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
                 }
                 .padding(.vertical, 5)

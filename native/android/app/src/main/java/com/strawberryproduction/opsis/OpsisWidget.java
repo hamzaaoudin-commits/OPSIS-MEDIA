@@ -351,7 +351,7 @@ public class OpsisWidget extends AppWidgetProvider {
             k.drawText(TextUtils.ellipsize("HISTOIRE DU JOUR", p, lt, TextUtils.TruncateAt.END).toString(), x, y - p.ascent() * 0.8f, p);
             y += p.getTextSize() * 1.45f;
             String texte = h == null ? "Votre histoire du jour" : h.synopsis.isEmpty() ? h.titre : h.synopsis;
-            StaticLayout s = resume(texte, police(c, R.font.opsis_lecture), encre, 18 * d, 9.5f * d, lt, ht - y - (bas ? 7 : 11) * d);
+            StaticLayout s = resume(texte, police(c, R.font.opsis_lecture), encre, 18 * d, 14 * d, lt, ht - y - (bas ? 7 : 11) * d);
             k.save();
             k.translate(x, y);
             s.draw(k);
@@ -429,10 +429,10 @@ public class OpsisWidget extends AppWidgetProvider {
         }
     }
 
-    /** le synopsis entier, à la plus grande taille qui tient ; s'il ne tient vraiment pas, il finit par « … » */
+    /** 7 lignes au plus : la plus grande taille où tout tient, sans descendre sous « min » ; au-delà, « … » */
     private static StaticLayout resume(String s, Typeface t, int couleur, float max, float min, float largeur, float hauteur) {
         float taille = max;
-        int lignes = Integer.MAX_VALUE;
+        int lignes = 7;
         while (true) {
             StaticLayout l = StaticLayout.Builder.obtain(s, 0, s.length(), pinceau(t, taille, couleur), Math.max(1, (int) largeur))
                 .setIncludePad(false)
@@ -442,9 +442,11 @@ public class OpsisWidget extends AppWidgetProvider {
                 .setMaxLines(lignes)
                 .setEllipsize(TextUtils.TruncateAt.END)
                 .build();
-            if (l.getHeight() <= hauteur || lignes == 1) return l;
+            boolean coupe = l.getLineCount() > 0 && l.getEllipsisCount(l.getLineCount() - 1) > 0;
+            boolean tient = l.getHeight() <= hauteur;
+            if (tient && (!coupe || taille <= min) || lignes == 1 && taille <= min) return l;
             if (taille > min) taille = Math.max(min, taille - max * 0.02f);
-            else lignes = Math.max(1, lignes == Integer.MAX_VALUE ? (int) (hauteur * l.getLineCount() / l.getHeight()) : lignes - 1);
+            else lignes--;
         }
     }
 
