@@ -1244,7 +1244,7 @@ var SN="Jusqu'à la chute",BIDS=[],BP=[];
   all.forEach(function(p,k){
     var ch=chOf(p.n),cp=B.chapters[ch],body=p.body.slice();
     add(p.id,{p:p.id,kind:'Portrait',min:mins(p.words+(body.length>p.body.length?0:0)),series:SN,terr:'Destins',title:p.name,sub:p.sub,
-      meta:[p.dates,p.country,p.job].join(' · '),klabel:'PORTRAIT '+p.n+' SUR 52 · CHAPITRE '+(ch+1),
+      meta:[p.dates,p.country,p.job].join(' · '),klabel:'PORTRAIT '+(k+1)+' SUR '+all.length+' · CHAPITRE '+(ch+1),
       body:body,quote:p.sub,no:'JC'+('0'+p.n).slice(-2),c:CHA[ch],syn:syn(p.body),book:1,src:BSRC[p.name],ch:ch+1,
       next:k<all.length-1?all[k+1].id:'pt53'});
   });
@@ -2094,15 +2094,15 @@ function epTile(id,withYear,ns){
   return tile({p:st.p,t:st.title,s:lab+' · '+st.min+' min',nosub:!!ns,attr:'data-pick="'+id+'"',badge:S.read[id]?'<span class="read">Lu</span>':'<span class="num">'+st.min+' MIN</span>'});
 }
 var THSUB={
- icons:[{n:'Musique et scène',ids:['pt01','pt02','pt03','pt11','pt12','pt13','pt14','pt17','pt18','pt20','pt22','pt50','pt52','pt53']},{n:'Cinéma et télévision',ids:['pt04','pt05','pt15','pt23','pt24','pt48','pt49']},{n:'Champions',ids:['pt06','pt08','pt09','pt10','pt29','pt30','pt31','pt32','pt43','pt47','pt51','sp08','sp09','sp15','sp19','ld25']},{n:'Art, mode et lettres',ids:['pt25','pt26','pt27','pr13','fa11','im23','lc07']},{n:'Fortunes',ids:['pt19','pt21','pt35','pt36','pt37','pt40']},{n:'Figures de l\'Histoire',ids:['pr01','pr02','pr04','pr19','ld21','ld23','di23','ev08','ev20','ev24','fa22','es01','es09','es10','pt16']},{n:'Savants et pionniers',ids:['sc13','pt28']}],
+ icons:[{n:'Musique et scène',ids:['pt01','pt02','pt03','pt11','pt12','pt13','pt14','pt17','pt18','pt20','pt22','pt50','pt52','pt53']},{n:'Cinéma et télévision',ids:['pt04','pt15','pt23','pt24','pt48','pt49']},{n:'Champions',ids:['pt06','pt08','pt10','pt29','pt30','pt31','pt43','pt47','pt51','sp08','sp09','sp15','sp19','ld25']},{n:'Art, mode et lettres',ids:['pt25','pt26','pt27','pr13','fa11','im23','lc07']},{n:'Fortunes',ids:['pt19','pt21','pt35','pt36','pt40']},{n:'Figures de l\'Histoire',ids:['ev08','ev24','fa22','pt16']},{n:'Savants et pionniers',ids:['sc13','pt28']}],
  brands:[{n:'Naissances et paris',ids:['pt00','lc03','mq26','mq27','mq28','mq30']},{n:'Crises et chutes',ids:['mq22','lc06','pt38','mq29']}],
  discovery:[{n:'Médecine et vivant',ids:['sc01','sc02','sc05','sc08','sc10']},{n:'Matière, Terre et écritures',ids:['sc03','sc12','ce06']},{n:'Machines qui pensent',ids:['du21','du23']}],
  culture:[{n:'Tournages',ids:['tm01','tm06','tm07','tm16','tm17','tm18','lc05','lc16']},{n:'Héros et jeux',ids:['lc02','lc14']},{n:'Livres',ids:['pr29']}],
  crime:[{n:'Escroqueries',ids:['ar01','ar04','ar06','ar07','ar15','ar28','ar29','pe01','pt33','pt34','pt39','pt41','pt42']},{n:'Imposteurs',ids:['ar10','ar13','ar24','ar25','im01','im02','im10','im16','im25','im27','im30']},{n:'Faussaires',ids:['ar18','ar19','fa01','fa03','fa04','fa12','fa15','fa18']},{n:'Casses et vols',ids:['cs01','cs04','cs05','cs06','cs21','cs29','cs30','ev03']},{n:'Meurtres et procès',ids:['pr14','pr22','pt44','pt45','pt46']}],
- power:[{n:'Espions et traîtres',ids:['es03','es05','es06','es08','es11','es13','es15','es16','es17','es18','es30']},{n:'Opérations secrètes',ids:['es07','es14','es21','es29','fa21']},{n:'Au bord du gouffre',ids:['pn28','pr09']}],
+ power:[{n:'Espions et traîtres',ids:['es03','es05','es06','es08','es11','es13','es15','es16','es17','es18','es30','es01','es09','es10']},{n:'Opérations secrètes',ids:['es07','es14','es21','es29','fa21','di23','ev20']},{n:'Au bord du gouffre',ids:['pn28','pr09']}],
  adventure:[{n:'Glace et sommets',ids:['ex03','ex08','ex09','ex10','ex23','sv01','sv06','sv07','sv08','sv09','sv10','sv15']},{n:'En mer',ids:['ex11','ex12','sv02','sv03','sv04','sv05','sv17']},{n:'Ciel et espace',ids:['ex24','pn25','sv29','sv30','sv14']},{n:'Déserts, forêts et grottes',ids:['ex17','ex19','ex27','sv16','sv18','sv28']},{n:'Évasions',ids:['ev01','ev02','ev04','ev06','ev16','ev19','ev21','ev22','ev23','ev28']},{n:'Exploits sportifs',ids:['sp11','vc01','vc06']},{n:'Seuls contre tout',ids:['sv20','sv22','sv02','sv10','sv14','sv28']}],
  world:[{n:'Îles',ids:['wd02','wd03','wd04','wd05','wd07']},{n:'Villes et villages',ids:['wd01','wd06','wd08','wd09','wd10']}],
- history:[{n:'Batailles et révoltes',ids:['vc14','ev29']},{n:'Droits et libertés',ids:['vc17','sp10','pr23','pr24']},{n:'Affaires et catastrophes',ids:['es02','es25','pr05','ld30']}]
+ history:[{n:'Batailles et révoltes',ids:['vc14','ev29']},{n:'Droits et libertés',ids:['vc17','sp10','pr23','pr24']},{n:'Affaires et catastrophes',ids:['es02','es25','pr05','ld30','pr01','pr02','pr04','pr19','ld21','ld23']}]
 };
 var SUBOF=null;
 function subOf(id){if(!SUBOF){SUBOF={};Object.keys(THSUB).forEach(function(k){THSUB[k].forEach(function(g){g.ids.forEach(function(i){if(!SUBOF[i])SUBOF[i]=g.n;});});});}return SUBOF[id]||'';}
@@ -2781,7 +2781,7 @@ function serieC(){
   list+='<div class="chead"><h2 class="acte"><small>ÉPILOGUE</small>L\'histoire qui s\'écrit encore</h2></div>'+row('pt53');
   return '<div class="rbar"><button class="circle" data-back aria-label="Retour">'+IC.back+'</button></div>'+
     '<div class="rhero">'+poster(SERIE.p)+'<div class="shade"></div></div>'+
-    '<div class="rhead"><p class="k">SÉRIE · DESTINS · 52 PORTRAITS</p><h1>Jusqu\'à la chute</h1><p class="m">'+esc(SERIE.desc)+'</p>'+
+    '<div class="rhead"><p class="k">SÉRIE · DESTINS</p><h1>Jusqu\'à la chute</h1><p class="m">'+esc(SERIE.desc)+'</p>'+
     '<div class="cta" style="margin-top:18px"><button class="btn light" data-open="'+(nxt||'pt00')+'">'+IC.play+(nRead?'Reprendre':'Commencer')+'</button></div>'+
     '<p class="prg">'+nRead+' lus sur '+BP.length+' portraits</p></div>'+
     '<div class="eps">'+list+'</div><div style="height:60px"></div>';
@@ -2986,7 +2986,7 @@ function pickData(key){
   if(key.indexOf('col:')===0){var ck=key.slice(4),cc=COLLS.filter(function(x){return x.k===ck;})[0]||{k:ck,n:'',ids:[],d:''},ci=COLLS.indexOf(cc),n=cc.ids.filter(vis).length,sx=COLLSC[ck]||[];
     return {p:'c_'+ck,c:sx[1]||'#D2232C',no:String(ci+1).padStart(2,'0'),front:cc.n,title:cc.n,meta:'Collection · '+n+(n>1?' histoires':' histoire'),syn:COLB[ck]||cc.d,nofmt:1,acts:colActs(ck)};}
   if(key==='serie'){return {p:'chute',c:'#F04A50',no:'S01',front:"Jusqu'à la chute",title:"Jusqu'à la chute",
-    meta:'Série · Destins · 52 portraits',syn:SERIE.desc,tag:'Ils ont gagné. Voici ce que ça leur a coûté.',fmt:'Série',
+    meta:'Série · Destins',syn:SERIE.desc,tag:'Ils ont gagné. Voici ce que ça leur a coûté.',fmt:'Série',
     acts:'<button class="btn light" data-go="serie">'+IC.play+'Voir la série</button>'};}
   if(key==='serieK'){return {p:'csserie',c:'#9FD3EA',no:'S03',front:"Le casse du siècle",title:"Le casse du siècle",
     meta:'Série · Arnaques · 18 histoires',syn:"Dix-huit vols spectaculaires, du train postal de 1963 aux coffres de Gelsenkirchen en 2025. Chacun sépare ce qui est établi, ce qui reste contesté et ce que personne ne sait encore.",tag:"Le plan était parfait. Presque.",fmt:'Série',
@@ -3548,7 +3548,7 @@ var COLLS=[
  {k:'marques2',n:'Marques au bord du gouffre',d:'Refus de Netflix, plateforme en feu, retour à la brique : les décisions qui ont failli tout coûter.',ids:['mq02','mq06','mq09','mq10','mq12','mq18','mq03','mq08','fi11','fi16','fi17','ar29']},
  {k:'erreurs',n:'Les erreurs qui ont fait l\'histoire',d:'Un ordre ambigu, un joint défaillant, une baie mal choisie : quand un détail décide du reste.',ids:['fi26','fi27','fi28','fi30','pn01','pn26','ld30','ld27','fi24','fi11','pn28']},
  {k:'sport',n:'Légendes du sport',d:'Duels, victoires impossibles et mains de Dieu : ce que le sport garde de ses plus grands soirs.',ids:['du01','du08','du20','du26','du30','vc01','vc02','vc06','vc17','vc19']},
- {k:'ombres',n:'Champions et leurs ombres',d:'Maradona, Pantani, Armstrong, Biles : ce qu\'il y avait derrière les podiums.',ids:['pt06','pt08','pt09','pt10','pt29','pt30','pt31','pt32','pt43','pt46','pt47','pt51']},
+ {k:'ombres',n:'Champions et leurs ombres',d:'Maradona, Pantani, Armstrong, Biles : ce qu\'il y avait derrière les podiums.',ids:['pt06','pt08','pt10','pt29','pt30','pt31','pt43','pt46','pt47','pt51']},
  {k:'musique',n:'La musique en coulisses',d:'Voix, studios, succès et gouffres : des musiciens vus au moment où tout a basculé.',ids:['pt11','pt12','pt13','pt14','pt17','pt18','pt20','pt22','pt50','pt52','pt53','pt02']},
  {k:'espions',n:'Espions et agents doubles',d:'Mata Hari à Argo : le monde de l\'ombre au complet, des agents aux traîtres.',ids:['es01','es02','es03','es05','es06','es07','es08','es09','es10','es11','es13','es14','es15','es16','es17','es18','es21','es25','es29','es30','ce02']},
  {k:'evasions',n:'Les grandes évasions',d:'Coffres à livres, tunnels, ballons, vapeurs volés : s\'échapper, par tous les moyens.',ids:['ev01','ev02','ev03','ev04','ev06','ev08','ev12','ev14','ev16','ev19','ev20','ev21','ev22','ev23','ev24','ev28','ev29']},
