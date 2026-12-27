@@ -420,6 +420,8 @@
   .rhead h1{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:52px;line-height:.9;margin-top:8px}
   .rhead .m{font-size:14px;color:var(--dim);margin-top:12px}
   .setmode,#settingsbox{touch-action:pan-x pan-y}
+  #settingsbox .grab,#settingsbox .sth{touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+  #settingsbox .grab{position:relative}#settingsbox .grab::before{content:"";position:absolute;left:-90px;right:-90px;top:-14px;bottom:-14px}
   .rtext{padding:26px var(--rpad,24px) 10px;font-family:var(--serif);font-size:var(--fs);line-height:1.72;color:#E4DDD1}
   .rtext p+p{margin-top:1em}
   .rtext p:first-child::first-letter{font-family:var(--disp);font-weight:900;font-size:3.3em;float:left;line-height:.82;margin:.06em .1em 0 0;color:var(--scx,var(--red-type))}
@@ -3411,6 +3413,15 @@ fxs.addEventListener('click',function(e){
 
 /* ---------- réglages ---------- */
 var setBox=document.getElementById('settingsbox');
+/* la poignée grise (et le titre) se tirent vers le bas pour fermer la feuille */
+(function(){var d=null;
+  setBox.addEventListener('pointerdown',function(e){if(!e.target.closest('.grab,.sth')||setBox.scrollTop>4)return;d={y:e.clientY,t:Date.now(),dy:0,id:e.pointerId};try{setBox.setPointerCapture(e.pointerId);}catch(x){}setBox.style.transition='none';});
+  setBox.addEventListener('pointermove',function(e){if(!d||e.pointerId!==d.id)return;d.dy=Math.max(0,e.clientY-d.y);setBox.style.transform=d.dy?'translateY('+d.dy+'px)':'';});
+  function end(e){if(!d||e.pointerId!==d.id)return;var k=d;d=null;setBox.style.transition='';setBox.offsetHeight;
+    if(e.type==='pointerup'&&(k.dy>90||(k.dy>30&&k.dy/(Date.now()-k.t||1)>.5)))setBox.parentNode.classList.remove('show');
+    setBox.style.transform='';}
+  setBox.addEventListener('pointerup',end);setBox.addEventListener('pointercancel',end);
+})();
 /* réglages : ni pincement ni double-tap ne grossissent la page (un zoom déjà présent peut toujours être réduit) */
 function inSettings(){var t=S.stack[S.stack.length-1];return setBox.parentNode.classList.contains('show')||(!!t&&t.type==='set');}
 function noZoom(e){if(!inSettings()||!e.cancelable)return;var z=window.visualViewport?window.visualViewport.scale:1;if(z<=1.01||e.scale>1)e.preventDefault();}
