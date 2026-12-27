@@ -4317,8 +4317,8 @@ function wrDraw(w,done){
       c.fillStyle='#EDE6DA';c.font=ff(900,i?56:76,D);c.fillText(String(i+1),p[0]+14,p[1]+(i?52:70));});
     var sy=1440;c.fillStyle='#EDE6DA';
     [[String(w.n),'histoires lues'],[wrTime(w.min),'de lecture'],[String(w.days),'jours']].forEach(function(x,i){var px=80+i*330;c.font=ff(900,104,D);c.fillText(x[0],px,sy+60);c.fillStyle='#d8d2c7';c.font=ff(400,30,U);c.fillText(x[1],px,sy+108);c.fillStyle='#EDE6DA';});
-    c.font=ff(900,66,D);c.fillStyle='#EDE6DA';var om=c.measureText('OPSIS'),oh=om.actualBoundingBoxAscent||46,by=1830;c.fillText('OPSIS',80,by);
-    c.fillStyle='#d8d2c7';c.font=ff(400,30,U);var pm=c.measureText('The world is made of stories'),ph=pm.actualBoundingBoxAscent||22;c.fillText('The world is made of stories',80+om.width+34,by-oh/2+ph/2);
+    c.font=ff(900,66,D);c.fillStyle='#EDE6DA';var om=c.measureText('OPSIS'),oh=om.actualBoundingBoxAscent||46,by=1830,tg='The world is made of stories';c.font=ff(400,30,U);var fx=540-(om.width+34+c.measureText(tg).width)/2;c.fillStyle='#EDE6DA';c.font=ff(900,66,D);c.fillText('OPSIS',fx,by);
+    c.fillStyle='#d8d2c7';c.font=ff(400,30,U);var pm=c.measureText('The world is made of stories'),ph=pm.actualBoundingBoxAscent||22;c.fillText(tg,fx+om.width+34,by-oh/2+ph/2);
     done(cv);
   });
 }
