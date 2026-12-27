@@ -536,7 +536,7 @@
   .wr .wrev[data-k="0"] .wl0,.wr .wrev[data-k="1"] .wl1,.wr .wrev[data-k="2"] .wl2,.wr .wrev[data-k="3"] .wl3{opacity:1}
   .wr .wrev.shk .wl{animation:wshk .34s ease}@keyframes wshk{20%{transform:translateX(-9px) rotate(-3deg)}50%{transform:translateX(8px) rotate(2.4deg)}80%{transform:translateX(-4px) rotate(-1deg)}}
   .wr .rvd .wrev .wemb{opacity:1;transform:none}.wr .rvd .wrev .wl3{opacity:0;transform:translateY(40px) scale(1.12);transition:opacity .45s,transform .55s ease;animation:none}
-  .wr .wsecret>*{opacity:0;transform:translateY(18px);transition:opacity .45s ease .35s,transform .45s ease .35s}.wr .rvd .wsecret>*{opacity:1;transform:none}
+  .wr .wsecret>*{opacity:0;transform:translateY(18px);transition:opacity .4s ease .15s,transform .4s ease .15s}.wr .rvd .wsecret>*{opacity:1;transform:none}
   .wr .wtapx{font:700 13px var(--ui);letter-spacing:1.4px;text-transform:uppercase;text-align:center;margin:0 auto;height:0;position:relative;top:-92px}.wr .wtapx span{display:flex;gap:8px;justify-content:center;margin-top:12px}.wr .wtapx i{width:10px;height:10px;border-radius:50%;border:2px solid #09090A}.wr .wtapx i.on{background:#09090A}.wr .rvd .wtapx{visibility:hidden}.wr .rvd .wtapx.go{visibility:visible;top:22px;animation:wcont .6s ease both!important}@keyframes wcont{from{opacity:0;transform:none}to{opacity:.7;transform:none}}
   @media (prefers-reduced-motion:reduce){.wr .wrev.shk .wl{animation:none}}
   .wr .wemb{display:block;width:100%;height:min(46vh,400px);flex:none;overflow:visible;margin-top:14px}.wr .wan{font-size:clamp(44px,14vw,70px);text-align:center;margin-top:18px}.wr .wp.wad{text-align:center;font-weight:600;margin:12px auto 0;font-size:19px}
@@ -4281,8 +4281,8 @@ function wrTap(el){var k=+el.dataset.k+1;if(k>3)return;el.dataset.k=k;var sec=el
   if(k<3)return;el.removeAttribute('role');el.removeAttribute('tabindex');el.removeAttribute('aria-label');clearTimeout(WR.t);
   /* l'écran reste bloqué pendant l'ouverture, puis attend un toucher : les tapotements en rafale ne sautent rien */
   var s=WR.sl[WR.i];s.hold=1;
-  setTimeout(function(){sec.classList.add('rvd');},1100);
-  setTimeout(function(){s.rev=0;var h=sec.querySelector('.wtapx');if(h){h.textContent='Touchez pour continuer';h.classList.add('go');}},3200);}
+  setTimeout(function(){sec.classList.add('rvd');},450);
+  setTimeout(function(){s.rev=0;var h=sec.querySelector('.wtapx');if(h){h.textContent='Touchez pour continuer';h.classList.add('go');}},1800);}
 function wrShow(i){
   if(!WR)return;if(i<0)i=0;if(i>=WR.n)return;
   WR.i=i;clearTimeout(WR.t);
