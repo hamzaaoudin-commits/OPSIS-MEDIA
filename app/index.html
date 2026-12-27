@@ -440,6 +440,7 @@
   .rhead .k{font-size:13px;font-weight:700;color:var(--scx,var(--red-type))}
   .rhead h1{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:52px;line-height:.9;margin-top:8px}
   .rhead .m{font-size:14px;color:var(--dim);margin-top:12px}
+  .setmode,#settingsbox{touch-action:pan-x pan-y}
   .rtext{padding:26px var(--rpad,24px) 10px;font-family:var(--serif);font-size:var(--fs);line-height:1.72;color:#E4DDD1}
   .rtext p+p{margin-top:1em}
   .rtext p:first-child::first-letter{font-family:var(--disp);font-weight:900;font-size:3.3em;float:left;line-height:.82;margin:.06em .1em 0 0;color:var(--scx,var(--red-type))}
@@ -2952,7 +2953,7 @@ function closeOverlay(){
 window.addEventListener('popstate',function(){if(closeOverlay()){try{history.pushState({o:S.stack.length},'');}catch(e){}return;}if(S.stack.length)doBack();});
 function doBack(){S.stack.pop();selBar.classList.remove('on');if(S.stack.length)renderLayer();else{CEL=null;if(AU.on)auStop();lv.classList.remove('focus','peek');layer.classList.remove('in');var y=main.scrollTop;renderMain();main.scrollTop=y;}}
 function bindLayer(top){
-  lv.classList.toggle('bookmode',top.type==='read'&&S.mode==='book');lv.classList.toggle('focus',top.type==='read'&&!!S.focus);lv.classList.remove('peek');if(top.type==='read'&&!S.x.fh){S.x.fh=1;setTimeout(function(){toast('Touchez le texte pour revoir les barres');},900);}selBar.classList.remove('on');
+  lv.classList.toggle('setmode',top.type==='set');lv.classList.toggle('bookmode',top.type==='read'&&S.mode==='book');lv.classList.toggle('focus',top.type==='read'&&!!S.focus);lv.classList.remove('peek');if(top.type==='read'&&!S.x.fh){S.x.fh=1;setTimeout(function(){toast('Touchez le texte pour revoir les barres');},900);}selBar.classList.remove('on');
   if(AU.on&&(top.type!=='read'||top.id!==AU.id))auStop();
   if(top.type==='read'&&STORIES[top.id]&&STORIES[top.id].c)lv.style.setProperty('--sc',STORIES[top.id].c);else lv.style.removeProperty('--sc');
   var ou=lv.querySelector('.outro');if(ou){if(S.mode==='book'||!('IntersectionObserver' in window))ou.classList.add('on');else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.disconnect();}});},{root:lv,threshold:.3});io.observe(ou);}}
@@ -3416,6 +3417,10 @@ fxs.addEventListener('click',function(e){
 
 /* ---------- réglages ---------- */
 var setBox=document.getElementById('settingsbox');
+/* réglages : ni pincement ni double-tap ne grossissent la page (un zoom déjà présent peut toujours être réduit) */
+function inSettings(){var t=S.stack[S.stack.length-1];return setBox.parentNode.classList.contains('show')||(!!t&&t.type==='set');}
+function noZoom(e){if(!inSettings()||!e.cancelable)return;var z=window.visualViewport?window.visualViewport.scale:1;if(z<=1.01||e.scale>1)e.preventDefault();}
+document.addEventListener('gesturestart',noZoom,{passive:false});document.addEventListener('gesturechange',noZoom,{passive:false});
 function renderSettings(){var y=setBox.scrollTop;setBox.innerHTML=(SHEETFN||settings)();setBox.scrollTop=y;var t=S.stack[S.stack.length-1];if(t&&t.type==='set'&&!setBox.parentNode.classList.contains('show'))rerenderKeepScroll();}
 function openSettings(){SHEETFN=settings;renderSettings();setBox.parentNode.classList.add('show');}
 /* après un changement de réglage : la feuille si elle est ouverte, sinon la page de réglages */
