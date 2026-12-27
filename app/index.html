@@ -3439,7 +3439,9 @@ var setBox=document.getElementById('settingsbox');
   setBox.addEventListener('pointerdown',function(e){if(!e.target.closest('.grab,.sth')||setBox.scrollTop>4)return;d={y:e.clientY,t:Date.now(),dy:0,id:e.pointerId};try{setBox.setPointerCapture(e.pointerId);}catch(x){}setBox.style.transition='none';});
   setBox.addEventListener('pointermove',function(e){if(!d||e.pointerId!==d.id)return;d.dy=Math.max(0,e.clientY-d.y);setBox.style.transform=d.dy?'translateY('+d.dy+'px)':'';});
   function end(e){if(!d||e.pointerId!==d.id)return;var k=d;d=null;setBox.style.transition='';setBox.offsetHeight;
-    if(e.type==='pointerup'&&(k.dy>90||(k.dy>30&&k.dy/(Date.now()-k.t||1)>.5)))setBox.parentNode.classList.remove('show');
+    if(e.type==='pointerup'&&(k.dy>90||(k.dy>30&&k.dy/(Date.now()-k.t||1)>.5))){/* le panneau continue vers le bas en s'effaçant : il ne doit jamais remonter sur le texte */
+      setBox.style.transform='translateY(100%)';setBox.parentNode.classList.remove('show');
+      setTimeout(function(){if(!setBox.parentNode.classList.contains('show'))setBox.style.transform='';},400);return;}
     setBox.style.transform='';}
   setBox.addEventListener('pointerup',end);setBox.addEventListener('pointercancel',end);
 })();
@@ -3448,7 +3450,7 @@ function inSettings(){var t=S.stack[S.stack.length-1];return setBox.parentNode.c
 function noZoom(e){if(!inSettings()||!e.cancelable)return;var z=window.visualViewport?window.visualViewport.scale:1;if(z<=1.01||e.scale>1)e.preventDefault();}
 document.addEventListener('gesturestart',noZoom,{passive:false});document.addEventListener('gesturechange',noZoom,{passive:false});
 function renderSettings(){var y=setBox.scrollTop;setBox.innerHTML=(SHEETFN||settings)();setBox.scrollTop=y;var t=S.stack[S.stack.length-1];if(t&&t.type==='set'&&!setBox.parentNode.classList.contains('show'))rerenderKeepScroll();}
-function openSettings(){SHEETFN=settings;renderSettings();setBox.parentNode.classList.add('show');}
+function openSettings(){setBox.style.transform='';SHEETFN=settings;renderSettings();setBox.parentNode.classList.add('show');}
 /* après un changement de réglage : la feuille si elle est ouverte, sinon la page de réglages */
 function reSet(){if(setBox.parentNode.classList.contains('show'))renderSettings();else{var t=S.stack[S.stack.length-1];if(t&&(t.type==='set'||t.type==='lib'))rerenderKeepScroll();}}
 setBox.parentNode.addEventListener('click',function(e){if(e.target===setBox.parentNode)setBox.parentNode.classList.remove('show');});
@@ -4159,7 +4161,7 @@ function colSheet(id){
     '<div class="opt acctrow"><input id="newcol" maxlength="40" placeholder="Nom d\'une nouvelle collection" aria-label="Nom d\'une nouvelle collection"><button class="btn red sm" data-colnew="'+id+'">Créer</button></div>'+
     '<button class="btn light" data-closesettings style="width:100%;margin-top:18px">Terminé</button>';
 }
-function openSheet(fn){SHEETFN=fn;setBox.innerHTML=fn();setBox.parentNode.classList.add('show');setBox.scrollTop=0;}
+function openSheet(fn){setBox.style.transform='';SHEETFN=fn;setBox.innerHTML=fn();setBox.parentNode.classList.add('show');setBox.scrollTop=0;}
 
 /* ---------- citations, notes, carte ---------- */
 function quotes(){return S.x.quotes||(S.x.quotes=[]);}
