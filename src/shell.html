@@ -2999,7 +2999,7 @@ document.getElementById('phone').addEventListener('click',function(e){
   if(b.hasAttribute('data-closesettings')){setBox.parentNode.classList.remove('show');return;}
   if(d.toggle){S[d.toggle]=!S[d.toggle];reSet();return;}
   
-  if(d.fs){keepPos(function(){S.fs=Math.max(16,Math.min(24,S.fs+(+d.fs)));document.documentElement.style.setProperty('--fs',S.fs+'px');reSet();});return;}
+  if(d.fs){keepPos(function(){S.fs=Math.max(16,Math.min(40,S.fs+(+d.fs)*((+d.fs>0?S.fs>=24:S.fs>24)?2:1)));document.documentElement.style.setProperty('--fs',S.fs+'px');reSet();});return;}
   if(d.rm){S.mode=d.rm;reSet();if(isRead())rerenderMode();return;}
   if(d.len){S.len=+d.len;var tq2=S.stack[S.stack.length-1];reSet();if(tq2&&tq2.type==='read')rerenderMode();return;}
 });
