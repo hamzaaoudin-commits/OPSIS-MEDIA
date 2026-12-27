@@ -2285,13 +2285,28 @@ function settings(){
     '<button class="btn light" data-closesettings style="width:100%;margin-top:18px">Terminé</button>';
 }
 
+/* à l'écran, un long paragraphe devient plusieurs petits : coupure entre deux phrases seulement, jamais dans une citation, une parenthèse ou un italique ; le texte reste le même */
+function paraSplit(p){
+  if(p.length<260)return [p];
+  var re=/[.!?…](?:\s?[»”)])?\*? +(?=[A-ZÀÂÇÉÈÊÎÔÙÛŒ«“*])/g,out=[],from=0,m;
+  function even(t,c){return (t.split(c).length-1)%2===0;}
+  function closed(t,o,c){return t.split(o).length===t.split(c).length;}
+  while((m=re.exec(p))){
+    var end=m.index+m[0].length,t=p.slice(from,end).replace(/ +$/,'');
+    if(t.length<130||p.length-end<70)continue;
+    if(/(^|[\s('’«.-])([A-ZÉ]|MM|Mme|Mlle|Dr|St|Ste|Mr|Mrs|Jr|Sr|Me|Pr|av|env|vol|chap)\.$/.test(t))continue;
+    if(!closed(t,'«','»')||!closed(t,'(',')')||!closed(t,'“','”')||!even(t,'"')||!even(t,'*'))continue;
+    out.push(t);from=end;
+  }
+  out.push(p.slice(from));return out;
+}
 function bodyHTML(arr){
   return arr.map(function(p){var c=p.charAt(0);
     if(p==='*')return '<p class="orn" aria-hidden="true">❦</p>';
     if(c==='!')return '<p class="turn">'+esc(p.slice(1))+'</p>';
     if(c==='#')return '<h3 class="sec">'+esc(p.slice(1))+'</h3>';
     if(c==='@')return '<p class="dl">'+esc(p.slice(1))+'</p>';
-    return '<p>'+esc(p)+'</p>';}).join('').replace(/\*([^*<>\n]{1,120})\*/g,'<em>$1</em>');
+    return paraSplit(p).map(function(t){return '<p>'+esc(t)+'</p>';}).join('');}).join('').replace(/\*([^*<>\n]{1,120})\*/g,'<em>$1</em>');
 }
 function srcParse(t){
   var secs=[];
