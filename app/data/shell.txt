@@ -2092,7 +2092,7 @@ function apertureSVG(o){
     (o.ticks?'<g class="ticks" transform="rotate('+(o.tick||0)+')">'+ticks+'</g>':'');
 }
 function logoSVG(){return '<svg viewBox="-106 -106 212 212" aria-hidden="true">'+apertureSVG({open:.82,pupil:.62,rot:-34,ring:18,id:'H'})+'</svg>';}
-function libCount(){var n=0;Object.keys(S.saved).forEach(function(k){if(S.saved[k])n++;});Object.keys(S.follow).forEach(function(k){if(S.follow[k])n++;});return n;}
+function libCount(){return Object.keys(S.saved).filter(function(k){return S.saved[k]&&vis(k);}).length;}   /* même règle que « Ma liste » : une histoire retirée ne compte plus */
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
 /* facturation : le texte suit la boutique d'où vient l'appli (App Store, Google Play ou site) ; aucun prestataire de paiement externe n'est appelé dans l'appli des boutiques */
 function aboStatus(){var bl=OPSIS.billing,i=bl&&bl.info;
