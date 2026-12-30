@@ -1096,7 +1096,9 @@
   .fold .ffan span:nth-child(1){right:0;z-index:3;transform:rotate(7deg)}
   .fold .ffan span:nth-child(2){right:34px;top:4px;z-index:2}
   .fold .ffan span:nth-child(3){right:68px;top:8px;z-index:1;transform:rotate(-7deg)}
-  .ccol{position:relative;min-height:100%;overflow:hidden;display:flex;flex-direction:column;align-items:center;padding:100px 0 40px;--cw:min(264px,68vw,calc((100vh - 390px) * .667));--cw:min(264px,68vw,calc((100dvh - 390px) * .667))}
+  .ccol{position:relative;min-height:100%;overflow:hidden;display:flex;flex-direction:column;align-items:center;padding:100px 0 30px;--cw:min(264px,68vw,calc((100vh - 456px) * .667));--cw:min(264px,68vw,calc((100dvh - 456px) * .667))}
+  .ccol .chead{margin-top:0}
+  @media(max-height:700px){.ccol{--cw:min(206px,58vw)}.ccol .chead small{font-size:13.5px!important}}
   .ccol .cblur{position:absolute;inset:-60px;opacity:.34;filter:blur(38px);pointer-events:none}
   .ccol .cblur svg{width:100%;height:100%;display:block}
   .ccol .chead,.ccol .ccar,.ccol .cdots,.ccol .cgo,.ccol .chint{position:relative}
@@ -1104,7 +1106,7 @@
   .ccol .chead p{margin:0;color:var(--t);font:700 11px var(--ui);letter-spacing:.24em;text-transform:uppercase}
   .ccol .chead h1{margin:6px 0 0;font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:40px;line-height:.98}
   .ccol .chead h1.long{font-size:32px}
-  .ccol .chead small{display:block;font-size:13.5px;line-height:1.4;opacity:.8;margin-top:8px}
+  .ccol .chead small{display:block;font-family:var(--serif);font-size:15.5px;line-height:1.45;opacity:.86;margin-top:10px}
   .ccol .ccar{display:flex;gap:16px;width:100%;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px calc(50% - var(--cw) / 2) 14px;scrollbar-width:none;flex:none}
   .ccol .ccar::-webkit-scrollbar{display:none}
   .ccol .ccar.drag{scroll-snap-type:none}
@@ -1113,6 +1115,9 @@
   .ccol .cslide .fxs-face{display:block;border-radius:18px;background-color:#16161a;box-shadow:0 18px 40px rgba(0,0,0,.6)}
   .ccol .cslide .fxs-back{display:flex;text-align:left;background:linear-gradient(180deg,var(--g0,#17151b),var(--g1,#0e0d11))}
   .ccol .cslide .fxs-bc{transform:scale(.78);transform-origin:right bottom}
+  .ccol .cslide .fxs-back{padding:calc(var(--cw) * .068) calc(var(--cw) * .068) calc(var(--cw) * .053)}
+  .ccol .cslide .fxs-back h3{font-size:min(29px,calc(var(--cw) * .11));margin-top:calc(var(--cw) * .045)}
+  @media(max-height:700px){.ccol .cslide .fxs-meta{margin-bottom:6px;font-size:10px}.ccol .cslide .fxs-fm{display:none}.ccol .cslide .fxs-bk-bot{justify-content:flex-end;padding-top:4px}}
   .ccol .cslide.flip .fxs-in{transform:rotateY(180deg)}
   .ccol .cslide.flip .fxs-front{visibility:hidden}
   .ccol .cslide.flip .fxs-back{visibility:visible}
@@ -4116,6 +4121,14 @@ ombres:['night','#c8a2ff','#0b0912','#040308','twoface'],musique:['curtain','#ff
 decouvertes:['grid','#8fd3f4','#06101a','#02060a','bulb'],explorateurs:['sea','#f0a04b','#0a0907','#050403','flag'],xix:['city','#c9a86b','#0e0c08','#050403','book'],avant1700:['peaks','#d9b07a','#0e0b08','#050403','crown'],
 entredeux:['city','#f6d365','#120d06','#060403','dice'],seventies:['rays','#ff9f4a','#150a05','#070302','rings'],science:['grid','#7bd0c8','#06100f','#030707','chip'],identites:['curtain','#b9a6ff','#0e0b16','#05040a','mask']};
 /* l'intérieur d'une collection : les histoires une par une, à faire glisser */
+/* synopsis affiché en haut de la page d'une collection (plus long que la phrase des dossiers) */
+var COLSYN={
+  vie:"Des chanteurs, une princesse, un peintre, un footballeur, des patrons et un escroc : des vies que tout le monde croit connaître. Chaque histoire les reprend au moment où un choix, un don ou une faute les fait basculer. Et pose la même question : qu'auriez-vous fait à leur place ?",
+  revenus:"Une banquise, une corde coupée, une jungle, une coque retournée au fond de la mer : ils étaient là où l'on ne survit pas. Leurs histoires suivent les jours, parfois les mois, où il a fallu tenir sans savoir si quelqu'un les cherchait encore. Jusqu'au retour.",
+  evasions:"Un mur, une prison, un camp, un pays entier : tout a été conçu pour qu'ils ne sortent pas. Avec un ballon cousu en secret, un tunnel, des clés en bois ou un faux nom, ces femmes et ces hommes préparent l'impossible. La moindre erreur les condamne.",
+  coups:"Vendre un monument, inventer un pays, vider des coffres réputés inviolables, faire croire à des milliards qui n'existent pas. Voici les plans les plus audacieux, ceux qui les ont montés, ceux qui y ont cru, et le détail qui a parfois tout fait tomber.",
+  projecteurs:"Chanteurs, acteur, peintre, champions, princesse : le monde entier les regardait et croyait les connaître. Derrière les disques, les victoires et les photos, leurs histoires racontent ce que la célébrité leur a donné, ce qu'elle leur a pris, et comment ils ont tenu, ou non.",
+  seuls:"Un médecin que ses confrères ne croient pas, une chimiste oubliée, un officier qui refuse d'obéir à sa machine, une coureuse qu'on veut sortir de la course. Chacun a eu contre lui un métier, une armée ou un stade entier, et n'a pas reculé."};
 var CARPOS={};
 function colLayer(k){var c=COLLS.filter(function(x){return x.k===k;})[0];if(!c)return '';var sv=colSaved(k);
   var ids=c.ids,at=CARPOS[k];
@@ -4126,7 +4139,7 @@ function colLayer(k){var c=COLLS.filter(function(x){return x.k===k;})[0];if(!c)r
   var dots=ids.map(function(id,i){return '<i'+(i===at?' class="on"':'')+'></i>';}).join('');
   return '<div class="ccol" style="--t:'+colTint(k)+'" data-ck="'+k+'"><div class="cblur" data-art="'+STORIES[ids[at]].p+'" aria-hidden="true"></div>'+
     '<div class="rbar"><button class="circle" data-back aria-label="Retour">'+IC.back+'</button><span class="rt">'+esc(c.n)+'</span><span class="rbtns"><button class="circle" data-swipecol="'+k+'" aria-label="Parcourir en swipe">'+IC.swipe+'</button><button class="circle" data-sharelist="c:'+k+'" aria-label="Partager cette collection">'+IC.share+'</button><button class="circle'+(sv?' on':'')+'" data-colsave="'+k+'" aria-label="'+(sv?'Collection enregistrée':'Enregistrer dans mes collections')+'">'+(sv?IC.markOn:IC.mark)+'</button></span></div>'+
-    '<div class="chead"><p>Collection</p><h1'+(c.n.length>14?' class="long"':'')+'>'+esc(c.n)+'</h1><small>'+esc(c.d||'')+'</small></div>'+
+    '<div class="chead"><p>Collection</p><h1'+(c.n.length>14?' class="long"':'')+'>'+esc(c.n)+'</h1><small>'+esc(COLSYN[k]||c.d||'')+'</small></div>'+
     '<div class="ccar">'+cards+'</div><div class="cdots" aria-hidden="true">'+dots+'</div>'+
     '<button class="btn light cgo" data-open="'+ids[at]+'">'+IC.play+'Lire cette histoire</button><p class="chint">Glissez pour passer à la suivante</p></div>';}
 function carInit(){
