@@ -14,7 +14,9 @@ function fond(h){var v=[1,3,5].map(function(i){return parseInt(h.substr(i,2),16)
     /* une histoire publiée pour une date précise passe devant le calendrier, comme sur l'accueil */
     const dj=Object.keys(S).filter(k=>S[k].daily&&S[k].at).sort((a,b)=>String(S[a].at)<String(S[b].at)?-1:1);
     for(let i=0;i<NB;i++){const day=OPSIS.dayAdd(from,i);let id=null;dj.forEach(k=>{if(OPSIS.day(Date.parse(S[k].at))<=day)id=k;});days.push(id||OPSIS.ui.daily(day));}
-    days.forEach(id=>{if(!s[id]){s[id]=[S[id].title,S[id].min];svg[id]=OPSIS.data.COVERS[S[id].p]||OPSIS.art(S[id].p);}});
+    days.forEach(id=>{if(!s[id]){s[id]=[S[id].title,S[id].min];svg[id]=OPSIS.data.COVERS[S[id].p]||OPSIS.art(S[id].p);
+      /* « Vos histoires » : l'illustration seule, sans le bandeau rouge */
+      if(/^vh\d/.test(id))svg[id]=svg[id].replace(/<(?:rect x="0" y="0" width="28" height="300"|path d="M0 0h28v300H0Z")[^>]*\/>|<rect x="28" y="0" width="1\.5"[^>]*\/>|<text transform="translate\(18 150\)[^>]*>[^<]*<\/text>/g,'').replace('<g transform="translate(14 8)">','<g>');if(/^vh2\d/.test(id))svg[id]=svg[id].replace('viewBox="0 0 200 300"','viewBox="30 0 170 300"');}});
     return {from,days,s,svg};},NB);
   let made=0;const keep={'widget.json':1};
   for(const id of Object.keys(d.svg)){
@@ -37,13 +39,15 @@ function fond(h){var v=[1,3,5].map(function(i){return parseInt(h.substr(i,2),16)
       const x=document.createElement('button');x.setAttribute('data-pick',id);document.getElementById('phone').appendChild(x);x.click();x.remove();
       const f=document.querySelector('.fxs .fxs-front'),k=document.querySelector('.fxs .fxs-back');return {h:f.outerHTML.replace(/_\d+/g,'')+k.outerHTML.replace(/_\d+/g,'')+getComputedStyle(k.closest('.fxs')).getPropertyValue('--g0'),syn:k.querySelector('.fxs-syn').textContent.replace(/ ([:;!?»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'),
         col:[...['--g0','--g1'].map(v=>getComputedStyle(k.closest('.fxs')).getPropertyValue(v).trim()||(v==='--g0'?'#17151b':'#0e0d11')),k.classList.contains('lt')?1:0]};},id);
-    const hc=crypto.createHash('sha1').update(VC+txt.h).digest('hex').slice(0,8),fa='c-'+id+'-'+hc+'-a.webp',fb='c-'+id+'-'+hc+'-b.webp';
+    const hc=crypto.createHash('sha1').update(VC+(/^vh\d/.test(id)?'nb4':'')+txt.h).digest('hex').slice(0,8),fa='c-'+id+'-'+hc+'-a.webp',fb='c-'+id+'-'+hc+'-b.webp';
     if(!/^#[0-9a-f]{6}$/i.test(txt.col[0])||!/^#[0-9a-f]{6}$/i.test(txt.col[1]))throw new Error('couleur '+id+' '+txt.col);
     d.s[id].push(hc,txt.syn,[fond(txt.col[0]),fond(txt.col[1]),0]);keep[fa]=keep[fb]=1;
     if(fs.existsSync(path.join(out,fa))&&fs.existsSync(path.join(out,fb)))continue;
     for(const [face,f] of [['front',fa],['back',fb]]){
-      await q.evaluate(([face,min])=>{const old=document.getElementById('wgface');if(old)old.remove();
+      await q.evaluate(([face,min,id])=>{const old=document.getElementById('wgface');if(old)old.remove();
         const host=document.querySelector('.fxs'),n=host.querySelector('.fxs-'+face).cloneNode(true);n.id='wgface';host.appendChild(n);
+        const vh=face==='front'&&n.querySelector('.vhp2');
+        if(vh){vh.classList.remove('vhp2');vh.querySelectorAll('rect[width="28"][height="300"],path[d="M0 0h28v300H0Z"],rect[x="28"][width="1.5"],text[transform^="translate(18 150)"]').forEach(e=>e.remove());const g=vh.querySelector('g[transform="translate(14 8)"]');if(g)g.removeAttribute('transform');if(/^vh2\d/.test(id))vh.querySelector('svg').setAttribute('viewBox','30 0 170 300');}
         const cs=getComputedStyle(host);['--c','--g0','--g1','--hl'].forEach(v=>{if(cs.getPropertyValue(v))n.style.setProperty(v,cs.getPropertyValue(v));});
         if(face==='back'){
           n.querySelector('.fxs-bk-top').insertAdjacentHTML('beforeend','<i class="wgmin" style="font-style:normal">'+min+' min</i>');
@@ -51,7 +55,7 @@ function fond(h){var v=[1,3,5].map(function(i){return parseInt(h.substr(i,2),16)
           const sy=n.querySelector('.fxs-syn');sy.textContent=sy.textContent.replace(/ ([:;!?»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');sy.style.maxHeight='none';let z=18;sy.style.setProperty('line-height','1.34','important');
           for(;z>10;z-=.25){sy.style.setProperty('font-size',z+'px','important');if(sy.scrollHeight<=sy.clientHeight+1)break;}
         }
-        return document.fonts.ready.then(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));},[face,d.s[id][1]]);
+        return document.fonts.ready.then(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));},[face,d.s[id][1],id]);
       const png=await q.screenshot({clip:{x:0,y:0,width:W,height:H},type:'png'});
       const web=await q.evaluate(b=>new Promise(r=>{const i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=i.width;c.height=i.height;c.getContext('2d').drawImage(i,0,0);r(c.toDataURL('image/webp',.88).split(',')[1]);};i.src='data:image/png;base64,'+b;}),png.toString('base64'));
       fs.writeFileSync(path.join(out,f),Buffer.from(web,'base64'));

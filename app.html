@@ -1165,6 +1165,9 @@ function artFlush(){artRaf=0;var n=0;while(artQ.length&&n<4){var el=artQ.shift()
 var artIO=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){artIO.unobserve(e.target);artQ.push(e.target);}});if(artQ.length&&!artRaf)artRaf=requestAnimationFrame(artFlush);},{rootMargin:'350px 450px'}):null;
 function artScan(){var l=document.querySelectorAll('[data-art]:not([data-seen])');for(var i=0;i<l.length;i++){l[i].setAttribute('data-seen','1');if(artIO)artIO.observe(l[i]);else if(!l[i].__done){l[i].__done=1;l[i].insertAdjacentHTML('afterbegin',art(l[i].getAttribute('data-art')));}}}
 new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var t=ms[i].target;if(t.nodeType===1&&t.hasAttribute&&t.hasAttribute('data-art'))continue;if(ms[i].addedNodes.length){artScan();return;}}}).observe(document.body,{childList:true,subtree:true});
+/* « Vos histoires » en histoire du jour : l'illustration seule, sans le bandeau rouge */
+function noBand(svg){return svg.replace(/<(?:rect x="0" y="0" width="28" height="300"|path d="M0 0h28v300H0Z")[^>]*\/>|<rect x="28" y="0" width="1\.5"[^>]*\/>|<text transform="translate\(18 150\)[^>]*>[^<]*<\/text>/g,'').replace('<g transform="translate(14 8)">','<g>');}
+function heroPoster(key){return /^vh\d/.test(key)?'<div class="poster">'+(/^vh2\d/.test(key)?noBand(art(key)).replace('viewBox="0 0 200 300"','viewBox="30 0 170 300"'):noBand(art(key)))+'</div>':poster(key);}
 function poster(key){ return '<div class="poster'+(/^vh\d/.test(key)?' vhp2':'')+'">'+art(key)+'</div>'; }
 
 /* =====================================================================
@@ -2219,7 +2222,7 @@ function home(){
     var s=STORIES[x[0]];
     return tile({p:s.p,t:s.title,s:x[1]+', '+s.min+' min',attr:'data-pick="'+x[0]+'"',badge:S.read[x[0]]?'<span class="read">Lu</span>':'<span class="num">'+s.min+' MIN</span>'});
   }).join('');
-  return '<section class="hero">'+poster(hid)+'<div class="shade"></div>'+
+  return '<section class="hero">'+heroPoster(hid)+'<div class="shade"></div>'+
     '<div class="topnav"><span class="mark" role="img" aria-label="OPSIS">'+logoSVG()+'<span class="wordmark" aria-hidden="true">PSIS</span></span><span class="tools"><button class="iconbtn" data-search aria-label="Rechercher">'+IC.search+'</button><button class="iconbtn" data-lib aria-label="Mon espace">'+IC.lib+(libCount()?'<span class="count">'+libCount()+'</span>':'')+'</button></span></div>'+
     '<div class="heroinfo"><p class="kick">'+dateFr()+'</p>'+
     '<button data-pick="'+hid+'" style="display:block;width:100%;text-align:center"><h1 class="bigtitle">'+esc(st.title)+'</h1></button>'+
