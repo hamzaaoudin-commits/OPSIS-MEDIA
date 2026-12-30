@@ -3711,6 +3711,7 @@ function openShare(id){var s=STORIES[id];storyId=id;storyBlob=null;storyVid=null
 document.getElementById('sclose').onclick=function(){storyRun++;sheet.classList.remove('show');};
 document.getElementById('sgo').onclick=function(){
   if(storyId==='rank'){shareRank();return;}
+  if(String(storyId).indexOf('col:')===0){shareColImage();return;}
   if(String(storyId).indexOf('card:')===0){shareCard();return;}
   var s=STORIES[storyId];if(!s)return;
   var vid=storyVid,mimeT=vid?vid.blob.type:'image/png',ext=vid?vid.ext:'png',b=vid?vid.blob:storyBlob;
@@ -4371,8 +4372,47 @@ function listURL(kind,k){var pre=(kind==='p'?'p-':'c-')+k;
   if(/^https?:/.test(location.protocol)&&!/app\.html$/.test(location.pathname)){var dir=location.pathname.replace(/[^\/]*$/,'');return location.origin+dir+'s/'+pre+'/';}
   var base=/^https?:/.test(location.protocol)&&!/^https?:\/\/localhost/.test(location.origin)?location.origin+location.pathname:((window.OPSIS_CONFIG&&window.OPSIS_CONFIG.siteUrl)||'https://opsis-alpha.vercel.app')+'/';return base+'#'+kind+'='+encodeURIComponent(k);}
 function shareBtn(kind,k){return '<div style="padding:14px 20px 0"><button class="btn glass" data-sharelist="'+kind+':'+k+'" style="width:100%">'+IC.share+(kind==='p'?'Partager ce parcours':'Partager cette collection')+'</button></div>';}
+/* collection : d'abord l'aperçu de l'image à partager (comme pour une histoire), puis l'envoi avec le lien */
+var colBlob=null;
+function openColShare(k){var it=listItem('c',k);if(!it)return;var key='col:'+k;storyId=key;storyRun++;storyBlob=null;storyVid=null;colBlob=null;
+  var go=document.getElementById('sgo');go.textContent='Préparation…';go.disabled=true;
+  var box=document.getElementById('scard');box.className='scard img';box.innerHTML='';
+  var cv=document.createElement('canvas');cv.className='sprev';cv.width=1080;cv.height=1920;box.appendChild(cv);sheet.classList.add('show');
+  colImage(k,cv).catch(function(){}).then(function(){if(storyId!==key)return;go.disabled=false;go.textContent='Partager';
+    try{cv.toBlob(function(b){if(storyId===key)colBlob=b;},'image/png');}catch(e){}});}
+function colImage(k,cv){
+  var it=listItem('c',k),W=1080,H=1920,oc=document.createElement('canvas'),g,cs=getComputedStyle(document.documentElement);
+  var disp=(cs.getPropertyValue('--disp')||'Impact').trim(),serif=(cs.getPropertyValue('--serif')||'Georgia').trim();
+  var load=(document.fonts&&document.fonts.load)?Promise.race([Promise.all([document.fonts.load('900 100px "Big Shoulders Display"'),document.fonts.load('40px "Newsreader"')]).catch(function(){}),new Promise(function(r){setTimeout(r,1500);})]):Promise.resolve();
+  var ids=it.ids.filter(function(id){return STORIES[id];}).slice(0,3);
+  return load.then(function(){return Promise.all(ids.map(function(id){var v=art(STORIES[id].p);if(v.indexOf('xmlns=')<0)v=v.replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" ');return loadSvgImg(v.replace(/<svg /,'<svg width="800" height="1200" '));}));}).then(function(ims){
+    function lines(t,max){var w=String(t).split(' '),l=[],c='';w.forEach(function(q){var n=c?c+' '+q:q;if(g.measureText(n).width>max&&c){l.push(c);c=q;}else c=n;});if(c)l.push(c);return l;}
+    var t=colTint(k);oc.width=W;oc.height=H;g=oc.getContext('2d');
+    g.textAlign='center';g.fillStyle='#EDE6DA';g.font='900 54px '+disp;g.fillText('OPSIS',W/2,130);
+    g.fillStyle=t;g.font='700 30px sans-serif';g.fillText('C O L L E C T I O N',W/2,230);
+    var fs=120;g.font='900 '+fs+'px '+disp;var tl=lines(it.n.toUpperCase(),940);g.fillStyle='#EDE6DA';var y=350;tl.forEach(function(x){g.fillText(x,W/2,y);y+=fs*.98;});
+    var cw=480,ch=720,cy=y+20;
+    [[1,-260,-.14,40],[2,260,.14,40],[0,0,0,0]].forEach(function(p){var im=ims[p[0]];if(!im)return;g.save();g.translate(W/2+p[1],cy+ch/2+p[3]);g.rotate(p[2]);g.shadowColor='rgba(0,0,0,.6)';g.shadowBlur=50;g.shadowOffsetY=24;rrect(g,-cw/2,-ch/2,cw,ch,28);g.fillStyle='#16161a';g.fill();g.shadowColor='transparent';g.clip();g.drawImage(im,-cw/2,-ch/2,cw,ch);g.restore();});
+    g.fillStyle='#d8d2c7';var sz=48,sl;do{g.font=sz+'px '+serif;sl=lines(COLB[k]||it.d||'',900);sz-=2;}while(cy+ch+150+sl.length*(sz+2)*1.45>H-60&&sz>26);
+    sz+=2;var yy=cy+ch+150;sl.forEach(function(x){g.fillText(x,W/2,yy);yy+=sz*1.45;});
+    /* le tout centré en hauteur sur l'image */
+    var c=cv.getContext('2d'),bg=c.createLinearGradient(0,0,0,H);bg.addColorStop(0,'#1b1a22');bg.addColorStop(1,'#09090A');c.fillStyle=bg;c.fillRect(0,0,W,H);
+    c.drawImage(oc,0,Math.max(0,Math.round((H-(yy-sz)-76)/2)));
+  });
+}
+function shareColImage(){var k=storyId.slice(4),it=listItem('c',k);if(!it)return;
+  var url=listURL('c',k),txt='Une collection à découvrir dans OPSIS : « '+it.n+' ». '+url,f=null;
+  try{if(colBlob)f=new File([colBlob],'opsis-collection-'+k+'.png',{type:'image/png'});}catch(e){}
+  var done=function(){sheet.classList.remove('show');};
+  var stop=function(e){if(e&&e.name!=='AbortError')toast('Le partage n\'a pas abouti');};
+  if(f&&navigator.share&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:it.n,text:txt}).then(done).catch(stop);return;}
+  if(navigator.share){navigator.share({title:it.n,text:txt}).then(done).catch(stop);return;}
+  if(f){var a=document.createElement('a');a.href=URL.createObjectURL(colBlob);a.download=f.name;document.body.appendChild(a);a.click();a.remove();}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(function(){toast('Image enregistrée et lien copié');}).catch(function(){prompt('Copiez ce lien',url);});else prompt('Copiez ce lien',url);
+}
 function shareList(spec){
   var a=String(spec).split(':'),kind=a[0],k=a[1],it=listItem(kind,k);if(!it)return;
+  if(kind==='c'){openColShare(k);return;}
   var url=listURL(kind,k),n=it.ids.length,txt=(kind==='p'?'Un parcours à faire dans OPSIS : « ':'Une collection à découvrir dans OPSIS : « ')+it.n+' ». '+n+' histoires vraies'+(kind==='p'?', dans l\'ordre.':'.');
   if(navigator.share){navigator.share({title:it.n,text:txt,url:url}).catch(function(){});return;}
   var done=function(){toast('Lien copié : envoyez-le à qui vous voulez');};
