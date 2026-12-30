@@ -1293,17 +1293,17 @@ var THEMES=[
  {k:'culture',n:'CULTURE',s:'Arts, œuvres et expressions culturelles',d:'Films, livres, héros, jeux : ce qu\'il a fallu traverser pour qu\'une œuvre existe.',q:'arts cinema films livres bande dessinee jeux video'},
  {k:'crime',n:'CRIME',s:'Criminalité, escroqueries et enquêtes',d:'Meurtres, casses, faux et impostures : ce qui s\'est passé, et ceux qui y ont cru.',q:'crimes mysteres imposteurs faussaires casses'},
  {k:'power',n:'POWER',s:'Pouvoir, politique et rapports de force',d:'Espions, régimes, secrets d\'État : ce que l\'on fait pour prendre le pouvoir, ou pour le garder.',q:'espions espionnage guerre froide'},
- {k:'adventure',n:'ADVENTURE',s:'Exploration et évasions',d:'Partir, oser, s\'échapper : expéditions, traversées et évasions que l\'on disait impossibles.',q:'aventure expeditions evasions explorateurs'},
+ {k:'adventure',n:'ADVENTURE',s:'Exploration, évasions et survie',d:'Partir, oser, tenir : expéditions, évasions, naufrages et retours que l\'on disait impossibles.',q:'aventure expeditions evasions explorateurs survie survivants naufrages rescapes'},
  {k:'world',n:'WORLD',s:'Pays, lieux, peuples et civilisations',d:'Des villes, des territoires, des peuples et des façons de vivre : le monde, un lieu après l\'autre.',q:'monde voyages villes'},
  {k:'history',n:'HISTORY',s:'Événements et tournants historiques',d:'Les batailles, les révoltes, les catastrophes et les procès après lesquels plus rien n\'était pareil.',q:'histoire batailles catastrophes'},
  {k:'voices',n:'VOICES',s:'Des épreuves vécues, racontées à la première personne',d:'Des récits écrits par OPSIS d’après des témoignages publics. Les vôtres peuvent les rejoindre.',q:'vos histoires temoignages communaute'},
  {k:'sport',n:'SPORT',s:'Champions, records et exploits',d:'Des stades, des rings et des pistes : ceux qui ont gagné, ce que cela leur a coûté, et ceux que personne n\'attendait.',q:'sport sportifs champions athletes football'},
- {k:'survival',n:'SURVIVAL',s:'Tenir quand tout est perdu',d:'Naufrages, chutes, déserts, glace et pannes dans l\'espace : ceux qui devaient ne pas revenir, et comment ils ont tenu.',q:'survie survivants naufrages rescapes'}
 ];
 /* anciens thèmes, au cas où des données plus anciennes seraient encore en mémoire */
-var THOLD={histoire:'history',science:'discovery',marques:'brands',personnes:'icons',arts:'culture',aventure:'adventure',crimes:'crime',licences:'culture'};
+var THOLD={histoire:'history',science:'discovery',marques:'brands',personnes:'icons',arts:'culture',aventure:'adventure',survival:'adventure',crimes:'crime',licences:'culture'};
 var T=THEMES.map(function(x){return x.n;});
-var TH=DATA.TH||{},YR=DATA.YR||{},DTL={};(DATA.DT||[]).forEach(function(x){DTL[x[0]]=x[1];});
+var TH=DATA.TH||{};Object.keys(TH).forEach(function(k){if(TH[k]==='survival')TH[k]='adventure';});
+var YR=DATA.YR||{},DTL={};(DATA.DT||[]).forEach(function(x){DTL[x[0]]=x[1];});
 
 var SERIES=[
   {n:"Jusqu'à la chute",t:0,p:'chute',go:'serie'},
@@ -2218,11 +2218,10 @@ var THSUB={
  culture:[{n:'Tournages',ids:['tm07','lc16']},{n:'Héros et jeux',ids:['lc14','lc07']},{n:'Arts et lettres',ids:['pt25']}],
  crime:[{n:'Escroqueries',ids:['ar01','pt41']},{n:'Imposteurs',ids:['ar13']},{n:'Faussaires',ids:[]},{n:'Casses et vols',ids:['cs04','cs21']},{n:'Meurtres et procès',ids:[]}],
  power:[{n:'Espions et traîtres',ids:['es06','es11','es16','es09']},{n:'Opérations secrètes',ids:['es07']},{n:'Au bord du gouffre',ids:[]}],
- adventure:[{n:'Glace et sommets',ids:['ex03']},{n:'Mers et ciel',ids:[]},{n:'Déserts, forêts et grottes',ids:['ex27']},{n:'Évasions',ids:['ev16','ev19','ev28']}],
+ adventure:[{n:'Glace et sommets',ids:['ex03','sv01','sv06','sv15']},{n:'Mers et ciel',ids:['sv17','sv14']},{n:'Déserts, forêts et grottes',ids:['ex27']},{n:'Évasions',ids:['ev16','ev19','ev28']}],
  world:[{n:'Îles',ids:['wd02']},{n:'Villes et villages',ids:['wd01','wd09','wd10','ar04']}],
  history:[{n:'Batailles et révoltes',ids:['ev29','ev08','ev24']},{n:'Droits et libertés',ids:[]},{n:'Affaires et catastrophes',ids:['es25','ld30']}],
- sport:[{n:'Jeux olympiques',ids:['sp10']},{n:'Gloire et chute',ids:['pt06','ld25']},{n:'Contre toute attente',ids:['vc06','sp11']}],
- survival:[{n:'Glace et sommets',ids:['sv01','sv06','sv15']},{n:'En mer',ids:['sv17']},{n:'Ciel et espace',ids:['sv14']},{n:'Déserts et sous terre',ids:[]}]
+ sport:[{n:'Jeux olympiques',ids:['sp10']},{n:'Gloire et chute',ids:['pt06','ld25']},{n:'Contre toute attente',ids:['vc06','sp11']}]
 };
 var SUBOF=null;
 function subOf(id){if(!SUBOF){SUBOF={};Object.keys(THSUB).forEach(function(k){THSUB[k].forEach(function(g){g.ids.forEach(function(i){if(!SUBOF[i])SUBOF[i]=g.n;});});});}return SUBOF[id]||'';}
