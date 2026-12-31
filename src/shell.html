@@ -1854,7 +1854,7 @@ var WDD=DATA.D.WDD||[],WDSN="Lieux",WDIDS=[];
   WDD.forEach(function(d,k){
     if(GONE[d.id])return;
     var w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
-    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:WDSN,terr:'Lieux',title:d.name,sub:d.sub,
+    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:WDSN,vraie:d.vraie,terr:'Lieux',title:d.name,sub:d.sub,
       meta:[d.dates,d.country,d.job].join(' · '),klabel:'LIEUX · '+('0'+(k+1)).slice(-2),
       body:d.body,quote:d.sub,no:'WD'+('0'+(k+1)).slice(-2),c:WDA[k%3],syn:syn(d.body),wd:1,src:d.src,g:0,next:null};
     WDIDS.push(d.id);
