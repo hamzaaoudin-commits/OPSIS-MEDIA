@@ -982,6 +982,21 @@
   /* premier lancement */
   .onb{position:absolute;inset:0;z-index:58;display:flex;flex-direction:column;padding:60px 26px 30px;background:radial-gradient(85% 46% at 50% -6%,rgba(196,26,32,.42),rgba(196,26,32,0) 72%),radial-gradient(70% 40% at 50% 112%,rgba(196,26,32,.14),rgba(196,26,32,0) 70%),#050506;opacity:0;transition:opacity .6s ease}
   .onb.on{opacity:1}.onb.off{opacity:0;pointer-events:none}
+  .onb.oa{padding:0;overflow:hidden;background:#09090A}
+  .oa-stage{position:absolute;left:50%;top:50%;width:390px;height:740px;margin:-370px 0 0 -195px;color:#EDE6DA;transform-origin:50% 50%}
+  .oa-scene,.oa-layer{position:absolute;inset:0}.oa-a,.oa-cv{position:absolute}
+  .oa-cv{border-radius:10px;overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.6)}.oa-cv img{display:block;width:100%;height:100%;object-fit:cover}
+  .oa-big,.onb .oa-stage h2.oa-big{font-family:var(--disp);font-weight:900;text-transform:uppercase;line-height:.95;color:inherit}
+  .oa-serif{font-family:'Newsreader',Georgia,serif}.oa-serif p{margin-bottom:16px}.oa-serif mark{background:transparent;color:inherit}
+  .oa-page{background:#131316;border-radius:18px;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 8%,#000 90%,transparent);mask-image:linear-gradient(transparent,#000 8%,#000 90%,transparent)}
+  .oa-cap{position:absolute;left:24px;right:24px;bottom:86px;text-align:center}
+  .onb .oa-stage .oa-cap h2.oa-big{font-size:38px;line-height:1.04;padding:0}.oa-cap h2 em{font-style:normal;color:#F04A50}.oa-cap p{color:#A39E95;font-size:15px;margin-top:10px;line-height:1.45}
+  .oa-bar{position:absolute;left:24px;right:90px;top:26px;height:2px;background:#2a2a2e;z-index:3}.oa-bar i{display:block;height:100%;width:0;background:#D2232C}
+  .oa-skip{position:absolute;right:18px;top:12px;z-index:3;color:#A39E95;font-size:14px;padding:8px}
+  .oa-pill{display:inline-flex;gap:8px;align-items:center;background:#EDE6DA;color:#141210;border-radius:99px;padding:11px 18px;font-weight:700;font-size:14px}.oa-pill svg{width:18px;height:18px}
+  .oa-panel{background:#131316;border:1px solid #26262b;border-radius:18px;padding:18px}
+  .oa-sky{position:absolute;left:-200px;right:-200px;top:-140px;bottom:-140px;background:linear-gradient(#1b2140,#7a3f3a 52%,#09090A 82%)}
+  .oa-note{display:flex;gap:12px;align-items:center;background:rgba(40,40,46,.96);border-radius:18px;padding:14px;font-size:13px;line-height:1.35}.oa-note>span:first-child{width:40px;height:40px;border-radius:10px;background:#000;flex:none}.oa-note>span:first-child svg{width:100%;height:100%}.oa-note i{font-style:normal;color:#A39E95;font-size:11px}.oa-note small{color:#A39E95;font-size:13px}
   .onb .ob-top{display:flex;align-items:center;gap:18px;height:28px}
   .onb .ob-dots{flex:1;display:flex;gap:5px}.onb .ob-dots i{flex:1;height:2px;border-radius:2px;background:rgba(237,230,218,.14);overflow:hidden;position:relative}.onb .ob-dots i::after{content:"";position:absolute;inset:0;background:var(--red-type);transform:scaleX(0);transform-origin:left;transition:transform .6s cubic-bezier(.2,.8,.2,1)}.onb .ob-dots i.on::after{transform:none}
   .onb .ob-skip{font-size:13px;letter-spacing:.04em;color:var(--dim);padding:6px 2px}
@@ -1000,8 +1015,8 @@
   .onb .ob-list{margin-top:24px;display:flex;flex-direction:column}
   .onb .ob-row{display:flex;gap:14px;align-items:baseline;padding:14px 0;border-top:1px solid rgba(237,230,218,.09)}.onb .ob-row b{flex:none;width:22px;font-family:var(--disp);font-weight:800;font-size:15px;color:var(--red-type)}
   .onb .ob-row span{font-size:15.5px;line-height:1.45;color:var(--bone)}.onb .ob-row small{display:block;font-size:13.5px;color:var(--dim);margin-top:2px}
-  .onb .qchips{padding:24px 0 0;gap:9px}
-  .onb .qchips button{padding:12px 18px;font-size:15px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(237,230,218,.14);transition:background .25s,border-color .25s,transform .2s}
+  .onb .qchips{padding:24px 0 0;gap:9px;justify-content:center}
+  .onb .qchips button{display:inline-flex;align-items:center;justify-content:center;line-height:1;min-height:42px;padding:0 18px;font-size:15px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(237,230,218,.14);transition:background .25s,border-color .25s,transform .2s}
   .onb .qchips button:active{transform:scale(.96)}
   .onb .qchips button[aria-pressed="true"]{background:var(--red-type)!important;border-color:var(--red-type)!important;color:#fff!important}
   .onb .ob-cnt{margin-top:18px;font-size:13px;color:var(--dim);letter-spacing:.02em}
@@ -4931,7 +4946,7 @@ var SETT={manifeste:'Le Manifeste OPSIS',prefs:'Préférences',lecture:'Préfér
 function setLayer(k){
   var b='';
   if(k==='root'){
-    b='<div class="slist">'+row('manifeste','Le Manifeste OPSIS','Notre raison d\'exister')+row('compte','Compte',OPSIS.auth&&OPSIS.auth.token&&OPSIS.auth.token()?'Connecté':'Synchroniser vos lectures')+row('prefs','Préférences',(S.x.prefs&&S.x.prefs.length)?S.x.prefs.length+' thème'+(S.x.prefs.length>1?'s':'')+' choisi'+(S.x.prefs.length>1?'s':''):'Vos thèmes préférés')+row('lecture','Préférences de lecture','Sens, format, typographie')+row('langue','Langue','Français')+row('notifs','Notifications',S.notif?'Chaque matin à '+S.hour:'Désactivées')+row('abo','Abonnement et facturation','Votre abonnement OPSIS')+row('confid','Confidentialité','Vos données, export, effacement')+row('widget','Widget et raccourcis','')+'<button class="srow" data-onbagain>'+sico('guide')+'<span class="stx">Guide d\'utilisation<small>Le parcours de départ, avec vos réglages</small></span>'+IC.chev+'</button></div>'+
+    b='<div class="slist">'+row('manifeste','Le Manifeste OPSIS','Notre raison d\'exister')+row('compte','Compte',OPSIS.auth&&OPSIS.auth.token&&OPSIS.auth.token()?'Connecté':'Synchroniser vos lectures')+row('prefs','Préférences',(S.x.prefs&&S.x.prefs.length)?S.x.prefs.length+' thème'+(S.x.prefs.length>1?'s':'')+' choisi'+(S.x.prefs.length>1?'s':''):'Vos thèmes préférés')+row('lecture','Préférences de lecture','Sens, format, typographie')+row('langue','Langue','Français')+row('notifs','Notifications',S.notif?'Chaque matin à '+S.hour:'Désactivées')+row('abo','Abonnement et facturation','Votre abonnement OPSIS')+row('confid','Confidentialité','Vos données, export, effacement')+row('widget','Widget et raccourcis','')+'<button class="srow" data-set="guide">'+sico('guide')+'<span class="stx">Guide d\'utilisation<small>L\'application en 11 cartes</small></span>'+IC.chev+'</button></div>'+
       '<div class="slist"><button class="srow" data-legal="mentions">'+sico('mentions')+'<span class="stx">Mentions légales</span>'+IC.chev+'</button><button class="srow" data-legal="confidentialite">'+sico('confidentialite')+'<span class="stx">Politique de confidentialité</span>'+IC.chev+'</button><button class="srow" data-legal="conditions">'+sico('conditions')+'<span class="stx">Conditions d\'utilisation</span>'+IC.chev+'</button></div>';
   }else if(k==='compte'){
     b='<div class="sbox">'+OPSIS.accountHTML()+(OPSIS.live?'':'<p class="hint" style="padding:12px 0 0">La connexion à un compte sera proposée à l\'ouverture d\'OPSIS. D\'ici là, vos lectures sont gardées sur cet appareil.</p>')+'</div>';
@@ -5244,9 +5259,9 @@ function onbShow(step){
   el.addEventListener('click',function(e){
     var b=e.target.closest('button');if(!b)return;var a=b.dataset.onb;
     if(a){e.stopPropagation();
-      if(a==='next'){ONB.step=Math.min(onbN()-1,ONB.step+1);onbRender();}
-      else if(a==='prev'){ONB.step=Math.max(0,ONB.step-1);onbRender();}
-      else if(a==='skip'){onbClose();}
+      if(a==='next'){ONB.step=1;onbRender();}
+      else if(a==='prev'){ONB.step=0;onbRender();}
+      else if(a==='skip'){ONB.step=1;onbRender();}
       else if(a==='explore'){onbClose();onbHome();}
       else if(a==='read'){onbClose();var id=OPSIS.ui.daily();if(STORIES[id])push({type:'read',id:id});}
       return;}
@@ -5262,34 +5277,100 @@ document.addEventListener('touchstart',function(e){if(e.touches&&e.touches.lengt
 document.addEventListener('touchmove',blk,{passive:false});
 ['gesturestart','gesturechange','gestureend'].forEach(function(n){document.addEventListener(n,function(e){if(onHome())e.preventDefault();},{passive:false});});
 document.addEventListener('wheel',function(e){if(e.ctrlKey&&onHome())e.preventDefault();},{passive:false});})();
-function onbClose(){var el=ONB.el;if(!el)return;S.x.onb=1;el.classList.add('off');setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el);},550);ONB={step:0,el:null};}
-function onbN(){return GUIDE.length+2;}
-function onbSet(g){
-  if(g===1)return '<div class="opt"><span>Sens de lecture</span><span class="seg"><button data-rm="scroll" aria-pressed="'+(S.mode!=='book')+'">Verticale</button><button data-rm="book" aria-pressed="'+(S.mode==='book')+'">Horizontale</button></span></div>';
-  if(g===2)return '<div class="opt"><span>Apparence</span><span class="seg"><button data-theme="dark" aria-pressed="'+(S.theme!=='light'&&S.theme!=='night')+'">Sombre</button><button data-theme="light" aria-pressed="'+(S.theme==='light')+'">Clair</button><button data-theme="night" aria-pressed="'+(S.theme==='night')+'">Nuit</button></span></div>'+
-    '<div class="opt"><span>Taille du texte <b class="fsv">'+S.fs+' px</b></span><span class="sz"><button data-fs="-1" aria-label="Réduire le texte">A−</button><button data-fs="1" aria-label="Agrandir le texte">A+</button></span></div>'+
-    '<div class="opt" style="display:block"><span>Police</span><div class="fontgrid">'+FONTS.map(function(f){return '<button data-font="'+f[0]+'" aria-pressed="'+((S.font||'serif')===f[0])+'" style="font-family:'+f[3]+'">'+f[1]+'<small>'+f[2]+'</small></button>';}).join('')+'</div></div>';
-  if(g===5){var pf=S.x.prefs||[];return '<div class="qchips">'+T.map(function(t,i){return THEMES[i].k==='date'?'':'<button data-pref="'+i+'" aria-pressed="'+(pf.indexOf(i)>=0)+'">'+t+'</button>';}).join('')+'</div>';}
-  if(g===9)return '<div class="opt"><span>Une suggestion de lecture<small class="os">Jamais la nuit.</small></span><button class="tog" role="switch" aria-checked="'+!!S.notif+'" data-toggle="notif" aria-label="Notification quotidienne"></button></div>'+(S.notif?'<div class="opt"><span>Heure</span>'+timeIn()+'</div>':'');
-  return '';
+function onbClose(){var el=ONB.el;if(!el)return;oaStop();S.x.onb=1;el.classList.add('off');setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el);},550);ONB={step:0,el:null};}
+/* premier lancement : une histoire qui se transforme (animation), puis le choix des thèmes.
+   Le guide en 11 cartes reste dans les réglages. */
+var OA={raf:0,uri:{},DUR:26.5};
+var OATXT='Paris, 1925. Dans un salon de l’hôtel de Crillon, quelques ferrailleurs écoutent un homme qui se présente comme un haut fonctionnaire. Il leur demande le secret absolu.';
+var OATXT2='La tour Eiffel coûte trop cher à entretenir, explique-t-il, et le gouvernement songe discrètement à la vendre pour la ferraille.';
+var OAQ='La demande a de quoi surprendre, mais elle n’a rien d’absurde à l’époque.';
+function oaIds(){var o=[];COLLS.forEach(function(c){c.ids.forEach(function(i){if(STORIES[i]&&STORIES[i].p&&o.indexOf(i)<0)o.push(i);});});if(o.length<24)Object.keys(STORIES).forEach(function(i){if(o.length<24&&STORIES[i]&&STORIES[i].p&&o.indexOf(i)<0)o.push(i);});return o;}
+function oaUri(id){if(!STORIES[id])id=oaIds()[0];return OA.uri[id]||(OA.uri[id]='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(art(STORIES[id].p).replace('<svg ','<svg width="200" height="300" '+(/<svg[^>]*xmlns=/.test(art(STORIES[id].p))?'':'xmlns="http://www.w3.org/2000/svg" '))));}
+function oaBuild(scene){
+  function E(x){x=x<0?0:x>1?1:x;return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;}
+  function O(x){x=x<0?0:x>1?1:x;return 1-Math.pow(1-x,3);}
+  function k(t,a,b){return E((t-a)/(b-a));}
+  function win(t,a,b,f){f=f||.35;return Math.max(0,Math.min(1,(t-a)/f,(b-t)/f));}
+  function L(a,b,p){return a+(b-a)*p;}
+  function el(cls,html,css,par){var d=document.createElement('div');d.className=cls||'';if(html)d.innerHTML=html;if(css)d.style.cssText=css;(par||scene).appendChild(d);return d;}
+  function cv(id,w,par){return el('oa-cv','<img alt="" src="'+oaUri(id)+'">','width:'+w+'px;height:'+(w*1.5)+'px;left:0;top:0',par);}
+  function T(e,x,y,s,r,o){e.style.transform='translate('+x+'px,'+y+'px) scale('+(s==null?1:s)+') rotate('+(r||0)+'deg)';if(o!=null){e.style.opacity=o;e.style.visibility=o<.01?'hidden':'visible';}}
+  function caps(list){var els=list.map(function(c){return el('oa-cap','<h2 class="oa-big">'+c[2]+'</h2><p>'+c[3]+'</p>');});
+    return function(t){list.forEach(function(c,i){var o=win(t,c[0],c[1],.4);els[i].style.opacity=o;els[i].style.visibility=o?'visible':'hidden';els[i].style.transform='translateY('+(1-O((t-c[0])/.6))*18+'px)';});};}
+  var wall=[];oaIds().filter(function(i){return i!=='ar01';}).slice(0,24).forEach(function(id,i){wall.push({e:cv(id,78),x:18+(i%4)*92,y:52+Math.floor(i/4)*122-40,d:i});});
+  var veil=el('oa-layer','','background:radial-gradient(circle at 50% 38%,rgba(9,9,10,.2),#09090A 75%)');
+  var lib=['pt02','sv01','ev16','cs04','sc01','vh01','ar04','pt11'].map(function(id){return cv(id,78);});
+  var page=el('oa-a oa-page','','left:35px;top:70px;width:320px;height:470px');
+  var inner=el('oa-a oa-serif','<p>'+OATXT+'</p><p>'+OATXT2+'</p><p><mark>'+OAQ+'</mark></p><p>'+OATXT2+'</p>','left:26px;right:26px;top:34px;font-size:19px;line-height:1.55',page);
+  var p2=el('oa-a oa-serif','<p>Il lui faut un acheteur sérieux, et surtout un acheteur qui sache se taire.</p><p>'+OAQ+'</p>','left:0;top:0;right:0;bottom:0;padding:34px 26px;font-size:19px;line-height:1.55;background:#131316;box-shadow:-18px 0 30px rgba(0,0,0,.5)',page);
+  var mark=inner.querySelector('mark');
+  var qcard=el('oa-a','<div class="oa-big" style="color:#F04A50;font-size:54px;line-height:.6">«</div><p class="oa-serif" style="font-style:italic;font-size:25px;line-height:1.3;margin:6px 0 22px">'+OAQ+'</p><div style="display:flex;gap:10px;align-items:center"><img alt="" src="'+oaUri('ar01')+'" style="width:34px;height:51px;border-radius:4px"><span class="oa-big" style="font-size:16px">L’homme qui aurait vendu<br>la tour Eiffel</span></div>','left:45px;top:100px;width:300px;padding:30px 26px;border-radius:18px;color:#EDE6DA;background:linear-gradient(160deg,#3b2a1e,#121012);box-shadow:0 24px 60px rgba(0,0,0,.7)');
+  var hero=cv('ar01',200);
+  var gift=el('oa-a','<div style="background:#2C6BF0;color:#fff;border-radius:20px 20px 4px 20px;padding:14px 18px;font-size:15px;line-height:1.4">Je t’offre cette histoire :<br><b>L’homme qui aurait vendu la tour Eiffel</b></div>','left:88px;top:462px;width:272px');
+  var names=['UNE VIE','LES GRANDS COUPS','S’ÉVADER'].map(function(n,i){return el('oa-a oa-big',n,'left:'+(18+i*124)+'px;top:352px;width:106px;text-align:center;font-size:17px;line-height:1');});
+  var ok=el('oa-a','<span class="oa-pill">✓ Dans ma liste</span>','left:0;right:0;top:470px;text-align:center');
+  var badges=el('oa-a','','left:20px;right:20px;top:150px;display:flex;flex-direction:column;align-items:center;gap:26px');
+  var row=el('','','display:flex;gap:12px;align-items:center',badges);
+  var bd=[0,2,4,6].map(function(i){return el('',badgeSVG(i,true,74),'line-height:0',row);});
+  var streak=el('oa-pill',eico('<path d="M12 3c1 5 7 7 7 13a7 7 0 0 1-14 0c0-3.500 2-5.500 4-7.500 0 3 1 4 2.500 4.500C11.500 12 11 7 12 3z"/>')+'<span><b>1</b> jours d’affilée</span>','',badges);
+  var srcp=el('oa-a oa-panel','<span class="oa-pill" style="padding:8px 14px;font-size:13px">− Sources</span><p class="oa-big" style="font-size:17px;margin:18px 0 10px;letter-spacing:.1em">Sources</p><p style="color:#A39E95;font-size:14px;line-height:1.6">Tom Mueller, « The Smoothest Con Man That Ever Lived », Smithsonian Magazine, 2011.</p><p style="color:#A39E95;font-size:14px;margin-top:8px">« Victor Lustig », Wikipédia.</p>','left:35px;top:120px;width:320px');
+  var sky=el('oa-sky','');
+  var clock=el('oa-a oa-big','07:30','left:0;right:0;top:80px;text-align:center;font-size:96px');
+  var note=el('oa-a','<div class="oa-note"><span>'+logoSVG()+'</span><span><i>OPSIS · maintenant</i><br><b>L’homme qui aurait vendu la tour Eiffel</b><br><small>L’histoire du jour · 10 min</small></span></div>','left:22px;width:346px;top:210px');
+  var cap=caps([[0,3,'Des centaines<br>d’<em>histoires</em>','Vraies. Racontées jusqu’au bout.'],[3.4,7,'Lisez à <em>votre</em> façon','En défilant, ou en tournant les pages.'],[7,9.6,'Réglée pour <em>vos</em> yeux','Sombre, clair, nuit. Police et taille.'],[9.8,12.8,'Une phrase vous <em>saisit</em> ?','Faites-en une carte à partager.'],[13,15.4,'Ou <em>offrez</em> l’histoire','En un geste, à la bonne personne.'],[15.6,18.2,'Gardez, puis <em>explorez</em>','Votre liste, les collections.'],[18.4,20.8,'Chaque lecture <em>compte</em>','Badges et série.'],[21,23.4,'Tout est <em>vérifié</em>','Sous chaque histoire, ses sources.'],[23.6,28,'Demain matin,<br>elle vous <em>attend</em>','À l’heure que vous choisissez.']]);
+  return function(t){
+    wall.forEach(function(w){var p=O((t-w.d*.03)/1.1),q=k(t,2.2,3.4);T(w.e,w.x+(w.x-156)*q*1.4,w.y+(1-p)*80+(w.y-200)*q*1.2-t*8,1,0,p*(1-q)*.85);});
+    veil.style.opacity=1-k(t,2.6,3.4);
+    var h1=k(t,.8,2.2),h2=k(t,2.9,3.6),back=k(t,12.6,13.4),tol=k(t,15.3,16.2),gone=k(t,18,18.5);
+    var hx=95,hy=L(420,90,h1),hs=1;
+    if(t>2.9&&t<12.6){hs=L(1,1.6,h2);hy=L(90,155,h2);}
+    if(t>=12.6){hs=L(1.3,1,back);hy=110;}
+    var ho=t<12.6?h1*(1-k(t,3.2,3.7)):back*(1-gone);
+    if(tol>0){hs=L(1,.39,tol);hx=L(95,95,tol);hy=L(110,110,tol);}
+    T(hero,hx,hy,hs,0,ho);
+    var po=win(t,3.2,9.9,.5);T(page,0,(1-O((t-3.2)/.6))*30,1-k(t,9.3,9.9)*.08,0,po);
+    inner.style.transform='translateY('+(-k(t,3.8,5.2)*70)+'px)';
+    var turn=k(t,5.4,6.2)-k(t,6.7,7.2);p2.style.transform='translateX('+(1-turn)*345+'px)';
+    var light=t>=7.6&&t<8.4,night=t>=8.4&&t<9.3,bg=light?'#F6F1E7':night?'#130C06':'#131316',fg=light?'#171512':night?'#F2D3A2':'#EDE6DA';
+    page.style.background=bg;p2.style.background=bg;page.style.color=fg;
+    inner.style.fontFamily=light?"'Lora',Georgia,serif":night?"'EB Garamond',Georgia,serif":"'Newsreader',Georgia,serif";
+    inner.style.fontSize=night?'22px':'19px';
+    mark.style.background=t>9?'rgba(210,35,44,'+k(t,9,9.3)*.55+')':'transparent';
+    var qi=k(t,9.7,10.5),qo=k(t,12.3,13);T(qcard,0,L(120,0,qi)-qo*40,L(.7,1,qi)-qo*.5,L(0,-3,qi),qi*(1-qo));
+    var gi=O((t-13.6)/.5);T(gift,0,(1-gi)*30,1,0,gi*(1-k(t,15,15.4)));
+    var pos=[[18,110],[112,110],[206,110],[300,110],[18,240],[112,240],[206,240],[300,240]],g=k(t,16.8,17.6);
+    lib.forEach(function(e,i){var p=O((t-15.5-i*.07)/.6),x=pos[i][0],y=pos[i][1],grp=i%3,n=Math.floor(i/3),gx=32+grp*124+n*7,gy=180+n*12;
+      T(e,L(x,gx,g),L(y,gy,g)+(1-p)*40,1,g*(n-1)*5,p*(1-gone));});
+    var okp=O((t-16)/.4);T(ok,0,(1-okp)*14,1,0,okp*(1-k(t,16.7,17)));
+    names.forEach(function(n){n.style.opacity=k(t,17.4,17.8)*(1-gone);});
+    badges.style.opacity=win(t,18.4,20.9,.4);badges.style.visibility=badges.style.opacity>0?'visible':'hidden';
+    bd.forEach(function(b,i){b.style.transform='scale('+O((t-18.6-i*.25)/.5)+')';});
+    streak.querySelector('b').textContent=Math.max(1,Math.round(k(t,19,20.4)*7));
+    var so=win(t,21,23.5,.4);T(srcp,0,(1-O((t-21)/.6))*40,1,0,so);
+    var m=k(t,23.4,24.3);sky.style.opacity=m;clock.style.opacity=m;T(note,0,(O((t-24.2)/.6)-1)*60,1,0,k(t,24.2,24.6));
+    cap(t);
+  };
 }
+function oaStop(){cancelAnimationFrame(OA.raf);OA.raf=0;}
+function oaStart(el){
+  el.innerHTML='<div class="oa-stage"><div class="oa-scene" aria-hidden="true"></div><div class="oa-bar"><i></i></div><button class="oa-skip" data-onb="skip">Passer</button></div>';
+  var stage=el.firstChild,bar=stage.querySelector('.oa-bar i'),draw=oaBuild(stage.querySelector('.oa-scene')),t0=0;
+  function fit(){var s=Math.min(el.clientWidth/390,el.clientHeight/740,1.5);stage.style.transform='scale('+s+')';}
+  fit();draw(0);
+  function frame(now){if(ONB.el!==el||ONB.step!==0)return;if(!t0)t0=now;var t=(now-t0)/1000;
+    if(t>=OA.DUR){ONB.step=1;onbRender();return;}
+    fit();draw(t);bar.style.width=(t/OA.DUR*100)+'%';OA.raf=requestAnimationFrame(frame);}
+  OA.raf=requestAnimationFrame(frame);
+}
+function onbThemes(){var pf=S.x.prefs||[];return '<div class="qchips">'+T.map(function(t,i){return THEMES[i].k==='date'?'':'<button data-pref="'+i+'" aria-pressed="'+(pf.indexOf(i)>=0)+'">'+t+'</button>';}).join('')+'</div>';}
 function onbRender(partial){
-  var el=ONB.el;if(!el)return;var st=ONB.step,N=onbN(),h='',g=st-1;
-  if(partial&&g>=0&&g<GUIDE.length){var bx=el.querySelector('.ob-set');if(bx){bx.innerHTML=onbSet(g);return;}}
-  h+='<div class="ob-top">'+(st>0?'<button class="ob-back" data-onb="prev" aria-label="Précédent">'+IC.back+'</button>':'')+'<span class="ob-bar"><i style="width:'+Math.round((st+1)/N*100)+'%"></i></span>'+(st<N-1?'<button class="ob-skip" data-onb="skip">Passer</button>':'<span></span>')+'</div><div class="ob-body" id="obbody">';
-  if(st===0){
-    h+='<div class="ob-orb"></div><div class="ob-kick">Bienvenue dans OPSIS</div><h2>Des histoires <em>vraies</em>, jusqu\'au bout</h2><p class="ob-sub" style="margin-top:10px">The world is made of stories.</p>'+
-      '<p class="ob-cnt" style="margin-top:16px">Prenez l\'app en main en '+GUIDE.length+' cartes, et réglez-la à votre goût au passage.</p>';
-  }else if(g<GUIDE.length){
-    var c=GUIDE[g],set=onbSet(g);
-    h+='<div class="gfc cur ob-gfc"><div class="gill"><div class="gx">'+gdIll(g)+'</div></div></div><div class="ob-kick" style="margin:18px 0 8px">'+(g+1)+' / '+GUIDE.length+'</div><h2 class="ob-h3">'+c[0]+'</h2><p class="ob-txt">'+c[1]+'</p>'+(set?'<div class="ob-set">'+set+'</div>':'');
-  }else{
-    var id=OPSIS.ui.daily(),sd=STORIES[id];
-    h+='<div class="ob-kick">C\'est parti</div><h2>Tout est <em>prêt</em></h2>'+
-      (sd?'<div class="ob-card" style="margin-top:18px"><span class="poster">'+art(sd.p)+'</span><span class="ob-kk">HISTOIRE DU JOUR</span><b>'+esc(sd.title)+'</b><small>'+sd.min+' min</small></div>':'');
-  }
-  h+='</div><div class="ob-foot">'+(st<N-1?'<button class="btn red full" data-onb="next">'+(st===0?'Commencer':'Continuer')+'</button>':'<button class="btn red full" data-onb="read">Lire l\'histoire du jour</button><button class="btn glass full" data-onb="explore">Explorer le catalogue</button>')+'</div>';
-  el.innerHTML=h;
+  var el=ONB.el;if(!el)return;
+  if(partial){var bx=el.querySelector('.ob-set');if(bx)bx.innerHTML=onbThemes();return;}
+  oaStop();
+  if(ONB.step===0&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)ONB.step=1;
+  el.classList.toggle('oa',ONB.step===0);
+  if(ONB.step===0){oaStart(el);return;}
+  el.innerHTML='<div class="ob-top"><button class="ob-back" data-onb="prev" aria-label="Revoir la présentation">'+IC.back+'</button><span style="flex:1"></span></div><div class="ob-body" id="obbody"><h2 style="margin-top:24px;text-align:center">Qu’est-ce qui<br>vous <em>attire</em> ?</h2><p class="ob-txt" style="text-align:center">Choisissez, ou passez directement à la lecture.</p><div class="ob-set" style="text-align:center">'+onbThemes()+'</div></div><div class="ob-foot"><button class="btn red full" data-onb="read">Lire l’histoire du jour</button><button class="btn glass full" data-onb="explore">Explorer le catalogue</button></div>';
 }
 function enter(){
   if(entered)return;entered=true;timers.forEach(clearTimeout);if(raf)cancelAnimationFrame(raf);
