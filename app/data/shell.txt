@@ -1392,7 +1392,7 @@ var SN="Jusqu'à la chute",BIDS=[],BP=[];
     var ch=chOf(p.n),cp=B.chapters[ch],body=p.body.slice();
     add(p.id,{p:p.id,kind:'Portrait',min:mins(p.words+(body.length>p.body.length?0:0)),series:SN,terr:'Destins',title:p.name,sub:p.sub,
       meta:[p.dates,p.country,p.job].join(' · '),klabel:'PORTRAIT '+(k+1)+' SUR '+all.length+' · CHAPITRE '+(ch+1),
-      body:body,quote:p.sub,no:'JC'+('0'+p.n).slice(-2),c:CHA[ch],syn:syn(p.body),book:1,src:BSRC[p.name],ch:ch+1,
+      body:body,vraie:p.vraie,quote:p.sub,no:'JC'+('0'+p.n).slice(-2),c:CHA[ch],syn:syn(p.body),book:1,src:BSRC[p.name],ch:ch+1,
       next:k<all.length-1?all[k+1].id:(K?'pt53':null)});
   });
   if(K)add('pt53',{p:'pt53',kind:'Épilogue',min:mins(K.words),series:SN,terr:'Destins',title:K.name,sub:K.sub,meta:[K.dates,K.country,K.job].join(' · '),
@@ -2482,7 +2482,7 @@ function reader(id){
     :(s.th!==undefined?'<button class="upnext" data-terr="'+s.th+'">'+poster(s.p)+'<span><span class="uk" style="display:block">FIN DU THÈME</span><span class="ut" style="display:block">Revoir toutes les histoires</span><span class="us" style="display:block">'+esc(T[s.th])+'</span></span></button>':'');
   var bar='<div class="rbar'+(S.mode==='book'?' solid bkr':' rd')+'" id="rbar"><button class="circle" data-back aria-label="Retour">'+IC.back+'</button>'+'<span class="rtw"><span class="rtc">'+art(s.p)+'</span><span class="rtx"><b class="rtt"><i>'+esc(nb(String(s.title).split(/\s:\s/)[0]))+'</i></b><span class="rt" id="rt">'+minOf(id,V.arr)+' min</span></span></span>'+'<span style="display:flex;gap:6px"><button class="circle" data-quick aria-label="Réglages de lecture">'+IC.aa+'</button><button class="circle" data-share="'+id+'" aria-label="Partager">'+IC.share+'</button><button class="circle" data-save="'+id+'" aria-label="Ma liste">'+(sv?IC.markOn:IC.mark)+'</button></span><span class="prog"><i id="prog"></i></span></div>';
   var sbn=subOf(id),kk=(s.daily||s.th===undefined)?(s.klabel||(esc(s.kind).toUpperCase()+' · '+esc(s.series).toUpperCase())):esc((T[s.th]+(sbn&&sbn!==T[s.th]?' · '+sbn:'')).toUpperCase());
-  var head='<div class="rhead"><p class="k">'+kk+'</p><h1>'+esc(s.title)+'</h1>'+'<p class="m">'+(s.meta?esc(s.meta)+' · ':'')+minOf(id,V.arr)+' min'+(s.meta?'':' · '+esc(s.terr))+'</p>'+lensUI(s,V)+'</div>';
+  var head='<div class="rhead"><p class="k">'+kk+'</p><h1>'+esc(s.title)+'</h1>'+'<p class="m">'+(s.meta?esc(s.meta)+' · ':'')+minOf(id,V.arr)+' min'+(s.meta?'':' · '+esc(s.terr))+'</p>'+(s.vraie?'<p class="m">D’après une histoire vraie</p>':'')+lensUI(s,V)+'</div>';
   var outro='<div class="outro"><i class="orule"></i><p class="of">FIN</p><p class="ot">'+esc(s.title)+'</p><p class="om">'+(s.no?'N° '+esc(s.no)+' · ':'')+minOf(id,V.arr)+' min</p></div>';
   var tail=GIFTIN.id===id?(outro+finBlock(id)+'<p class="fdone" id="fdone"><span class="fdc">'+art(s.p)+'</span>'+IC.check+'Histoire terminée</p>'+giftCta(id)+'<div class="ract"><button class="btn glass srctog" data-srctog aria-expanded="false" style="grid-column:1/-1">+ Sources</button></div>'+srcBlock(id)):outro+finBlock(id)+
     '<p class="fdone" id="fdone"><span class="fdc">'+art(s.p)+'</span>'+IC.check+'Histoire terminée</p>'+
@@ -4467,7 +4467,7 @@ function gift(id){
   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt+' '+url).then(done).catch(function(){prompt('Copiez ce lien',url);done();});else{prompt('Copiez ce lien',url);done();}
 }
 function reportSheet(id){var s=STORIES[id];return '<div class="grab"></div><h3 class="sth">Signaler une erreur</h3><p class="hint" style="padding:0 0 12px">Une date, un nom, un fait vous semble inexact dans « '+esc(s.title)+' » ? Dites-nous lequel, avec votre source si vous en avez une. Nous vérifions chaque signalement.</p><textarea id="rpt" class="ta" rows="5" maxlength="1200" placeholder="Le passage concerné, et ce qui vous semble inexact" aria-label="Votre signalement"></textarea><div class="row2"><button class="btn glass" data-closesettings>Annuler</button><button class="btn red" data-rptsend="'+id+'">Envoyer</button></div>';}
-function srcBlock(id){var s=STORIES[id];return '<div class="srcwrap">'+((s.book||s.ar||s.cs||s.fa||s.pa||s.sv||s.cb||s.ev||s.im||s.es||s.pn||s.ex||s.ce||s.fi||s.di||s.pr||s.mq||s.vh||s.wd||s.og||s.lc||s.sc||s.pe||s.sp||s.ld||s.vc||s.du||s.tm)&&s.src?srcHTML(s.src):'<p class="src"><b>Sources.</b> Prototype : les sources vérifiées apparaîtront ici avant publication.</p>')+finNote(id)+'<div class="srep"><button class="btn glass sm2" data-report="'+id+'">'+IC.flag+'Signaler une erreur</button></div></div>';}
+function srcBlock(id){var s=STORIES[id];return '<div class="srcwrap">'+(s.vraie?'<p class="src">Certaines scènes et certains dialogues sont imaginés.</p>':'')+((s.book||s.ar||s.cs||s.fa||s.pa||s.sv||s.cb||s.ev||s.im||s.es||s.pn||s.ex||s.ce||s.fi||s.di||s.pr||s.mq||s.vh||s.wd||s.og||s.lc||s.sc||s.pe||s.sp||s.ld||s.vc||s.du||s.tm)&&s.src?srcHTML(s.src):'<p class="src"><b>Sources.</b> Prototype : les sources vérifiées apparaîtront ici avant publication.</p>')+finNote(id)+'<div class="srep"><button class="btn glass sm2" data-report="'+id+'">'+IC.flag+'Signaler une erreur</button></div></div>';}
 function tailExtra(id){
   var s=STORIES[id];
   return starsHTML(id)+quizHTML(id)+
