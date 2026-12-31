@@ -2003,7 +2003,7 @@ var SPD=DATA.D.SPD||[],SPSN="Sport",SPIDS=[];
   SPD.forEach(function(d,k){
     if(GONE[d.id])return;
     var w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
-    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:SPSN,terr:'Sport',title:d.name,sub:d.sub,
+    STORIES[d.id]={p:d.id,vraie:d.vraie,kind:'Récit',min:mins(w),series:SPSN,terr:'Sport',title:d.name,sub:d.sub,
       meta:[d.dates,d.country,d.job].join(' · '),klabel:'SPORT · '+('0'+(k+1)).slice(-2),
       body:d.body,quote:d.sub,no:'SP'+('0'+(k+1)).slice(-2),c:SPA[k%5],syn:syn(d.body),sp:1,src:d.src,g:0,next:null};
     SPIDS.push(d.id);
@@ -2046,7 +2046,7 @@ var VCSN="L'impossible victoire",VCIDS=[];
   VCD.forEach(function(d,k){
     if(GONE[d.id])return;
     var g=Math.floor(k/5),w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
-    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:VCSN,terr:VCSN,title:d.name,sub:d.sub,
+    STORIES[d.id]={p:d.id,vraie:d.vraie,kind:'Récit',min:mins(w),series:VCSN,terr:VCSN,title:d.name,sub:d.sub,
       meta:[d.dates,d.country,d.job].join(' · '),klabel:'HISTOIRE '+vn(VCD,k)+' SUR '+vt(VCD)+' · '+VCGROUPS[g].t.toUpperCase(),
       body:d.body,quote:d.sub,no:'VC'+('0'+(k+1)).slice(-2),c:VCA[g],syn:syn(d.body),vc:1,src:d.src,g:g,
       next:nx(VCD,k)};
