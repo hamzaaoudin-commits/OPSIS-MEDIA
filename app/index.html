@@ -1883,7 +1883,7 @@ var VHD=DATA.D.VHD||[],VHSN="Vos histoires",VHIDS=[];
   VHD.forEach(function(d,k){
     if(GONE[d.id])return;
     var w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
-    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:VHSN,terr:'Vos histoires',title:d.name,sub:d.sub,
+    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:VHSN,vraie:d.vraie,terr:'Vos histoires',title:d.name,sub:d.sub,
       meta:[d.dates,d.country,d.job].join(' · '),klabel:'VOS HISTOIRES · '+('0'+(k+1)).slice(-2),
       body:d.body,quote:d.sub,no:'VH'+('0'+(k+1)).slice(-2),c:VHA[k%3],syn:syn(d.body),vh:1,src:d.src,g:0,next:null};
     VHIDS.push(d.id);
