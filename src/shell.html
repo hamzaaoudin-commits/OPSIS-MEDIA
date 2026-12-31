@@ -1648,7 +1648,7 @@ var PNSN="Pannes",PNIDS=[];
   PND.forEach(function(d,k){
     if(GONE[d.id])return;
     var g=Math.floor(k/5),w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
-    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:PNSN,terr:'Pannes',title:d.name,sub:d.sub,
+    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:PNSN,vraie:d.vraie,terr:'Pannes',title:d.name,sub:d.sub,
       meta:[d.dates,d.country,d.job].join(' · '),klabel:'HISTOIRE '+vn(PND,k)+' SUR '+vt(PND)+' · '+PNGROUPS[g].t.toUpperCase(),
       body:d.body,quote:d.sub,no:'PN'+('0'+(k+1)).slice(-2),c:PNA[g],syn:syn(d.body),pn:1,src:d.src,g:g,
       next:nx(PND,k)};
@@ -1914,7 +1914,7 @@ var SCD=DATA.D.SCD||[],SCSN="Science",SCIDS=[];
   SCD.forEach(function(d,k){
     if(GONE[d.id])return;
     var w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
-    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:SCSN,terr:'Science',title:d.name,sub:d.sub,
+    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:SCSN,vraie:d.vraie,terr:'Science',title:d.name,sub:d.sub,
       meta:[d.dates,d.country,d.job].join(' · '),klabel:'SCIENCE · '+('0'+(k+1)).slice(-2),
       body:d.body,quote:d.sub,no:'SC'+('0'+(k+1)).slice(-2),c:SCA[k%5],syn:syn(d.body),sc:1,src:d.src,g:0,next:null};
     SCIDS.push(d.id);
@@ -2019,7 +2019,7 @@ var DUSN="Le duel",DUIDS=[];
   DUD.forEach(function(d,k){
     if(GONE[d.id])return;
     var g=Math.floor(k/5),w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
-    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:DUSN,terr:DUSN,title:d.name,sub:d.sub,
+    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:DUSN,vraie:d.vraie,terr:DUSN,title:d.name,sub:d.sub,
       meta:[d.dates,d.country,d.job].join(' · '),klabel:'HISTOIRE '+vn(DUD,k)+' SUR '+vt(DUD)+' · '+DUGROUPS[g].t.toUpperCase(),
       body:d.body,quote:d.sub,no:'DU'+('0'+(k+1)).slice(-2),c:DUA[g],syn:syn(d.body),du:1,src:d.src,g:g,
       next:nx(DUD,k)};
