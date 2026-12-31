@@ -1668,7 +1668,7 @@ var ESSN="Espions",ESIDS=[];
   ESD.forEach(function(d,k){
     if(GONE[d.id])return;
     var g=Math.floor(k/5),w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
-    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:ESSN,terr:'Espionnage',title:d.name,sub:d.sub,
+    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:ESSN,vraie:d.vraie,terr:'Espionnage',title:d.name,sub:d.sub,
       meta:[d.dates,d.country,d.job].join(' · '),klabel:'HISTOIRE '+vn(ESD,k)+' SUR '+vt(ESD)+' · '+ESGROUPS[g].t.toUpperCase(),
       body:d.body,quote:d.sub,no:'ES'+('0'+(k+1)).slice(-2),c:ESA[g],syn:syn(d.body),es:1,src:d.src,g:g,
       next:nx(ESD,k)};
