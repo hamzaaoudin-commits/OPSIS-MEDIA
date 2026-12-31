@@ -951,6 +951,20 @@
   /* lumière chaude : voile ambré réglable, indépendant du thème */
   .phone[data-warm="1"] .nightveil{display:block;opacity:.16}.phone[data-warm="2"] .nightveil{display:block;opacity:.32}.phone[data-warm="3"] .nightveil{display:block;opacity:.5}
   .phone.night .nightveil{display:block;opacity:1}
+  /* carte du rappel (application native) */
+  .nask{position:absolute;inset:0;z-index:57;display:flex;align-items:flex-end;background:rgba(0,0,0,0);transition:background .3s ease}
+  .nask.on{background:rgba(0,0,0,.62)}
+  .nask-box{width:100%;text-align:center;background:#111113;color:#EDE6DA;border-top:1px solid rgba(237,230,218,.14);border-radius:24px 24px 0 0;padding:24px 22px calc(22px + env(safe-area-inset-bottom));transform:translateY(102%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .nask.on .nask-box{transform:none}
+  .nask-k{font-size:11px;font-weight:800;letter-spacing:.34em;color:#E0343A;margin-bottom:10px}
+  .nask-box h3{margin:0;font-size:22px;line-height:1.25}
+  .nask-box p{margin:8px 0 18px;font-size:14px;color:#A39E95}
+  .nask-box button{display:flex;align-items:center;justify-content:center;text-align:center;font:inherit;color:inherit;cursor:pointer}
+  .nask-h{display:flex;gap:8px;justify-content:center;margin-bottom:18px}
+  .nask-h button{flex:1;min-height:44px;border-radius:12px;border:1px solid rgba(237,230,218,.16);background:transparent;font-weight:700}
+  .nask-h button[aria-pressed="true"]{background:#EDE6DA;border-color:#EDE6DA;color:#111}
+  .nask-box .nask-go{width:100%;min-height:50px;border:0;border-radius:999px;background:#C41A20;color:#fff;font-weight:800}
+  .nask-box .nask-no{margin-top:6px;min-height:44px;width:100%;border:0;background:none;color:#A39E95;font-weight:600}
   /* premier lancement */
   .onb{position:absolute;inset:0;z-index:58;display:flex;flex-direction:column;padding:60px 26px 30px;background:radial-gradient(85% 46% at 50% -6%,rgba(196,26,32,.42),rgba(196,26,32,0) 72%),radial-gradient(70% 40% at 50% 112%,rgba(196,26,32,.14),rgba(196,26,32,0) 70%),#050506;opacity:0;transition:opacity .6s ease}
   .onb.on{opacity:1}.onb.off{opacity:0;pointer-events:none}
