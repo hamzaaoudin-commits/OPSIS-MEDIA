@@ -1386,7 +1386,7 @@ var SN="Jusqu'à la chute",BIDS=[],BP=[];
   function add(id,o){STORIES[id]=o;BIDS.push(id);}
   var B=BOOK,P0=B.prologue,K=B.kanye,M=B.miroir;
   add('pt00',{p:'pt00',kind:'Prologue',min:mins(P0.words),series:SN,terr:'Destins',title:P0.title,sub:"L'histoire d'un slogan",klabel:'PROLOGUE · JUSQU\'À LA CHUTE',
-    body:P0.body,quote:"Un mot de moins. Un mot de plus.",no:'JC00',c:CHA[0],syn:syn(P0.body),book:1,src:BSRC.pro,next:'pt01'});
+    body:P0.body,vraie:P0.vraie,quote:"Un mot de moins. Un mot de plus.",no:'JC00',c:CHA[0],syn:syn(P0.body),book:1,src:BSRC.pro,next:'pt01'});
   var all=B.portraits;
   all.forEach(function(p,k){
     var ch=chOf(p.n),cp=B.chapters[ch],body=p.body.slice();
@@ -1432,7 +1432,7 @@ var ARSN="L'arnaque parfaite",ARIDS=[];
   ARD.forEach(function(d,k){
     if(GONE[d.id])return;
     var g=Math.floor(k/5),w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
-    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:ARSN,terr:'Arnaques',title:d.name,sub:d.sub,
+    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:ARSN,vraie:d.vraie,terr:'Arnaques',title:d.name,sub:d.sub,
       meta:[d.dates,d.country,d.job].join(' · '),klabel:'HISTOIRE '+vn(ARD,k)+' SUR '+vt(ARD)+' · '+AGROUPS[g].t.toUpperCase(),
       body:d.body,quote:d.sub,no:'AP'+('0'+(k+1)).slice(-2),c:AGA[g],syn:syn(d.body),ar:1,src:d.src,g:g,
       next:nx(ARD,k)};
@@ -1863,7 +1863,7 @@ var MQD=DATA.D.MQD,MQSN="Marques",MQIDS=[];
   MQD.forEach(function(d,k){
     if(GONE[d.id])return;
     var w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
-    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:MQSN,terr:'Marques',title:d.name,sub:d.sub,
+    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:MQSN,vraie:d.vraie,terr:'Marques',title:d.name,sub:d.sub,
       meta:[d.dates,d.country,d.job].join(' · '),klabel:'MARQUES · '+('0'+(k+1)).slice(-2),
       body:d.body,quote:d.sub,no:'MQ'+('0'+(k+1)).slice(-2),c:MQA[k%5],syn:syn(d.body),mq:1,src:d.src,g:0,next:null};
     MQIDS.push(d.id);
