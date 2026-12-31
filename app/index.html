@@ -1552,7 +1552,7 @@ var SVSN="Survivants",SVIDS=[];
   SVD.forEach(function(d,k){
     if(GONE[d.id])return;
     var g=Math.floor(k/5),w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
-    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:SVSN,terr:'Corps et science',title:d.name,sub:d.sub,
+    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:SVSN,vraie:d.vraie,terr:'Corps et science',title:d.name,sub:d.sub,
       meta:[d.dates,d.country,d.job].join(' · '),klabel:'HISTOIRE '+vn(SVD,k)+' SUR '+vt(SVD)+' · '+SVGROUPS[g].t.toUpperCase(),
       body:d.body,quote:d.sub,no:'SV'+('0'+(k+1)).slice(-2),c:SGA[g],syn:syn(d.body),sv:1,src:d.src,g:g,
       next:nx(SVD,k)};
@@ -1610,7 +1610,7 @@ var EVSN="Évadés",EVIDS=[];
   EVD.forEach(function(d,k){
     if(GONE[d.id])return;
     var g=Math.floor(k/5),w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
-    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:EVSN,terr:'Évasions',title:d.name,sub:d.sub,
+    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:EVSN,vraie:d.vraie,terr:'Évasions',title:d.name,sub:d.sub,
       meta:[d.dates,d.country,d.job].join(' · '),klabel:'HISTOIRE '+vn(EVD,k)+' SUR '+vt(EVD)+' · '+EVGROUPS[g].t.toUpperCase(),
       body:d.body,quote:d.sub,no:'EV'+('0'+(k+1)).slice(-2),c:EVA[g],syn:syn(d.body),ev:1,src:d.src,g:g,
       next:nx(EVD,k)};
@@ -1726,7 +1726,7 @@ var EXSN="Expéditions",EXIDS=[];
   EXD.forEach(function(d,k){
     if(GONE[d.id])return;
     var g=Math.floor(k/5),w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
-    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:EXSN,terr:'Expéditions',title:d.name,sub:d.sub,
+    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:EXSN,vraie:d.vraie,terr:'Expéditions',title:d.name,sub:d.sub,
       meta:[d.dates,d.country,d.job].join(' · '),klabel:'HISTOIRE '+vn(EXD,k)+' SUR '+vt(EXD)+' · '+EXGROUPS[g].t.toUpperCase(),
       body:d.body,quote:d.sub,no:'EX'+('0'+(k+1)).slice(-2),c:EXA[g],syn:syn(d.body),ex:1,src:d.src,g:g,
       next:nx(EXD,k)};
