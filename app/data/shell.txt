@@ -1943,7 +1943,7 @@ var LCD=DATA.D.LCD,LCSN="Licences",LCIDS=[];
   LCD.forEach(function(d,k){
     if(GONE[d.id])return;
     var w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
-    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:LCSN,terr:'Licences',title:d.name,sub:d.sub,
+    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:LCSN,vraie:d.vraie,terr:'Licences',title:d.name,sub:d.sub,
       meta:[d.dates,d.country,d.job].join(' · '),klabel:'LICENCES · '+('0'+(k+1)).slice(-2),
       body:d.body,quote:d.sub,no:'LC'+('0'+(k+1)).slice(-2),c:LCA[k%5],syn:syn(d.body),lc:1,src:d.src,g:0,next:null};
     LCIDS.push(d.id);
@@ -2090,7 +2090,7 @@ var TMSN="Tournage maudit",TMIDS=[];
   TMD.forEach(function(d,k){
     if(GONE[d.id])return;
     var g=Math.floor(k/5),w=0;d.body.forEach(function(t){w+=t.split(' ').length;});
-    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:TMSN,terr:TMSN,title:d.name,sub:d.sub,
+    STORIES[d.id]={p:d.id,kind:'Récit',min:mins(w),series:TMSN,vraie:d.vraie,terr:TMSN,title:d.name,sub:d.sub,
       meta:[d.dates,d.country,d.job].join(' · '),klabel:'HISTOIRE '+vn(TMD,k)+' SUR '+vt(TMD)+' · '+TMGROUPS[g].t.toUpperCase(),
       body:d.body,quote:d.sub,no:'TM'+('0'+(k+1)).slice(-2),c:TMA[g],syn:syn(d.body),tm:1,src:d.src,g:g,
       next:nx(TMD,k)};
