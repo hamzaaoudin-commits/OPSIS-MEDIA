@@ -678,6 +678,16 @@
   .sheet.show .box{transform:none}
   .grab{width:40px;height:5px;border-radius:3px;background:#3A3A3D;margin:0 auto 14px}
   .scard{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5}
+  .scard.gprev{aspect-ratio:auto;overflow:visible;text-align:left}
+  .gpk{font:700 10.5px/1 var(--ui);letter-spacing:1.4px;color:var(--gold);margin:2px 0 12px}
+  .gpm{display:block;box-sizing:border-box;width:100%;resize:none;border:1px solid var(--line);background:rgba(237,230,218,.09);border-radius:18px 18px 18px 4px;padding:12px 15px;font:400 16px/1.45 var(--ui);color:var(--bone)}
+  .gphint{font:400 12px/1.3 var(--ui);color:var(--faint);margin-top:6px}
+  .sheet.typing{align-items:flex-start}.sheet.typing .box{border-radius:0 0 26px 26px;padding-top:max(54px,calc(env(safe-area-inset-top,0px) + 12px));padding-bottom:18px}.sheet.typing .gpc,.sheet.typing .grab{display:none}.sheet.typing .gprev{margin-bottom:14px}
+  .gpc{display:flex;gap:14px;margin:10px 0 16px;padding:12px;border:1px solid var(--line);border-radius:18px}
+  .gpcv{flex:none;width:108px;aspect-ratio:2/3;border-radius:8px;overflow:hidden}.gpcv svg{display:block;width:100%;height:100%}
+  .gpt{min-width:0}.gpt b{display:block;font:800 22px/1 var(--disp);text-transform:uppercase;color:var(--bone)}.gpt span{display:block;font:400 12px/1.3 var(--ui);color:var(--faint);margin-top:5px}
+  .gpt p{font:400 13px/1.45 var(--ui);color:var(--dim);margin-top:8px;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+  .phone.light .gpm,.phone.light .gpt b{color:#171512}.phone.light .gpm{background:rgba(23,21,18,.07)}
   .scard .poster{position:absolute;inset:0}
   .scard .grad{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,.15) 40%,rgba(0,0,0,.9));z-index:1}
   .scard .in{position:absolute;inset:0;z-index:2;padding:22px;display:flex;flex-direction:column;justify-content:flex-end}
@@ -3233,7 +3243,7 @@ document.getElementById('phone').addEventListener('click',function(e){
     var r=w.getBoundingClientRect(),x=(e.clientX-r.left)/r.width;
     if(x<.32){lv.classList.remove('peek');bkgo(-1);}else if(x>.68){lv.classList.remove('peek');bkgo(1);}else if(S.focus)lv.classList.toggle('peek');
   });
-  document.addEventListener('keydown',function(e){if(!bookMode())return;if(e.key==='ArrowRight'||e.key==='PageDown')bkgo(1);else if(e.key==='ArrowLeft'||e.key==='PageUp')bkgo(-1);});
+  document.addEventListener('keydown',function(e){if(!bookMode()||/^(INPUT|TEXTAREA)$/.test(e.target.tagName))return;if(e.key==='ArrowRight'||e.key==='PageDown')bkgo(1);else if(e.key==='ArrowLeft'||e.key==='PageUp')bkgo(-1);});
   window.addEventListener('resize',function(){if(bookMode()){var t=S.stack[S.stack.length-1];bookInit(t.id);}});
 })();
 /* app iPhone / Android : une source s'ouvre dans le navigateur intégré, on reste dans OPSIS */
@@ -3797,9 +3807,10 @@ function openShare(id){var s=STORIES[id];storyId=id;storyBlob=null;storyVid=null
   sheet.classList.add('show');
   runStory(id,cv,function(ok){if(storyId!==id)return;go.disabled=false;go.textContent='Partager en story';}).catch(function(){go.disabled=false;go.textContent='Partager en story';});
   storyImage(id).then(function(b){if(storyId===id)storyBlob=b;});}
-document.getElementById('sclose').onclick=function(){storyRun++;sheet.classList.remove('show');};
+document.getElementById('sclose').onclick=function(){storyRun++;sheet.classList.remove('show','typing');};
 document.getElementById('sgo').onclick=function(){
   if(storyId==='rank'){shareRank();return;}
+  if(String(storyId).indexOf('gift:')===0){giftSend(storyId.slice(5));return;}
   if(String(storyId).indexOf('col:')===0){shareColImage();return;}
   if(String(storyId).indexOf('card:')===0){shareCard();return;}
   var s=STORIES[storyId];if(!s)return;
@@ -3812,7 +3823,8 @@ document.getElementById('sgo').onclick=function(){
   var save=function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='opsis-'+storyId+'.'+ext;document.body.appendChild(a);a.click();a.remove();toast((vid?'Vidéo':'Image')+' enregistrée : ajoute-la à ta story');};
   if(b)go(b);else storyImage(storyId).then(function(bb){storyBlob=bb;if(bb)go(bb);});
 };
-sheet.addEventListener('click',function(e){if(e.target===sheet)sheet.classList.remove('show');});
+var sheetDown=null;sheet.addEventListener('pointerdown',function(e){sheetDown=e.target;});
+sheet.addEventListener('click',function(e){if(e.target===sheet&&sheetDown===sheet)sheet.classList.remove('show','typing');});
 
 /* =====================================================================
    FONCTIONNALITÉS : découverte, espace personnel, lecteur, réglages
@@ -4522,11 +4534,23 @@ function gift(id){
   var s=STORIES[id],g=giftState();
   if(g.ids.indexOf(id)<0&&g.ids.length>=GIFT_MAX){var d=new Date(OPSIS.now());var nx=new Date(d.getFullYear(),d.getMonth()+1,1);
     toast('Vos '+GIFT_MAX+' cadeaux du mois sont offerts. Ils reviennent le 1er '+MOIS[nx.getMonth()]+'.');return;}
-  var url=storyURL(id)+'?cadeau=1',txt='Je t\'offre une histoire : « '+s.title+' ». Elle se lit en '+s.min+' minutes, directement depuis ce lien, sans compte et sans rien télécharger.'+(S.rate[id]>0?' Je lui mets '+S.rate[id]+'/5.':'');
-  if(navigator.share){navigator.share({title:s.title,text:txt,url:url}).then(function(){giftCount(id);}).catch(function(){});return;}
-  var done=function(){giftCount(id);};
-  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt+' '+url).then(done).catch(function(){prompt('Copiez ce lien',url);done();});else{prompt('Copiez ce lien',url);done();}
+  giftPreview(id);
 }
+/* avant d'envoyer : on montre ce que la personne va recevoir */
+function giftText(){return 'J’ai lu ça sur OPSIS et j’ai pensé à toi. Dis-moi ce que tu en penses. Bonne lecture !';}
+function giftPreview(id){var s=STORIES[id],bl=(BLURB[s.p]&&BLURB[s.p].b)||s.syn||'';
+  sheet.classList.remove('typing');storyRun++;storyId='gift:'+id;storyBlob=null;storyVid=null;
+  var box=document.getElementById('scard');box.className='scard gprev';
+  box.innerHTML='<div class="gpk">CE QUE LA PERSONNE VA RECEVOIR</div><textarea class="gpm" id="gpm" rows="3" maxlength="400" aria-label="Votre message">'+esc(giftText())+'</textarea><div class="gphint">Touchez le message pour le modifier.</div><div class="gpc"><div class="gpcv">'+art(s.p)+'</div><div class="gpt"><b>'+esc(s.title)+'</b><span>'+s.min+' min · OPSIS</span><p>'+esc(bl)+'</p></div></div>';
+  var go=document.getElementById('sgo');go.textContent='Envoyer';go.disabled=false;sheet.classList.add('show');}
+function giftSend(id){var s=STORIES[id],url=storyURL(id)+'?cadeau=1',m=document.getElementById('gpm'),txt=(m?m.value:giftText()).trim();
+  var done=function(){giftCount(id);sheet.classList.remove('show');};
+  if(navigator.share){navigator.share({title:s.title,text:txt,url:url}).then(done).catch(function(){});return;}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText((txt+' '+url).trim()).then(done).catch(function(){prompt('Copiez ce lien',url);done();});else{prompt('Copiez ce lien',url);done();}
+}
+/* clavier ouvert : la feuille remonte pour que le message et « Envoyer » restent visibles */
+sheet.addEventListener('focusin',function(e){if(e.target.id==='gpm')setTimeout(function(){if(document.activeElement===e.target)sheet.classList.add('typing');},250);});
+sheet.addEventListener('focusout',function(e){if(e.target.id==='gpm')setTimeout(function(){if(document.activeElement!==e.target)sheet.classList.remove('typing');},300);});
 function reportSheet(id){var s=STORIES[id];return '<div class="grab"></div><h3 class="sth">Signaler une erreur</h3><p class="hint" style="padding:0 0 12px">Une date, un nom, un fait vous semble inexact dans « '+esc(s.title)+' » ? Dites-nous lequel, avec votre source si vous en avez une. Nous vérifions chaque signalement.</p><textarea id="rpt" class="ta" rows="5" maxlength="1200" placeholder="Le passage concerné, et ce qui vous semble inexact" aria-label="Votre signalement"></textarea><div class="row2"><button class="btn glass" data-closesettings>Annuler</button><button class="btn red" data-rptsend="'+id+'">Envoyer</button></div>';}
 function srcBlock(id){var s=STORIES[id];return '<div class="srcwrap">'+(s.vraie?'<p class="src">Certaines scènes et certains dialogues sont imaginés.</p>':'')+((s.book||s.ar||s.cs||s.fa||s.pa||s.sv||s.cb||s.ev||s.im||s.es||s.pn||s.ex||s.ce||s.fi||s.di||s.pr||s.mq||s.vh||s.wd||s.og||s.lc||s.sc||s.pe||s.sp||s.ld||s.vc||s.du||s.tm)&&s.src?srcHTML(s.src):'<p class="src"><b>Sources.</b> Prototype : les sources vérifiées apparaîtront ici avant publication.</p>')+finNote(id)+'<div class="srep"><button class="btn glass sm2" data-report="'+id+'">'+IC.flag+'Signaler une erreur</button></div></div>';}
 function tailExtra(id){
@@ -5018,7 +5042,7 @@ function gdIll0(i){var P=gps(),T0=STORIES.ar01||STORIES[Object.keys(STORIES)[0]]
  else if(i===6){h='<div class="gth"><div class="gchips">'+T.slice(0,5).map(function(t,j){return '<span'+(j===0?' class="on"':'')+'>'+t+'</span>';}).join('')+'</div><div class="gcols">'+COLLS.slice(0,3).map(function(c){return '<span class="gcc"><span class="gc3">'+c.ids.slice(0,3).map(function(id){return gpo(STORIES[id].p);}).join('')+'</span><b>'+esc(c.n)+'</b></span>';}).join('')+'</div></div>';}
  else if(i===8){h='<div class="gsh"><div class="gsel"><span class="gtxt">La demande a de quoi surprendre, mais <mark>elle n\'a rien d\'absurde à l\'époque. La tour avait été construite pour l\'Exposition universelle de 1889</mark>, et personne ne l\'avait conçue pour rester debout.</span><span class="gpill">'+IC.quote+'Créer une carte</span></div><div class="gcard" id="gcardhost"></div></div>';
   setTimeout(function(){var host=document.getElementById('gcardhost');if(!host||host.firstChild)return;var id=STORIES.ar01?'ar01':Object.keys(STORIES)[0];coverImage(id).then(function(img){var h2=document.getElementById('gcardhost');if(!h2||h2.firstChild)return;var cv=quoteCanvas('La demande a de quoi surprendre, mais elle n\'a rien d\'absurde à l\'époque.',id,img);h2.appendChild(cv);});},60);}
- else if(i===7){h='<div class="gshs"><div class="gfr"><span class="gpo">'+gpo(T0.p)+'</span><span class="gft"><i>'+esc((THEMES.filter(function(x){return x.k===TH.ar01;})[0]||THEMES[4]).n)+'</i><b>'+esc(T0.title)+'</b></span></div><div class="gbs"><span class="gbt2 big on">'+IC.gift+'Offrir</span></div><div class="gms"><span>Je t\'offre cette histoire :</span><b>'+esc(T0.title)+'</b><small>OPSIS · lecture '+T0.min+' min</small></div></div>';}
+ else if(i===7){h='<div class="gshs"><div class="gfr"><span class="gpo">'+gpo(T0.p)+'</span><span class="gft"><i>'+esc((THEMES.filter(function(x){return x.k===TH.ar01;})[0]||THEMES[4]).n)+'</i><b>'+esc(T0.title)+'</b></span></div><div class="gbs"><span class="gbt2 big on">'+IC.gift+'Offrir</span></div><div class="gms"><span>J’ai lu ça sur OPSIS et j’ai pensé à toi :</span><b>'+esc(T0.title)+'</b><small>OPSIS · lecture '+T0.min+' min</small></div></div>';}
  else if(i===9){h='<div class="gbd"><div class="gbr">'+[0,2,4,6].map(function(k,j){return '<span class="gb'+j+'">'+badgeSVG(k,true,j===0?84:70)+'</span>';}).join('')+'</div><div class="gfl"><span class="gfi">'+eico('<path d="M12 3c1 5 7 7 7 13a7 7 0 0 1-14 0c0-3.500 2-5.500 4-7.500 0 3 1 4 2.500 4.500C11.500 12 11 7 12 3z"/>')+'</span><b>7</b><small>jours d\'affilée</small></div></div>';}
  else if(i===10){h='<div class="gnt"><div class="gbn"><span class="gbl">'+logoSVG()+'</span><span class="gbt"><i>OPSIS · maintenant</i><b>'+esc(T0.title)+'</b><small>L\'histoire du jour · '+T0.min+' min</small></span></div><div class="gop"><span class="gor"><span>L\'histoire du jour<small>Une suggestion de lecture par jour, à l\'heure choisie.</small></span><span class="gtg on"></span></span><span class="gor"><span>Heure<small>Choisissez l\'heure exacte.</small></span><span class="gtm">07:30</span></span></div></div>';}
  else if(i===11){h='<div class="gsr"><div class="gl"><i></i><i></i><i style="width:62%"></i></div><div class="grw"><span class="gbt2">'+IC.flag+'Signaler une erreur</span><span class="gbt2 on">− Sources</span></div><div class="gsc"><b>SOURCES</b><p>Tom Mueller, « The Smoothest Con Man That Ever Lived », Smithsonian Magazine, 2011.</p><p>« Victor Lustig », Wikipédia.</p></div></div>';}
@@ -5402,7 +5426,7 @@ function oaBuild(scene){
   var mark=inner.querySelector('mark');
   var qcard=el('oa-a','<div class="oa-big" style="color:#F04A50;font-size:54px;line-height:.6">«</div><p class="oa-serif" style="font-style:italic;font-size:25px;line-height:1.3;margin:6px 0 22px">'+OAQ+'</p><div style="display:flex;gap:10px;align-items:center"><img alt="" src="'+oaUri('ar01')+'" style="width:34px;height:51px;border-radius:4px"><span class="oa-big" style="font-size:16px">L’homme qui aurait vendu<br>la tour Eiffel</span></div>','left:45px;top:100px;width:300px;padding:30px 26px;border-radius:18px;color:#EDE6DA;background:linear-gradient(160deg,#3b2a1e,#121012);box-shadow:0 24px 60px rgba(0,0,0,.7)');
   var hero=cv('ar01',200);
-  var gift=el('oa-a','<div style="background:#2C6BF0;color:#fff;border-radius:20px 20px 4px 20px;padding:14px 18px;font-size:15px;line-height:1.4">Je t’offre cette histoire :<br><b>L’homme qui aurait vendu la tour Eiffel</b></div>','left:88px;top:462px;width:272px');
+  var gift=el('oa-a','<div style="background:#2C6BF0;color:#fff;border-radius:20px 20px 4px 20px;padding:14px 18px;font-size:15px;line-height:1.4">J’ai lu ça sur OPSIS et j’ai pensé à toi :<br><b>L’homme qui aurait vendu la tour Eiffel</b></div>','left:88px;top:462px;width:272px');
   var names=['UNE VIE','LES GRANDS COUPS','S’ÉVADER'].map(function(n,i){return el('oa-a oa-big',n,'left:'+(18+i*124)+'px;top:352px;width:106px;text-align:center;font-size:17px;line-height:1');});
   var ok=el('oa-a','<span class="oa-pill">✓ Dans ma liste</span>','left:0;right:0;top:470px;text-align:center');
   var badges=el('oa-a','','left:20px;right:20px;top:150px;display:flex;flex-direction:column;align-items:center;gap:26px');
