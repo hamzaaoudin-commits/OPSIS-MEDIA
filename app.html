@@ -424,6 +424,13 @@
   #settingsbox .grab{position:relative}#settingsbox .grab::before{content:"";position:absolute;left:-90px;right:-90px;top:-14px;bottom:-14px}
   .rtext{padding:26px var(--rpad,24px) 10px;font-family:var(--serif);font-size:var(--fs);line-height:1.72;color:#E4DDD1}
   .rtext p+p{margin-top:1em}
+  .rtext .help{margin:2.2em 0 0;padding:20px 18px;border:1px solid var(--line);border-radius:18px;background:rgba(237,230,218,.05);font-family:var(--ui);text-align:left;break-inside:avoid}
+  .help .hk{font:700 10.5px/1 var(--ui);letter-spacing:1.4px;text-transform:uppercase;color:var(--gold)}
+  .help .hn{font:900 44px/1 var(--disp);color:var(--bone);margin-top:10px}
+  .help .ht{font:600 14px/1.35 var(--ui);color:var(--bone);margin-top:2px}
+  .help .hx{font:400 13.5px/1.5 var(--ui);color:var(--dim);margin-top:10px}
+  .help .hb{display:block;margin-top:14px;padding:12px;border-radius:12px;background:var(--bone);color:var(--black);font:700 14px/1.2 var(--ui);text-align:center;text-decoration:none}
+  .help .hv a{color:var(--bone);font-weight:700}
   .rtext p:first-child::first-letter{font-family:var(--disp);font-weight:900;font-size:3.3em;float:left;line-height:.82;margin:.06em .1em 0 0;color:var(--scx,var(--red-type))}
   .rtext .turn{margin:1.6em calc(-1*var(--rpad,24px));padding:22px var(--rpad,24px);background:linear-gradient(90deg,rgba(210,35,44,.16),rgba(210,35,44,0));border-left:3px solid var(--scx,var(--red));font-size:1.08em;color:var(--bone)}
 
@@ -2389,13 +2396,32 @@ function paraSplit(p){
   }
   out.push(p.slice(from));return out;
 }
+/* prévention : la ligne sort du récit et devient un encadré, une seule fois, à la fin du texte */
+function helpPull(arr){
+  var help=null,out=[];
+  arr.forEach(function(p){
+    if(!/\b3114\b/.test(p)){out.push(p);return;}
+    var mk=/^[!@#]/.test(p)?p.charAt(0):'',t=mk?p.slice(1):p;help=help||{v:false};if(/\b3919\b/.test(t))help.v=true;
+    var keep=(t.match(/[^.!?]+(?:[.!?]+|$)\s*/g)||[]).filter(function(x){return !/\b(3114|3919)\b|^\s*Si (vous|cette|ce |l’une|l'une)/.test(x);}).join('').trim();
+    if(keep)out.push(mk+keep);
+  });
+  return {arr:out,help:help};
+}
+function helpBox(h){
+  return '<aside class="help" role="note" aria-label="Prévention du suicide"><div class="hk">Besoin d’en parler ?</div><div class="hn">3114</div><div class="ht">Numéro national de prévention du suicide</div>'+
+    '<div class="hx">Vous avez des idées noires, ou vous vous inquiétez pour un proche ? Des professionnels de santé formés vous écoutent, évaluent la situation et vous orientent. Les personnes en deuil après un suicide peuvent aussi appeler.</div>'+
+    '<div class="hx">Gratuit et confidentiel, 24 h/24 et 7 j/7, partout en France, outre-mer compris. En cas de danger immédiat, appelez le 15 ou le 112.</div>'+
+    '<a class="hb" href="tel:3114">Appeler le 3114</a>'+
+    (h.v?'<div class="hx hv">Victime ou témoin de violences sexuelles ou conjugales : le <a href="tel:3919">3919</a> répond gratuitement et anonymement, jour et nuit.</div>':'')+'</aside>';
+}
 function bodyHTML(arr){
+  var hp=helpPull(arr);arr=hp.arr;
   return arr.map(function(p){var c=p.charAt(0);
     if(p==='*')return '<p class="orn" aria-hidden="true">❦</p>';
     if(c==='!')return '<p class="turn">'+esc(p.slice(1))+'</p>';
     if(c==='#')return '<h3 class="sec">'+esc(p.slice(1))+'</h3>';
     if(c==='@')return '<p class="dl">'+esc(p.slice(1))+'</p>';
-    return paraSplit(p).map(function(t){return '<p>'+esc(t)+'</p>';}).join('');}).join('').replace(/\*([^*<>\n]{1,120})\*/g,'<em>$1</em>');
+    return paraSplit(p).map(function(t){return '<p>'+esc(t)+'</p>';}).join('');}).join('').replace(/\*([^*<>\n]{1,120})\*/g,'<em>$1</em>')+(hp.help?helpBox(hp.help):'');
 }
 function srcCut(t,loose){
   /* découpe une suite de sources en entrées : « || », « ; », fin de phrase, ou adresse suivie d'un titre ; jamais dans des parenthèses ou des guillemets */
