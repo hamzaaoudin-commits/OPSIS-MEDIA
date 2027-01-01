@@ -397,8 +397,8 @@
   .rtext{padding:26px var(--rpad,24px) 10px;font-family:var(--serif);font-size:var(--fs);line-height:1.72;color:#E4DDD1}
   .rtext p+p{margin-top:1em}
   .rtext .help{margin:2.2em 0 0;padding:20px 18px;border:1px solid var(--line);border-radius:18px;background:rgba(237,230,218,.05);font-family:var(--ui);text-align:left;break-inside:avoid}
-  .help .hk{font:700 10.5px/1 var(--ui);letter-spacing:1.4px;text-transform:uppercase;color:var(--gold)}
-  .help .hn{font:900 44px/1 var(--disp);color:var(--bone);margin-top:10px}
+  .help .hl{font:600 15.5px/1.45 var(--ui);color:var(--bone);padding-bottom:16px;border-bottom:1px solid var(--line)}
+  .help .hn{font:900 44px/1 var(--disp);color:var(--bone);margin-top:16px}
   .help .ht{font:600 14px/1.35 var(--ui);color:var(--bone);margin-top:2px}
   .help .hx{font:400 13.5px/1.5 var(--ui);color:var(--dim);margin-top:10px}
   .help .hb{display:block;margin-top:14px;padding:12px;border-radius:12px;background:var(--bone);color:var(--black);font:700 14px/1.2 var(--ui);text-align:center;text-decoration:none}
@@ -2380,7 +2380,7 @@ function helpPull(arr){
   return {arr:out,help:help};
 }
 function helpBox(h){
-  return '<aside class="help" role="note" aria-label="Prévention du suicide"><div class="hk">Besoin d’en parler ?</div><div class="hn">3114</div><div class="ht">Numéro national de prévention du suicide</div>'+
+  return '<aside class="help" role="note" aria-label="Prévention du suicide"><div class="hl">L’histoire s’arrête ici, mais ce qu’elle a remué en vous, peut-être pas. Vous n’avez pas à le porter seul.</div><div class="hn">3114</div><div class="ht">Numéro national de prévention du suicide</div>'+
     '<div class="hx">Vous avez des idées noires, ou vous vous inquiétez pour un proche ? Des professionnels de santé formés vous écoutent, évaluent la situation et vous orientent. Les personnes en deuil après un suicide peuvent aussi appeler.</div>'+
     '<div class="hx">Gratuit et confidentiel, 24 h/24 et 7 j/7, partout en France, outre-mer compris. En cas de danger immédiat, appelez le 15 ou le 112.</div>'+
     '<a class="hb" href="tel:3114">Appeler le 3114</a>'+
